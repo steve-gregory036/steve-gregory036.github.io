@@ -1,10 +1,16 @@
 {
- "preview": true,
- "updated": "2026-12-28T03:11:00Z",
+ "updated": "2026-12-30T23:43:46Z",
  "years": [
   2025,
   2026
  ],
+ "status": {
+  "Wikipedia": true,
+  "UCDP": true,
+  "UN News": true,
+  "ReliefWeb": true,
+  "GDELT": true
+ },
  "conflicts": [
   {
    "id": "israel-iran",
@@ -43,12 +49,29 @@
     "Syria",
     "Iran",
     "Iraq",
-    "Yemen"
+    "Jordan",
+    "Saudi Arabia",
+    "Kuwait",
+    "Bahrain",
+    "Qatar",
+    "United Arab Emirates",
+    "Oman",
+    "Yemen",
+    "Egypt"
    ],
    "prev": "28,111",
    "cur": "12,205",
    "value": 12205,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "Death toll in Gaza rises to 74,944, with 176,651 injured since October 2023",
+     "url": "https://english.wafa.ps/Pages/Details/177965"
+    }
+   ]
   },
   {
    "id": "myanmar",
@@ -79,7 +102,12 @@
    "prev": "15,917",
    "cur": "10,594",
    "value": 10594,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "sudan",
@@ -121,7 +149,12 @@
    "prev": "21,994–80,000+",
    "cur": "14,790",
    "value": 14790,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "dr-congo",
@@ -153,7 +186,12 @@
    "prev": "7,737–10,000+",
    "cur": "4,577",
    "value": 4577,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "somalia",
@@ -179,7 +217,12 @@
    "prev": "10,788",
    "cur": "7,699",
    "value": 7699,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "sahel",
@@ -231,7 +274,12 @@
    "prev": "24,046",
    "cur": "23,959",
    "value": 23959,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "mexico",
@@ -264,7 +312,12 @@
    "prev": "8,973–10,767",
    "cur": "7,155",
    "value": 7155,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "yemen",
@@ -295,7 +348,12 @@
    "prev": "2,940",
    "cur": "14,751",
    "value": 14751,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "ukraine",
@@ -329,7 +387,12 @@
    "prev": "80,245",
    "cur": "57,817",
    "value": 57817,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "iran-internal",
@@ -356,7 +419,16 @@
    "prev": "63",
    "cur": "7,060+",
    "value": 7060,
-   "refs": []
+   "refs": [
+    {
+     "name": "Day 50 of the Protests: Intensification of Security Prosecutions and Uncertainty Regarding",
+     "url": "https://www.en-hrana.org/day-50-of-the-protests-intensification-of-security-prosecutions-and-uncertainty-regarding-the-status-of-detainees/"
+    },
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "pakistan",
@@ -385,7 +457,16 @@
    "prev": "985",
    "cur": "2,543",
    "value": 2543,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "TRT World - Death toll of terrorist attacks in Pakistan's Balochistan rises to 250: offici",
+     "url": "https://www.trtworld.com/article/9abdf9b86bb1"
+    }
+   ]
   },
   {
    "id": "ethiopia",
@@ -415,7 +496,12 @@
    "prev": "6,332",
    "cur": "7,417",
    "value": 7417,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "colombia",
@@ -444,7 +530,12 @@
    "prev": "2,293",
    "cur": "2,022",
    "value": 2022,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "afghanistan",
@@ -473,7 +564,12 @@
    "prev": "4,409",
    "cur": "6,442",
    "value": 6442,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "ecuador",
@@ -497,7 +593,12 @@
    "prev": "4,059",
    "cur": "3,603",
    "value": 3603,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "nigeria",
@@ -527,7 +628,16 @@
    "prev": "3,200",
    "cur": "3,670",
    "value": 3670,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "Motorbike raids on villages kill dozens in Nigeria",
+     "url": "https://www.bbc.com/news/articles/ckg1y0nk641o"
+    }
+   ]
   },
   {
    "id": "venezuela",
@@ -551,7 +661,12 @@
    "prev": "2,602",
    "cur": "444",
    "value": 444,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "syria",
@@ -578,7 +693,12 @@
    "prev": "8,837",
    "cur": "1,909",
    "value": 1909,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "cameroon",
@@ -604,7 +724,12 @@
    "prev": "1,966",
    "cur": "1,887",
    "value": 1887,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "car",
@@ -630,7 +755,12 @@
    "prev": "1,276",
    "cur": "567",
    "value": 567,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "haiti",
@@ -653,7 +783,16 @@
    "prev": "4,828",
    "cur": "3,698",
    "value": 3698,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "Haiti gang raid death toll rises to 47 as more than 50 kidnapped, says UN",
+     "url": "https://www.aljazeera.com/news/2026/8/26/at-least-47-killed-50-kidnapped-in-grisly-gang-raid-in-haiti-says-un"
+    }
+   ]
   },
   {
    "id": "kurdish",
@@ -677,7 +816,16 @@
    "prev": "300",
    "cur": "40+",
    "value": 40,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "Iran targets headquarters of Iranian Kurdish forces in Iraq",
+     "url": "https://www.bbc.com/news/articles/c2k88y1147jo"
+    }
+   ]
   },
   {
    "id": "turkey",
@@ -702,7 +850,12 @@
    "prev": "300",
    "cur": "5",
    "value": 5,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "jamaica",
@@ -725,7 +878,12 @@
    "prev": "297",
    "cur": "260",
    "value": 260,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "kashmir",
@@ -748,7 +906,12 @@
    "prev": "975",
    "cur": "295",
    "value": 295,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "india",
@@ -777,7 +940,12 @@
    "prev": "980",
    "cur": "612",
    "value": 612,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "papua",
@@ -800,7 +968,12 @@
    "prev": "259",
    "cur": "397",
    "value": 397,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "philippines",
@@ -823,7 +996,12 @@
    "prev": "537",
    "cur": "447",
    "value": 447,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "bangladesh",
@@ -848,7 +1026,12 @@
    "prev": "369",
    "cur": "358",
    "value": 358,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "cabinda",
@@ -871,7 +1054,12 @@
    "prev": "200",
    "cur": "27",
    "value": 27,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "png",
@@ -894,7 +1082,12 @@
    "prev": "142",
    "cur": "237",
    "value": 237,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "brazil",
@@ -912,12 +1105,25 @@
    "tier": 1,
    "since": "1992",
    "countries": [
-    "Brazil"
+    "Brazil",
+    "Argentina",
+    "Bolivia",
+    "Colombia",
+    "Peru",
+    "Paraguay",
+    "Venezuela",
+    "France",
+    "French Guiana"
    ],
    "prev": "130+",
    "cur": "12+",
    "value": 12,
-   "refs": []
+   "refs": [
+    {
+     "name": "Brazilian police kill 4 in Rio favela in operation to contain Red Command criminal gang",
+     "url": "https://apnews.com/article/brazil-favela-police-gangs-5df16f5ba67eca32a280f7a2f4968a98"
+    }
+   ]
   },
   {
    "id": "iraq",
@@ -940,7 +1146,12 @@
    "prev": "576",
    "cur": "502",
    "value": 502,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "libya",
@@ -963,7 +1174,12 @@
    "prev": "282",
    "cur": "217",
    "value": 217,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "mozambique",
@@ -987,7 +1203,12 @@
    "prev": "824",
    "cur": "673",
    "value": 673,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "honduras",
@@ -1010,21 +1231,24 @@
    "prev": "562",
    "cur": "698",
    "value": 698,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
-   "id": "ghana",
-   "label": "Ghana",
+   "id": "",
+   "label": "",
    "region": "Africa",
    "points": [
     [
-     -0.8,
-     9.8
+     -1.2,
+     7.9
     ]
    ],
-   "ucdp": [
-    "Ghana"
-   ],
+   "auto": true,
    "tier": 0,
    "since": "1957",
    "countries": [
@@ -1033,7 +1257,12 @@
    "prev": "0+",
    "cur": "20",
    "value": 20,
-   "refs": []
+   "refs": [
+    {
+     "name": "https://geofactbook.com/countries/ghana/deaths-in-armed-conflicts",
+     "url": "https://geofactbook.com/countries/ghana/deaths-in-armed-conflicts"
+    }
+   ]
   },
   {
    "id": "sabah",
@@ -1057,7 +1286,12 @@
    "prev": "3–6",
    "cur": "3+",
    "value": 3,
-   "refs": []
+   "refs": [
+    {
+     "name": "Fear grips Malaysian city of Klang after string of gang shootings",
+     "url": "https://www.scmp.com/week-asia/politics/article/3339177/klang-residents-living-fear-gang-shootings-rip-through-malaysian-port-city"
+    }
+   ]
   },
   {
    "id": "western-sahara",
@@ -1082,7 +1316,12 @@
    "prev": "54",
    "cur": "13",
    "value": 13,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "laos",
@@ -1105,7 +1344,12 @@
    "prev": "5–75",
    "cur": "1",
    "value": 1,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "peru",
@@ -1128,7 +1372,12 @@
    "prev": "47",
    "cur": "44",
    "value": 44,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "casamance",
@@ -1152,7 +1401,12 @@
    "prev": "6",
    "cur": "5",
    "value": 5,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "armenia-azerbaijan",
@@ -1177,7 +1431,12 @@
    "prev": "8",
    "cur": "3",
    "value": 3,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "north-caucasus",
@@ -1200,7 +1459,20 @@
    "prev": "9",
    "cur": "3",
    "value": 3,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    },
+    {
+     "name": "FSB nabs two Central Asian men for plotting terror attack in Russia's Ufa",
+     "url": "https://tass.com/society/2074455"
+    },
+    {
+     "name": "FSB thwarts two terrorist attacks in Dagestan, killing two suspects",
+     "url": "https://tass.com/society/2078335"
+    }
+   ]
   },
   {
    "id": "southern-thailand",
@@ -1223,7 +1495,12 @@
    "prev": "51",
    "cur": "51",
    "value": 51,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "paraguay",
@@ -1246,7 +1523,12 @@
    "prev": "2",
    "cur": "1",
    "value": 1,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "egypt",
@@ -1269,7 +1551,12 @@
    "prev": "53",
    "cur": "18",
    "value": 18,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "el-salvador",
@@ -1292,7 +1579,12 @@
    "prev": "11",
    "cur": "9",
    "value": 9,
-   "refs": []
+   "refs": [
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   },
   {
    "id": "sri-lanka",
@@ -1315,39 +1607,1118 @@
    "prev": "60",
    "cur": "26–38",
    "value": 26,
-   "refs": []
+   "refs": [
+    {
+     "name": "Drug and underworld feuds drive majority of shooting incidents this year",
+     "url": "https://hirunews.lk/en/495630/drug-and-underworld-feuds-drive-majority-of-shooting-incidents-this-year"
+    },
+    {
+     "name": "ACLED Explorer",
+     "url": "https://acleddata.com/explorer/"
+    }
+   ]
   }
  ],
+ "ucdp": {
+  "year": 2026,
+  "month": 11,
+  "files": [
+   "GEDEvent_v26_01_26_09.csv",
+   "GEDEvent_v26_0_10.csv",
+   "GEDEvent_v26_0_11.csv"
+  ],
+  "by": {
+   "afghanistan": {
+    "best": 382,
+    "low": 350,
+    "high": 814,
+    "events": 172,
+    "recent": [
+     {
+      "date": "2026-11-29",
+      "place": "Shinwar district (Ghani Khel)",
+      "deaths": 3,
+      "by": "Kabul Now"
+     },
+     {
+      "date": "2026-11-28",
+      "place": "Rukha district",
+      "deaths": 1,
+      "by": "Afghan Analyst on Twitter (X)"
+     },
+     {
+      "date": "2026-11-11",
+      "place": "Dand Wa Patan district",
+      "deaths": 1,
+      "by": "NMF"
+     }
+    ]
+   },
+   "bangladesh": {
+    "best": 28,
+    "low": 28,
+    "high": 28,
+    "events": 20,
+    "recent": [
+     {
+      "date": "2026-11-29",
+      "place": "Naodoba village",
+      "deaths": 2,
+      "by": "Agence France Presse"
+     },
+     {
+      "date": "2026-09-09",
+      "place": "Harinākunda town",
+      "deaths": 1,
+      "by": "South Asia Terrorism Portal (SATP)"
+     },
+     {
+      "date": "2026-08-10",
+      "place": "Laukhola village",
+      "deaths": 1,
+      "by": "South Asia Terrorism Portal"
+     }
+    ]
+   },
+   "sahel": {
+    "best": 3442,
+    "low": 3267,
+    "high": 4538,
+    "events": 914,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Arabébé village",
+      "deaths": 8,
+      "by": "RFI"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Kayes region",
+      "deaths": 2,
+      "by": "Africa Corps on Telegram"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Solimana village",
+      "deaths": 1,
+      "by": "RTB"
+     }
+    ]
+   },
+   "brazil": {
+    "best": 152,
+    "low": 149,
+    "high": 153,
+    "events": 129,
+    "recent": [
+     {
+      "date": "2026-11-27",
+      "place": "Macapá town",
+      "deaths": 1,
+      "by": "Diário do Amapá"
+     },
+     {
+      "date": "2026-11-18",
+      "place": "Macapá town",
+      "deaths": 1,
+      "by": "Diário do Amapá"
+     },
+     {
+      "date": "2026-11-16",
+      "place": "Macapá town",
+      "deaths": 1,
+      "by": "Diário do Amapá"
+     }
+    ]
+   },
+   "cameroon": {
+    "best": 266,
+    "low": 258,
+    "high": 268,
+    "events": 137,
+    "recent": [
+     {
+      "date": "2026-11-14",
+      "place": "Ako sub-division",
+      "deaths": 2,
+      "by": "@MimiMefoInfo"
+     },
+     {
+      "date": "2026-11-13",
+      "place": "Soueram village",
+      "deaths": 1,
+      "by": "Crisis Watch"
+     },
+     {
+      "date": "2026-11-12",
+      "place": "Nkwen village",
+      "deaths": 1,
+      "by": "@MimiMefoInfo"
+     }
+    ]
+   },
+   "car": {
+    "best": 40,
+    "low": 40,
+    "high": 40,
+    "events": 12,
+    "recent": [
+     {
+      "date": "2026-11-12",
+      "place": "Kabo town",
+      "deaths": 1,
+      "by": "Corbeau News Centrafrique"
+     },
+     {
+      "date": "2026-09-17",
+      "place": "Yenga village",
+      "deaths": 1,
+      "by": "Corbeau News"
+     },
+     {
+      "date": "2026-06-30",
+      "place": "Am Dafok village",
+      "deaths": 28,
+      "by": "Xinhua News Agency"
+     }
+    ]
+   },
+   "colombia": {
+    "best": 695,
+    "low": 633,
+    "high": 696,
+    "events": 358,
+    "recent": [
+     {
+      "date": "2026-11-27",
+      "place": "Campamento town",
+      "deaths": 2,
+      "by": "Caracol Radio"
+     },
+     {
+      "date": "2026-11-26",
+      "place": "Guadalupe town",
+      "deaths": 1,
+      "by": "Caracol Radio"
+     },
+     {
+      "date": "2026-11-23",
+      "place": "Angostura town",
+      "deaths": 2,
+      "by": "Caracol Radio"
+     }
+    ]
+   },
+   "dr-congo": {
+    "best": 2127,
+    "low": 1832,
+    "high": 6180,
+    "events": 429,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Vube village",
+      "deaths": 1,
+      "by": "Actualite.cd"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Bangole groupement",
+      "deaths": 7,
+      "by": "Bunia Actualité"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Teturi village",
+      "deaths": 3,
+      "by": "Bunia Actualité"
+     }
+    ]
+   },
+   "ecuador": {
+    "best": 92,
+    "low": 85,
+    "high": 95,
+    "events": 44,
+    "recent": [
+     {
+      "date": "2026-11-21",
+      "place": "Manta town",
+      "deaths": 2,
+      "by": "Extra"
+     },
+     {
+      "date": "2026-11-21",
+      "place": "Vinces town",
+      "deaths": 1,
+      "by": "Extra"
+     },
+     {
+      "date": "2026-11-21",
+      "place": "Vinces town",
+      "deaths": 1,
+      "by": "Extra"
+     }
+    ]
+   },
+   "el-salvador": {
+    "best": 1,
+    "low": 1,
+    "high": 1,
+    "events": 1,
+    "recent": [
+     {
+      "date": "2026-01-01",
+      "place": "El Salvador",
+      "deaths": 1,
+      "by": "Infobae"
+     }
+    ]
+   },
+   "ethiopia": {
+    "best": 2485,
+    "low": 2217,
+    "high": 11581,
+    "events": 544,
+    "recent": [
+     {
+      "date": "2026-11-27",
+      "place": "between Amba Giorgis and Dabat",
+      "deaths": 2,
+      "by": "My views on news"
+     },
+     {
+      "date": "2026-11-23",
+      "place": "Jebitanan woreda",
+      "deaths": 2,
+      "by": "Amhara Association of America"
+     },
+     {
+      "date": "2026-11-23",
+      "place": "Bure town",
+      "deaths": 2,
+      "by": "Amhara Association of America"
+     }
+    ]
+   },
+   "ghana": {
+    "best": 36,
+    "low": 36,
+    "high": 36,
+    "events": 8,
+    "recent": [
+     {
+      "date": "2026-11-15",
+      "place": "Buipe town",
+      "deaths": 4,
+      "by": "GhanaConflictMonitor"
+     },
+     {
+      "date": "2026-10-13",
+      "place": "Sangba village",
+      "deaths": 2,
+      "by": "ghanaconflictmonitor.com"
+     },
+     {
+      "date": "2026-08-14",
+      "place": "Gushiegu district",
+      "deaths": 2,
+      "by": "ghanaconflictmonitor.com"
+     }
+    ]
+   },
+   "haiti": {
+    "best": 250,
+    "low": 189,
+    "high": 277,
+    "events": 48,
+    "recent": [
+     {
+      "date": "2026-11-14",
+      "place": "Saint-Marc town",
+      "deaths": 10,
+      "by": "Haiti Libre"
+     },
+     {
+      "date": "2026-11-13",
+      "place": "Port-au-Prince city",
+      "deaths": 1,
+      "by": "Haiti Libre"
+     },
+     {
+      "date": "2026-11-12",
+      "place": "Cité Soleil town",
+      "deaths": 1,
+      "by": "Haiti Libre"
+     }
+    ]
+   },
+   "honduras": {
+    "best": 4,
+    "low": 4,
+    "high": 4,
+    "events": 3,
+    "recent": [
+     {
+      "date": "2026-02-15",
+      "place": "El Progreso municipality",
+      "deaths": 1,
+      "by": "La Prensa"
+     },
+     {
+      "date": "2026-01-12",
+      "place": "San Pedro Sula town",
+      "deaths": 1,
+      "by": "La Prensa"
+     },
+     {
+      "date": "2026-01-04",
+      "place": "Sulaco municipality",
+      "deaths": 2,
+      "by": "El Heraldo"
+     }
+    ]
+   },
+   "india": {
+    "best": 147,
+    "low": 141,
+    "high": 150,
+    "events": 68,
+    "recent": [
+     {
+      "date": "2026-11-20",
+      "place": "Yurembam village",
+      "deaths": 1,
+      "by": "Press Trust of India"
+     },
+     {
+      "date": "2026-11-04",
+      "place": "Taodaijang village",
+      "deaths": 4,
+      "by": "Press Trust of India"
+     },
+     {
+      "date": "2026-10-17",
+      "place": "Keran sector",
+      "deaths": 2,
+      "by": "South Asia Terrorism Portal (SATP)"
+     }
+    ]
+   },
+   "papua": {
+    "best": 70,
+    "low": 66,
+    "high": 74,
+    "events": 32,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Kendari town",
+      "deaths": 1,
+      "by": "Amnesty International"
+     },
+     {
+      "date": "2026-10-23",
+      "place": "Kenyam district",
+      "deaths": 2,
+      "by": "Xinhua News Agency"
+     },
+     {
+      "date": "2026-10-09",
+      "place": "Maybrat regency",
+      "deaths": 3,
+      "by": "Xinhua News Agency"
+     }
+    ]
+   },
+   "israel-iran": {
+    "best": 4791,
+    "low": 4753,
+    "high": 5185,
+    "events": 1816,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Khan Younis town",
+      "deaths": 2,
+      "by": "Wafa"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Az-Zawayda village",
+      "deaths": 1,
+      "by": "Wafa"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Al-Burayij refugee camp",
+      "deaths": 1,
+      "by": "Palestinian Centre For Human Rights"
+     }
+    ]
+   },
+   "iraq": {
+    "best": 71,
+    "low": 71,
+    "high": 72,
+    "events": 30,
+    "recent": [
+     {
+      "date": "2026-11-22",
+      "place": "Diyālá province",
+      "deaths": 1,
+      "by": "Xinhua News Agency"
+     },
+     {
+      "date": "2026-11-13",
+      "place": "Kirkūk province",
+      "deaths": 3,
+      "by": "Xinhua News Agency"
+     },
+     {
+      "date": "2026-10-14",
+      "place": "Kirkūk town",
+      "deaths": 2,
+      "by": "Reuters News"
+     }
+    ]
+   },
+   "mexico": {
+    "best": 1144,
+    "low": 614,
+    "high": 1557,
+    "events": 1249,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Culiacán town",
+      "deaths": 1,
+      "by": "El Sol de Sinaloa"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Apaseo El Grande town",
+      "deaths": 1,
+      "by": "El Sol del Bajío"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Culiacán town",
+      "deaths": 1,
+      "by": "El Sol de Sinaloa"
+     }
+    ]
+   },
+   "mozambique": {
+    "best": 143,
+    "low": 98,
+    "high": 159,
+    "events": 55,
+    "recent": [
+     {
+      "date": "2026-11-29",
+      "place": "Mahari village",
+      "deaths": 5,
+      "by": "Carta de Mozambique"
+     },
+     {
+      "date": "2026-11-27",
+      "place": "Balama district",
+      "deaths": 3,
+      "by": "Carta de Mozambique"
+     },
+     {
+      "date": "2026-11-26",
+      "place": "Meloco town",
+      "deaths": 3,
+      "by": "Carta de Mozambique"
+     }
+    ]
+   },
+   "myanmar": {
+    "best": 1566,
+    "low": 1561,
+    "high": 1834,
+    "events": 498,
+    "recent": [
+     {
+      "date": "2026-11-29",
+      "place": "Indaw township",
+      "deaths": 3,
+      "by": "Assistance Association for Political Prisoners (AAPP)"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Papun township",
+      "deaths": 2,
+      "by": "Assistance Association for Political Prisoners (AAPP)"
+     },
+     {
+      "date": "2026-11-28",
+      "place": "Mrauk-U town",
+      "deaths": 31,
+      "by": "Mizzima News"
+     }
+    ]
+   },
+   "nigeria": {
+    "best": 1992,
+    "low": 1812,
+    "high": 2099,
+    "events": 379,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Awomama village",
+      "deaths": 3,
+      "by": "Zagazola"
+     },
+     {
+      "date": "2026-11-27",
+      "place": "Lokpauku village",
+      "deaths": 2,
+      "by": "The Premium Times"
+     },
+     {
+      "date": "2026-11-23",
+      "place": "Tumbuma Baba village",
+      "deaths": 8,
+      "by": "Zagazola"
+     }
+    ]
+   },
+   "pakistan": {
+    "best": 4709,
+    "low": 4389,
+    "high": 6693,
+    "events": 1347,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Mir Ali town",
+      "deaths": 8,
+      "by": "SATP"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Nag village",
+      "deaths": 6,
+      "by": "Agence France Presse"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Chagai district",
+      "deaths": 5,
+      "by": "SATP"
+     }
+    ]
+   },
+   "png": {
+    "best": 36,
+    "low": 36,
+    "high": 36,
+    "events": 11,
+    "recent": [
+     {
+      "date": "2026-11-17",
+      "place": "Mt Hagen town",
+      "deaths": 1,
+      "by": "Post-Courier"
+     },
+     {
+      "date": "2026-10-05",
+      "place": "Popondetta LLG",
+      "deaths": 1,
+      "by": "Post-Courier"
+     },
+     {
+      "date": "2026-09-23",
+      "place": "Porgera mine",
+      "deaths": 8,
+      "by": "RNZ"
+     }
+    ]
+   },
+   "peru": {
+    "best": 1,
+    "low": 1,
+    "high": 1,
+    "events": 1,
+    "recent": [
+     {
+      "date": "2026-04-04",
+      "place": "Cusco town",
+      "deaths": 1,
+      "by": "RPP"
+     }
+    ]
+   },
+   "philippines": {
+    "best": 92,
+    "low": 92,
+    "high": 95,
+    "events": 40,
+    "recent": [
+     {
+      "date": "2026-11-13",
+      "place": "Kuloy village",
+      "deaths": 1,
+      "by": "PNA (Philippines News Agency)"
+     },
+     {
+      "date": "2026-10-16",
+      "place": "Tapayan barangay",
+      "deaths": 4,
+      "by": "Mindanews"
+     },
+     {
+      "date": "2026-10-01",
+      "place": "Visayan Islands",
+      "deaths": 2,
+      "by": "Crisis Group"
+     }
+    ]
+   },
+   "ukraine": {
+    "best": 70345,
+    "low": 68561,
+    "high": 73009,
+    "events": 3226,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Kramatorsk raion",
+      "deaths": 7,
+      "by": "Russo-Ukrainian Warspotting"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Babka village",
+      "deaths": 5,
+      "by": "Russo-Ukrainian Warspotting"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Kramatorsk town",
+      "deaths": 3,
+      "by": "Ukrinform"
+     }
+    ]
+   },
+   "yemen": {
+    "best": 4090,
+    "low": 3371,
+    "high": 4276,
+    "events": 874,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Saram village",
+      "deaths": 3,
+      "by": "CIMP"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Akwan village",
+      "deaths": 3,
+      "by": "Yemen News Agency (SABA)"
+     },
+     {
+      "date": "2026-11-30",
+      "place": "Ghāfirah area",
+      "deaths": 3,
+      "by": "CIMP"
+     }
+    ]
+   },
+   "somalia": {
+    "best": 3373,
+    "low": 3359,
+    "high": 3868,
+    "events": 342,
+    "recent": [
+     {
+      "date": "2026-11-26",
+      "place": "Shaw village",
+      "deaths": 2,
+      "by": "Hiiraan Online"
+     },
+     {
+      "date": "2026-11-20",
+      "place": "Daynuuney town",
+      "deaths": 285,
+      "by": "Hiiraan Online"
+     },
+     {
+      "date": "2026-11-20",
+      "place": "Cali-Gaudud village",
+      "deaths": 1,
+      "by": "Hiiraan Online"
+     }
+    ]
+   },
+   "sudan": {
+    "best": 4942,
+    "low": 4780,
+    "high": 5302,
+    "events": 556,
+    "recent": [
+     {
+      "date": "2026-11-30",
+      "place": "Umm Badr town",
+      "deaths": 5,
+      "by": "Sudan War Monitor"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Between Fakoki and Ghubaysh",
+      "deaths": 8,
+      "by": "Agence France Presse"
+     },
+     {
+      "date": "2026-11-29",
+      "place": "Al Udayyah locality",
+      "deaths": 6,
+      "by": "Agence France Presse"
+     }
+    ]
+   },
+   "syria": {
+    "best": 104,
+    "low": 103,
+    "high": 104,
+    "events": 48,
+    "recent": [
+     {
+      "date": "2026-11-25",
+      "place": "Al Hasakah town",
+      "deaths": 4,
+      "by": "SOHR"
+     },
+     {
+      "date": "2026-11-24",
+      "place": "Baghuz at-Tahtani village",
+      "deaths": 2,
+      "by": "SOHR"
+     },
+     {
+      "date": "2026-10-21",
+      "place": "al-Buwayhij village",
+      "deaths": 1,
+      "by": "SOHR"
+     }
+    ]
+   },
+   "southern-thailand": {
+    "best": 44,
+    "low": 33,
+    "high": 44,
+    "events": 29,
+    "recent": [
+     {
+      "date": "2026-10-17",
+      "place": "Si Banphot subdistrict",
+      "deaths": 4,
+      "by": "Bangkok Post"
+     },
+     {
+      "date": "2026-10-17",
+      "place": "Ban Juerae",
+      "deaths": 1,
+      "by": "Bangkok Post"
+     },
+     {
+      "date": "2026-10-16",
+      "place": "Mai Kaen district",
+      "deaths": 1,
+      "by": "International Crisis Group"
+     }
+    ]
+   },
+   "turkey": {
+    "best": 3,
+    "low": 3,
+    "high": 5,
+    "events": 3,
+    "recent": [
+     {
+      "date": "2026-09-03",
+      "place": "İstanbul town",
+      "deaths": 1,
+      "by": "CE NoticiasFinancieras"
+     },
+     {
+      "date": "2026-06-23",
+      "place": "Sazagasi village",
+      "deaths": 1,
+      "by": "Asharq Al-Awsat"
+     },
+     {
+      "date": "2026-04-07",
+      "place": "İstanbul town",
+      "deaths": 1,
+      "by": "Reuters News"
+     }
+    ]
+   },
+   "venezuela": {
+    "best": 81,
+    "low": 81,
+    "high": 81,
+    "events": 4,
+    "recent": [
+     {
+      "date": "2026-01-03",
+      "place": "Caracas city",
+      "deaths": 77,
+      "by": "Ultimas Noticias"
+     },
+     {
+      "date": "2026-01-03",
+      "place": "Charallave town",
+      "deaths": 2,
+      "by": "Airwars"
+     },
+     {
+      "date": "2026-01-03",
+      "place": "Catia La Mar town",
+      "deaths": 1,
+      "by": "Airwars"
+     }
+    ]
+   },
+   "libya": {
+    "best": 3,
+    "low": 3,
+    "high": 3,
+    "events": 1,
+    "recent": [
+     {
+      "date": "2026-11-22",
+      "place": "Benghazi town",
+      "deaths": 3,
+      "by": "Arab News"
+     }
+    ]
+   }
+  },
+  "extra": [
+   {
+    "country": "Chad",
+    "deaths": 165
+   },
+   {
+    "country": "Guatemala",
+    "deaths": 34
+   },
+   {
+    "country": "Kenya",
+    "deaths": 29
+   }
+  ]
+ },
  "changes": [],
  "news": [
   {
    "date": "2026-12-30",
+   "topic": "Houthi–Saudi conflict",
+   "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+    },
+    {
+     "name": "Middle East Monitor",
+     "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Siege of Taiz",
+   "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
+   "sources": [
+    {
+     "name": "AFP via Arab News",
+     "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Attacks in Russia during the Russo-Ukrainian war",
+   "text": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Prisoners of war in the Russo-Ukrainian war",
+   "text": "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "2026 United States attack on Cuba",
+   "text": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-30",
    "topic": "",
    "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+   "ids": [
+    "israel-iran"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169088"
     }
-   ],
-   "ids": [
-    "israel-iran"
    ]
   },
   {
    "date": "2026-12-30",
    "topic": "",
-   "text": "South Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities (Data as of 17–27 Dec 2026)",
+   "text": "South Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities ·December 2026 (Data as of 17–27 Dec 2026)",
+   "ids": [
+    "sudan"
+   ],
    "via": "ReliefWeb",
    "sources": [
     {
      "name": "ReliefWeb",
      "url": "https://reliefweb.int/report/south-sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026"
     }
-   ],
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Sudan FM: Ethiopia has allowed its territory to be used by rebel groups | Border Disputes News",
    "ids": [
-    "sudan"
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "UK, Germany alarm at RSF attack on Sudan El Gedaref from Ethiopia",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Arab News | Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting-3018263"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Owerri plane crash: Nigerian co - pilot Benita Ndoms dies after Imo crash",
+   "ids": [
+    "nigeria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "US case for Cuba strike echoes the war on Iraq, Cuba ambassador tells Euronews",
+   "ids": [
+    "iraq"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews"
+    }
    ]
   },
   {
@@ -1437,76 +2808,423 @@
    "date": "2026-12-29",
    "topic": "",
    "text": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "ids": [
+    "israel-iran",
+    "yemen"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169087"
     }
-   ],
-   "ids": [
-    "israel-iran",
-    "yemen"
    ]
   },
   {
    "date": "2026-12-29",
    "topic": "",
    "text": "Sudan: WFP reaches fewer people as funding falls short",
+   "ids": [
+    "sudan"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169086"
     }
-   ],
-   "ids": [
-    "sudan"
    ]
   },
   {
    "date": "2026-12-29",
    "topic": "",
    "text": "Haitians want ‘future with hope’: UN deputy chief",
+   "ids": [
+    "haiti"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169084"
     }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Houthi–Saudi conflict",
+   "text": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+    }
    ],
+   "via": "Wikipedia",
    "ids": [
-    "haiti"
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Houthi–Saudi conflict",
+   "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Gaza war",
+   "text": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "sources": [
+    {
+     "name": "AFP via Gulf Times",
+     "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "2026 United States attack on Cuba",
+   "text": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "2026 United States attack on Cuba",
+   "text": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "2026 United States attack on Cuba",
+   "text": "American Airlines and Delta Air Lines cancel flights to Cuba following the U.S. strikes.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "2026 United States attack on Cuba",
+   "text": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Kyiv strikes, Kharkiv strikes",
+   "text": "Eight people are killed in Russian drone strikes in Kyiv and Barvinkove, Kharkiv Oblast, Ukraine. DTEK reports that the attacks caused power outages across Kyiv Oblast.",
+   "sources": [
+    {
+     "name": "AFP via France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Russian attacks on civilians in the Russo-Ukrainian war",
+   "text": "Three people are killed in a Russian drone strike on a bomb shelter in Shostka, Sumy Oblast, Ukraine.",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "2026 Bangladesh political violence",
+   "text": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
+   "sources": [
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "bangladesh"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Sudanese civil war, Amhara war",
+   "text": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
+   "sources": [
+    {
+     "name": "Mereja",
+     "url": "https://mereja.com/index/840927"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Houthi–Saudi conflict",
+   "text": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
+   "sources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Siege of Taiz",
+   "text": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Siege of Taiz",
+   "text": "A general of the Yemeni military is killed in combat while leading troops to break the siege.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "2026 Lebanon war",
+   "text": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "2026 Blue Nile campaign",
+   "text": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
+   "sources": [
+    {
+     "name": "AFP via Euronews",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "2026 Bangladesh political violence",
+   "text": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh.",
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "bangladesh"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "2026 Bangladesh political violence",
+   "text": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
+   "sources": [
+    {
+     "name": "bdnews24",
+     "url": "https://bdnews24.com/bangladesh/0nl28ak37u"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "bangladesh"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "2026 Bangladesh political violence",
+   "text": "At least 12 police personnel are injured and two police vehicles are vandalised when Awami League supporters attack officers in Bhanga Upazila, Faridpur District, Bangladesh.",
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/crime-justice/news/12-police-personnel-injured-awami-league-attack-faridpur-4371126"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "bangladesh"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Nigerian bandit conflict",
+   "text": "At least 21 people are killed, several are injured, and fifty women are abducted in a shooting and arson attack in Bukkuyum, Zamfara State, Nigeria.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "nigeria"
    ]
   },
   {
    "date": "2026-12-27",
    "topic": "",
    "text": "Escalating violence forces thousands to flee in Sudan",
+   "ids": [
+    "sudan"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169076"
     }
-   ],
-   "ids": [
-    "sudan"
    ]
   },
   {
    "date": "2026-12-25",
    "topic": "",
    "text": "Yemen: Women forced into roadside births amid funding cuts",
+   "ids": [
+    "yemen"
+   ],
    "via": "UN News",
    "sources": [
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169056"
     }
-   ],
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "",
+   "text": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
    "ids": [
-    "yemen"
+    "israel-iran",
+    "ukraine",
+    "afghanistan",
+    "haiti"
+   ],
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169066"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "",
+   "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "ids": [
+    "sudan"
+   ],
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169061"
+    }
    ]
   }
  ]
