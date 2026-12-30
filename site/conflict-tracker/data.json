@@ -1,0 +1,1513 @@
+{
+ "preview": true,
+ "updated": "2026-12-28T03:11:00Z",
+ "years": [
+  2025,
+  2026
+ ],
+ "conflicts": [
+  {
+   "id": "israel-iran",
+   "label": "Israel, Gaza, Lebanon and Iran",
+   "region": "Middle East",
+   "points": [
+    [
+     34.5,
+     31.5
+    ],
+    [
+     35.5,
+     33.5
+    ],
+    [
+     52,
+     33
+    ],
+    [
+     56.3,
+     26.6
+    ]
+   ],
+   "ucdp": [
+    "Israel",
+    "Palestine",
+    "Lebanon",
+    "Iran"
+   ],
+   "tier": 3,
+   "since": "1948",
+   "countries": [
+    "Israel",
+    "Palestine",
+    "Lebanon",
+    "Syria",
+    "Iran",
+    "Iraq",
+    "Yemen"
+   ],
+   "prev": "28,111",
+   "cur": "12,205",
+   "value": 12205,
+   "refs": []
+  },
+  {
+   "id": "myanmar",
+   "label": "Myanmar",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     95.5,
+     21.5
+    ],
+    [
+     97.5,
+     23.5
+    ]
+   ],
+   "ucdp": [
+    "Myanmar"
+   ],
+   "tier": 3,
+   "since": "1948",
+   "countries": [
+    "Myanmar",
+    "India",
+    "Bangladesh",
+    "Thailand",
+    "China"
+   ],
+   "prev": "15,917",
+   "cur": "10,594",
+   "value": 10594,
+   "refs": []
+  },
+  {
+   "id": "sudan",
+   "label": "Sudan and South Sudan",
+   "region": "Africa",
+   "points": [
+    [
+     30,
+     13
+    ],
+    [
+     25,
+     13.5
+    ],
+    [
+     35.5,
+     13.5
+    ],
+    [
+     31.5,
+     8
+    ]
+   ],
+   "ucdp": [
+    "Sudan",
+    "South Sudan"
+   ],
+   "tier": 3,
+   "since": "1955",
+   "countries": [
+    "Sudan",
+    "South Sudan",
+    "Egypt",
+    "Libya",
+    "Chad",
+    "Ethiopia",
+    "Central African Republic"
+   ],
+   "prev": "21,994–80,000+",
+   "cur": "14,790",
+   "value": 14790,
+   "refs": []
+  },
+  {
+   "id": "dr-congo",
+   "label": "DR Congo",
+   "region": "Africa",
+   "points": [
+    [
+     28.8,
+     -2
+    ],
+    [
+     30,
+     1.7
+    ]
+   ],
+   "ucdp": [
+    "DR Congo"
+   ],
+   "tier": 3,
+   "since": "1960",
+   "countries": [
+    "Democratic Republic of the Congo",
+    "Central African Republic",
+    "South Sudan",
+    "Rwanda",
+    "Burundi",
+    "Uganda"
+   ],
+   "prev": "7,737–10,000+",
+   "cur": "4,577",
+   "value": 4577,
+   "refs": []
+  },
+  {
+   "id": "somalia",
+   "label": "Somalia",
+   "region": "Africa",
+   "points": [
+    [
+     45,
+     3.5
+    ]
+   ],
+   "ucdp": [
+    "Somalia"
+   ],
+   "tier": 3,
+   "since": "1978",
+   "countries": [
+    "Somalia",
+    "Somaliland",
+    "Kenya",
+    "Ethiopia"
+   ],
+   "prev": "10,788",
+   "cur": "7,699",
+   "value": 7699,
+   "refs": []
+  },
+  {
+   "id": "sahel",
+   "label": "Sahel and Maghreb",
+   "region": "Africa",
+   "points": [
+    [
+     -3,
+     15.5
+    ],
+    [
+     -1.5,
+     12.8
+    ],
+    [
+     2.5,
+     14
+    ],
+    [
+     13,
+     12
+    ]
+   ],
+   "ucdp": [
+    "Mali",
+    "Burkina Faso",
+    "Niger",
+    "Benin",
+    "Togo"
+   ],
+   "tier": 3,
+   "since": "2002",
+   "countries": [
+    "Algeria",
+    "Benin",
+    "Burkina Faso",
+    "Cameroon",
+    "Chad",
+    "Ivory Coast",
+    "Libya",
+    "Mali",
+    "Mauritania",
+    "Morocco",
+    "Niger",
+    "Nigeria",
+    "Togo",
+    "Tunisia"
+   ],
+   "prev": "24,046",
+   "cur": "23,959",
+   "value": 23959,
+   "refs": []
+  },
+  {
+   "id": "mexico",
+   "label": "Mexico (cartels)",
+   "region": "Americas",
+   "points": [
+    [
+     -106,
+     25
+    ],
+    [
+     -102,
+     19.5
+    ]
+   ],
+   "ucdp": [
+    "Mexico"
+   ],
+   "tier": 3,
+   "since": "2006",
+   "countries": [
+    "Mexico",
+    "Belize",
+    "El Salvador",
+    "Honduras",
+    "Guatemala",
+    "Nicaragua",
+    "United States"
+   ],
+   "prev": "8,973–10,767",
+   "cur": "7,155",
+   "value": 7155,
+   "refs": []
+  },
+  {
+   "id": "yemen",
+   "label": "Yemen and Saudi Arabia",
+   "region": "Middle East",
+   "points": [
+    [
+     44.2,
+     15
+    ],
+    [
+     43,
+     17
+    ]
+   ],
+   "ucdp": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "tier": 3,
+   "since": "2011",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Israel"
+   ],
+   "prev": "2,940",
+   "cur": "14,751",
+   "value": 14751,
+   "refs": []
+  },
+  {
+   "id": "ukraine",
+   "label": "Russia and Ukraine",
+   "region": "Europe",
+   "points": [
+    [
+     37,
+     48.3
+    ],
+    [
+     35.5,
+     47.3
+    ],
+    [
+     36.5,
+     50.2
+    ]
+   ],
+   "ucdp": [
+    "Ukraine",
+    "Russia"
+   ],
+   "tier": 3,
+   "since": "2014",
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "Belarus"
+   ],
+   "prev": "80,245",
+   "cur": "57,817",
+   "value": 57817,
+   "refs": []
+  },
+  {
+   "id": "iran-internal",
+   "label": "Iran (internal)",
+   "region": "Middle East",
+   "points": [
+    [
+     60.8,
+     28
+    ],
+    [
+     46.8,
+     35.5
+    ]
+   ],
+   "ucdp": [],
+   "tier": 2,
+   "since": "1918",
+   "countries": [
+    "Iran",
+    "Iraq",
+    "Turkey"
+   ],
+   "prev": "63",
+   "cur": "7,060+",
+   "value": 7060,
+   "refs": []
+  },
+  {
+   "id": "pakistan",
+   "label": "Pakistan (insurgencies)",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     66,
+     28.5
+    ],
+    [
+     70.5,
+     33
+    ]
+   ],
+   "ucdp": [
+    "Pakistan"
+   ],
+   "tier": 2,
+   "since": "1948",
+   "countries": [
+    "Pakistan",
+    "Afghanistan",
+    "Iran"
+   ],
+   "prev": "985",
+   "cur": "2,543",
+   "value": 2543,
+   "refs": []
+  },
+  {
+   "id": "ethiopia",
+   "label": "Ethiopia",
+   "region": "Africa",
+   "points": [
+    [
+     38,
+     11.5
+    ],
+    [
+     37.5,
+     8.5
+    ]
+   ],
+   "ucdp": [
+    "Ethiopia"
+   ],
+   "tier": 2,
+   "since": "1961",
+   "countries": [
+    "Ethiopia",
+    "Eritrea",
+    "Somalia",
+    "Sudan"
+   ],
+   "prev": "6,332",
+   "cur": "7,417",
+   "value": 7417,
+   "refs": []
+  },
+  {
+   "id": "colombia",
+   "label": "Colombia",
+   "region": "Americas",
+   "points": [
+    [
+     -76.5,
+     2.8
+    ],
+    [
+     -73,
+     8.3
+    ]
+   ],
+   "ucdp": [
+    "Colombia"
+   ],
+   "tier": 2,
+   "since": "1964",
+   "countries": [
+    "Colombia",
+    "Venezuela",
+    "Ecuador"
+   ],
+   "prev": "2,293",
+   "cur": "2,022",
+   "value": 2022,
+   "refs": []
+  },
+  {
+   "id": "afghanistan",
+   "label": "Afghanistan",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     62.5,
+     31
+    ],
+    [
+     69.3,
+     33.5
+    ]
+   ],
+   "ucdp": [
+    "Afghanistan"
+   ],
+   "tier": 2,
+   "since": "1978",
+   "countries": [
+    "Afghanistan",
+    "Pakistan",
+    "Tajikistan"
+   ],
+   "prev": "4,409",
+   "cur": "6,442",
+   "value": 6442,
+   "refs": []
+  },
+  {
+   "id": "ecuador",
+   "label": "Ecuador",
+   "region": "Americas",
+   "points": [
+    [
+     -79.9,
+     -2
+    ]
+   ],
+   "ucdp": [
+    "Ecuador"
+   ],
+   "tier": 2,
+   "since": "1993",
+   "countries": [
+    "Ecuador",
+    "Colombia"
+   ],
+   "prev": "4,059",
+   "cur": "3,603",
+   "value": 3603,
+   "refs": []
+  },
+  {
+   "id": "nigeria",
+   "label": "Nigeria (internal)",
+   "region": "Africa",
+   "points": [
+    [
+     8.7,
+     8
+    ],
+    [
+     6.5,
+     12
+    ]
+   ],
+   "ucdp": [
+    "Nigeria"
+   ],
+   "tier": 2,
+   "since": "1998",
+   "countries": [
+    "Nigeria",
+    "Niger",
+    "Cameroon",
+    "Chad"
+   ],
+   "prev": "3,200",
+   "cur": "3,670",
+   "value": 3670,
+   "refs": []
+  },
+  {
+   "id": "venezuela",
+   "label": "Venezuela",
+   "region": "Americas",
+   "points": [
+    [
+     -66,
+     8
+    ]
+   ],
+   "ucdp": [
+    "Venezuela"
+   ],
+   "tier": 2,
+   "since": "2010",
+   "countries": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "prev": "2,602",
+   "cur": "444",
+   "value": 444,
+   "refs": []
+  },
+  {
+   "id": "syria",
+   "label": "Syria",
+   "region": "Middle East",
+   "points": [
+    [
+     38,
+     35
+    ]
+   ],
+   "ucdp": [
+    "Syria"
+   ],
+   "tier": 2,
+   "since": "2011",
+   "countries": [
+    "Syria",
+    "Israel",
+    "Lebanon",
+    "Iraq",
+    "Turkey"
+   ],
+   "prev": "8,837",
+   "cur": "1,909",
+   "value": 1909,
+   "refs": []
+  },
+  {
+   "id": "cameroon",
+   "label": "Cameroon",
+   "region": "Africa",
+   "points": [
+    [
+     10,
+     6
+    ]
+   ],
+   "ucdp": [
+    "Cameroon"
+   ],
+   "tier": 2,
+   "since": "2012",
+   "countries": [
+    "Cameroon",
+    "Nigeria",
+    "Niger",
+    "Chad"
+   ],
+   "prev": "1,966",
+   "cur": "1,887",
+   "value": 1887,
+   "refs": []
+  },
+  {
+   "id": "car",
+   "label": "Central African Republic",
+   "region": "Africa",
+   "points": [
+    [
+     21,
+     6.5
+    ]
+   ],
+   "ucdp": [
+    "Central African Republic"
+   ],
+   "tier": 2,
+   "since": "2012",
+   "countries": [
+    "Central African Republic",
+    "Cameroon",
+    "Democratic Republic of the Congo",
+    "South Sudan"
+   ],
+   "prev": "1,276",
+   "cur": "567",
+   "value": 567,
+   "refs": []
+  },
+  {
+   "id": "haiti",
+   "label": "Haiti",
+   "region": "Americas",
+   "points": [
+    [
+     -72.4,
+     18.7
+    ]
+   ],
+   "ucdp": [
+    "Haiti"
+   ],
+   "tier": 2,
+   "since": "2018",
+   "countries": [
+    "Haiti"
+   ],
+   "prev": "4,828",
+   "cur": "3,698",
+   "value": 3698,
+   "refs": []
+  },
+  {
+   "id": "kurdish",
+   "label": "Kurdish conflicts",
+   "region": "Middle East",
+   "points": [
+    [
+     44,
+     37
+    ]
+   ],
+   "ucdp": [],
+   "tier": 1,
+   "since": "1918",
+   "countries": [
+    "Iran",
+    "Iraq",
+    "Syria",
+    "Turkey"
+   ],
+   "prev": "300",
+   "cur": "40+",
+   "value": 40,
+   "refs": []
+  },
+  {
+   "id": "turkey",
+   "label": "Turkey",
+   "region": "Middle East",
+   "points": [
+    [
+     40,
+     38
+    ]
+   ],
+   "ucdp": [
+    "Turkey"
+   ],
+   "tier": 1,
+   "since": "1921",
+   "countries": [
+    "Turkey",
+    "Syria",
+    "Iraq"
+   ],
+   "prev": "300",
+   "cur": "5",
+   "value": 5,
+   "refs": []
+  },
+  {
+   "id": "jamaica",
+   "label": "Jamaica",
+   "region": "Americas",
+   "points": [
+    [
+     -77.2,
+     18
+    ]
+   ],
+   "ucdp": [
+    "Jamaica"
+   ],
+   "tier": 1,
+   "since": "1943",
+   "countries": [
+    "Jamaica"
+   ],
+   "prev": "297",
+   "cur": "260",
+   "value": 260,
+   "refs": []
+  },
+  {
+   "id": "kashmir",
+   "label": "Kashmir",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     75,
+     34
+    ]
+   ],
+   "ucdp": [],
+   "tier": 1,
+   "since": "1947",
+   "countries": [
+    "India",
+    "Pakistan",
+    "China"
+   ],
+   "prev": "975",
+   "cur": "295",
+   "value": 295,
+   "refs": []
+  },
+  {
+   "id": "india",
+   "label": "India (insurgencies)",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     81.5,
+     19.5
+    ],
+    [
+     93.9,
+     24.8
+    ]
+   ],
+   "ucdp": [
+    "India"
+   ],
+   "tier": 1,
+   "since": "1954",
+   "countries": [
+    "India",
+    "Myanmar",
+    "Bhutan"
+   ],
+   "prev": "980",
+   "cur": "612",
+   "value": 612,
+   "refs": []
+  },
+  {
+   "id": "papua",
+   "label": "Indonesian Papua",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     137.5,
+     -4
+    ]
+   ],
+   "ucdp": [
+    "Indonesia"
+   ],
+   "tier": 1,
+   "since": "1962",
+   "countries": [
+    "Indonesia"
+   ],
+   "prev": "259",
+   "cur": "397",
+   "value": 397,
+   "refs": []
+  },
+  {
+   "id": "philippines",
+   "label": "Philippines",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     124.5,
+     7.5
+    ]
+   ],
+   "ucdp": [
+    "Philippines"
+   ],
+   "tier": 1,
+   "since": "1969",
+   "countries": [
+    "Philippines"
+   ],
+   "prev": "537",
+   "cur": "447",
+   "value": 447,
+   "refs": []
+  },
+  {
+   "id": "bangladesh",
+   "label": "Bangladesh",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     92.2,
+     22.5
+    ]
+   ],
+   "ucdp": [
+    "Bangladesh"
+   ],
+   "tier": 1,
+   "since": "1972",
+   "countries": [
+    "Bangladesh",
+    "Myanmar",
+    "India"
+   ],
+   "prev": "369",
+   "cur": "358",
+   "value": 358,
+   "refs": []
+  },
+  {
+   "id": "cabinda",
+   "label": "Angola (Cabinda)",
+   "region": "Africa",
+   "points": [
+    [
+     12.4,
+     -5
+    ]
+   ],
+   "ucdp": [
+    "Angola"
+   ],
+   "tier": 1,
+   "since": "1975",
+   "countries": [
+    "Angola"
+   ],
+   "prev": "200",
+   "cur": "27",
+   "value": 27,
+   "refs": []
+  },
+  {
+   "id": "png",
+   "label": "Papua New Guinea",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     143.5,
+     -6
+    ]
+   ],
+   "ucdp": [
+    "Papua New Guinea"
+   ],
+   "tier": 1,
+   "since": "1988",
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "prev": "142",
+   "cur": "237",
+   "value": 237,
+   "refs": []
+  },
+  {
+   "id": "brazil",
+   "label": "Brazil",
+   "region": "Americas",
+   "points": [
+    [
+     -43.3,
+     -22.8
+    ]
+   ],
+   "ucdp": [
+    "Brazil"
+   ],
+   "tier": 1,
+   "since": "1992",
+   "countries": [
+    "Brazil"
+   ],
+   "prev": "130+",
+   "cur": "12+",
+   "value": 12,
+   "refs": []
+  },
+  {
+   "id": "iraq",
+   "label": "Iraq",
+   "region": "Middle East",
+   "points": [
+    [
+     43.7,
+     33.8
+    ]
+   ],
+   "ucdp": [
+    "Iraq"
+   ],
+   "tier": 1,
+   "since": "2003",
+   "countries": [
+    "Iraq"
+   ],
+   "prev": "576",
+   "cur": "502",
+   "value": 502,
+   "refs": []
+  },
+  {
+   "id": "libya",
+   "label": "Libya",
+   "region": "Africa",
+   "points": [
+    [
+     14,
+     31.5
+    ]
+   ],
+   "ucdp": [
+    "Libya"
+   ],
+   "tier": 1,
+   "since": "2011",
+   "countries": [
+    "Libya"
+   ],
+   "prev": "282",
+   "cur": "217",
+   "value": 217,
+   "refs": []
+  },
+  {
+   "id": "mozambique",
+   "label": "Mozambique (Cabo Delgado)",
+   "region": "Africa",
+   "points": [
+    [
+     39.7,
+     -12
+    ]
+   ],
+   "ucdp": [
+    "Mozambique"
+   ],
+   "tier": 1,
+   "since": "2017",
+   "countries": [
+    "Mozambique",
+    "Tanzania"
+   ],
+   "prev": "824",
+   "cur": "673",
+   "value": 673,
+   "refs": []
+  },
+  {
+   "id": "honduras",
+   "label": "Honduras",
+   "region": "Americas",
+   "points": [
+    [
+     -86.8,
+     14.8
+    ]
+   ],
+   "ucdp": [
+    "Honduras"
+   ],
+   "tier": 1,
+   "since": "2022",
+   "countries": [
+    "Honduras"
+   ],
+   "prev": "562",
+   "cur": "698",
+   "value": 698,
+   "refs": []
+  },
+  {
+   "id": "ghana",
+   "label": "Ghana",
+   "region": "Africa",
+   "points": [
+    [
+     -0.8,
+     9.8
+    ]
+   ],
+   "ucdp": [
+    "Ghana"
+   ],
+   "tier": 0,
+   "since": "1957",
+   "countries": [
+    "Ghana"
+   ],
+   "prev": "0+",
+   "cur": "20",
+   "value": 20,
+   "refs": []
+  },
+  {
+   "id": "sabah",
+   "label": "Sabah, Malaysia",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     118,
+     5.3
+    ]
+   ],
+   "ucdp": [
+    "Malaysia"
+   ],
+   "tier": 0,
+   "since": "1962",
+   "countries": [
+    "Malaysia",
+    "Philippines"
+   ],
+   "prev": "3–6",
+   "cur": "3+",
+   "value": 3,
+   "refs": []
+  },
+  {
+   "id": "western-sahara",
+   "label": "Western Sahara",
+   "region": "Africa",
+   "points": [
+    [
+     -13,
+     25
+    ]
+   ],
+   "ucdp": [
+    "Morocco",
+    "Western Sahara"
+   ],
+   "tier": 0,
+   "since": "1970",
+   "countries": [
+    "Morocco",
+    "Sahrawi Republic"
+   ],
+   "prev": "54",
+   "cur": "13",
+   "value": 13,
+   "refs": []
+  },
+  {
+   "id": "laos",
+   "label": "Laos",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     103,
+     19
+    ]
+   ],
+   "ucdp": [
+    "Laos"
+   ],
+   "tier": 0,
+   "since": "1975",
+   "countries": [
+    "Laos"
+   ],
+   "prev": "5–75",
+   "cur": "1",
+   "value": 1,
+   "refs": []
+  },
+  {
+   "id": "peru",
+   "label": "Peru",
+   "region": "Americas",
+   "points": [
+    [
+     -74,
+     -12.3
+    ]
+   ],
+   "ucdp": [
+    "Peru"
+   ],
+   "tier": 0,
+   "since": "1980",
+   "countries": [
+    "Peru"
+   ],
+   "prev": "47",
+   "cur": "44",
+   "value": 44,
+   "refs": []
+  },
+  {
+   "id": "casamance",
+   "label": "Senegal (Casamance)",
+   "region": "Africa",
+   "points": [
+    [
+     -15.5,
+     12.8
+    ]
+   ],
+   "ucdp": [
+    "Senegal"
+   ],
+   "tier": 0,
+   "since": "1982",
+   "countries": [
+    "Senegal",
+    "Gambia"
+   ],
+   "prev": "6",
+   "cur": "5",
+   "value": 5,
+   "refs": []
+  },
+  {
+   "id": "armenia-azerbaijan",
+   "label": "Armenia and Azerbaijan",
+   "region": "Europe",
+   "points": [
+    [
+     46.3,
+     39.8
+    ]
+   ],
+   "ucdp": [
+    "Armenia",
+    "Azerbaijan"
+   ],
+   "tier": 0,
+   "since": "1988",
+   "countries": [
+    "Armenia",
+    "Azerbaijan"
+   ],
+   "prev": "8",
+   "cur": "3",
+   "value": 3,
+   "refs": []
+  },
+  {
+   "id": "north-caucasus",
+   "label": "North Caucasus",
+   "region": "Europe",
+   "points": [
+    [
+     45.5,
+     43
+    ]
+   ],
+   "ucdp": [],
+   "tier": 0,
+   "since": "1991",
+   "countries": [
+    "Russia",
+    "Azerbaijan",
+    "Georgia"
+   ],
+   "prev": "9",
+   "cur": "3",
+   "value": 3,
+   "refs": []
+  },
+  {
+   "id": "southern-thailand",
+   "label": "Southern Thailand",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     101.3,
+     6.4
+    ]
+   ],
+   "ucdp": [
+    "Thailand"
+   ],
+   "tier": 0,
+   "since": "2004",
+   "countries": [
+    "Thailand"
+   ],
+   "prev": "51",
+   "cur": "51",
+   "value": 51,
+   "refs": []
+  },
+  {
+   "id": "paraguay",
+   "label": "Paraguay",
+   "region": "Americas",
+   "points": [
+    [
+     -57,
+     -23
+    ]
+   ],
+   "ucdp": [
+    "Paraguay"
+   ],
+   "tier": 0,
+   "since": "2005",
+   "countries": [
+    "Paraguay"
+   ],
+   "prev": "2",
+   "cur": "1",
+   "value": 1,
+   "refs": []
+  },
+  {
+   "id": "egypt",
+   "label": "Egypt",
+   "region": "Africa",
+   "points": [
+    [
+     33.7,
+     30
+    ]
+   ],
+   "ucdp": [
+    "Egypt"
+   ],
+   "tier": 0,
+   "since": "2013",
+   "countries": [
+    "Egypt"
+   ],
+   "prev": "53",
+   "cur": "18",
+   "value": 18,
+   "refs": []
+  },
+  {
+   "id": "el-salvador",
+   "label": "El Salvador",
+   "region": "Americas",
+   "points": [
+    [
+     -89,
+     13.7
+    ]
+   ],
+   "ucdp": [
+    "El Salvador"
+   ],
+   "tier": 0,
+   "since": "2022",
+   "countries": [
+    "El Salvador"
+   ],
+   "prev": "11",
+   "cur": "9",
+   "value": 9,
+   "refs": []
+  },
+  {
+   "id": "sri-lanka",
+   "label": "Sri Lanka",
+   "region": "Asia-Pacific",
+   "points": [
+    [
+     80,
+     6.9
+    ]
+   ],
+   "ucdp": [
+    "Sri Lanka"
+   ],
+   "tier": 0,
+   "since": "2023",
+   "countries": [
+    "Sri Lanka"
+   ],
+   "prev": "60",
+   "cur": "26–38",
+   "value": 26,
+   "refs": []
+  }
+ ],
+ "changes": [],
+ "news": [
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169088"
+    }
+   ],
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "South Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities (Data as of 17–27 Dec 2026)",
+   "via": "ReliefWeb",
+   "sources": [
+    {
+     "name": "ReliefWeb",
+     "url": "https://reliefweb.int/report/south-sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026"
+    }
+   ],
+   "ids": [
+    "sudan"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "2026 Strait of Hormuz crisis, Iran–South Korea relations",
+   "text": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Houthi–Saudi conflict",
+   "text": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "2026 United States attack on Cuba",
+   "text": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+   "sources": [
+    {
+     "name": "Miami Herald",
+     "url": "https://www.miamiherald.com/news/business/article318773303.html"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": []
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Haitian conflict",
+   "text": "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
+    },
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "haiti"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Boko Haram insurgency",
+   "text": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sahel",
+    "nigeria",
+    "cameroon"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169087"
+    }
+   ],
+   "ids": [
+    "israel-iran",
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Sudan: WFP reaches fewer people as funding falls short",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169086"
+    }
+   ],
+   "ids": [
+    "sudan"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Haitians want ‘future with hope’: UN deputy chief",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169084"
+    }
+   ],
+   "ids": [
+    "haiti"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "",
+   "text": "Escalating violence forces thousands to flee in Sudan",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169076"
+    }
+   ],
+   "ids": [
+    "sudan"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "",
+   "text": "Yemen: Women forced into roadside births amid funding cuts",
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169056"
+    }
+   ],
+   "ids": [
+    "yemen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steve Gregory</title>
+<meta name="claude:search" content="A personal landing page that leads to a daily global conflict tracker and introduces a coming page on land logistics technology. White page with serif headlines and a red heat map of the world. Also called a home page or portfolio front page.">
+<meta name="description" content="Tracking armed conflict around the world and the technology that moves and supplies land forces.">
+<meta property="og:title" content="Steve Gregory">
+<meta property="og:description" content="Tracking armed conflict around the world and the technology that moves and supplies land forces.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://steve-gregory036.github.io/">
+<meta property="og:image" content="https://steve-gregory036.github.io/conflict-tracker/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#b9c4c9,#40525b);--panel:light-dark(#e3ecf0,#1a272e);--land:light-dark(#d3dbdf,#33444d);--red:light-dark(#c90e06,#ff6b5e);--t0:light-dark(#ee8d8d,#a83a38);--t1:light-dark(#dc4140,#e25553);--t2:light-dark(#a32424,#f59b96);--t3:light-dark(#4d0f0f,#ffe3e0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.06;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}.soft{color:var(--soft)}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.band{padding-top:0;padding-bottom:clamp(20px,3vw,36px)}.tab{width:48px;height:14px;background:var(--red);margin-bottom:26px}
+h1{font-size:clamp(34px,5vw,52px)}header p{margin-top:12px}
+</style>
+<header class="band"><div class="in"><div class="tab"></div><h1>Steve Gregory</h1>
+<p>Tracking armed conflict around the world, and the technology that moves and supplies land forces.</p></div></header>
+<style>
+.track{background:var(--panel);color:inherit;text-decoration:none;display:block}
+.track svg{display:block;width:100%}.track .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
+h2{font-size:clamp(26px,3.4vw,38px)}.track p{margin-top:12px}.go{display:inline-flex;align-items:center;min-height:48px;margin-top:20px;padding:0 20px;background:var(--ink);color:var(--bg);border-radius:4px;font-weight:600}
+.track:hover .go{background:var(--red)}@media(max-width:760px){.track .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<a class="band track" id="tracker" href="conflict-tracker/index.html"><div class="in"><svg id="map" aria-hidden="true"></svg>
+<div><h2>Global conflict tracker</h2><p id="count">Every armed conflict in the world on one map, with death tolls compared across sources.</p><p id="when" class="soft">Updated every morning.</p><span class="go">Open the tracker</span></div></div></a>
+<section class="band"><div class="in"><h2>Land logistics technology</h2>
+<p style="margin-top:12px">A second tracker is on the way. It will follow the technology changing how land forces are moved, supplied and repaired: autonomous vehicles, cargo drones, power and fuel, 3D-printed parts and predictive maintenance.</p>
+<p class="soft" style="margin-top:12px">Coming next.</p></div></section>
+</main>
+<footer class="band" style="padding-top:0"><div class="in"><p class="soft" style="font-size:14px;border-top:1px solid var(--line);padding-top:16px;max-width:none">A personal site built from public sources. It does not represent the views of any employer or organisation.</p></div></footer>
+<script src="conflict-tracker/vendor/d3.min.js"></script>
+<script src="conflict-tracker/vendor/topojson-client.min.js"></script>
+<script>
+{
+let D,land;const map=document.getElementById('map');
+const draw=()=>{
+ if(!D)return;const W=map.clientWidth,H=Math.round(W*.54),box=[];
+ for(let i=0;i<=20;i++){const x=-122+282*i/20,y=-46+112*i/20;box.push([x,-46],[x,66],[-122,y],[160,y])}
+ const pr=d3.geoNaturalEarth1().rotate([-11,0]).fitExtent([[2,2],[W-2,H-2]],{type:'MultiPoint',coordinates:box}).clipExtent([[0,0],[W,H]]),path=d3.geoPath(pr);
+ const s=d3.select(map).attr('viewBox',`0 0 ${W} ${H}`).attr('height',H);s.selectAll('*').remove();
+ s.selectAll('path').data(land).join('path').attr('d',path).attr('fill','var(--land)').attr('stroke','var(--panel)').attr('stroke-width',.6);
+ const k=Math.max(.5,W/900),rad=[8,12,18,26];
+ for(const c of [...D.conflicts].sort((a,b)=>b.tier-a.tier))for(const p of c.points){const q=pr(p);if(q)for(const [r,a] of [[1,.15],[.72,.24],[.46,.42],[.22,1]])s.append('circle').attr('cx',q[0]).attr('cy',q[1]).attr('r',rad[c.tier]*k*r).attr('fill',`var(--t${c.tier})`).attr('fill-opacity',a)}
+};
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const ro=new ResizeObserver(draw);
+Promise.all([get('conflict-tracker/data.json'),get('conflict-tracker/vendor/world-110m.json')]).then(([d,w])=>{
+ D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');
+ const n=d.conflicts.length,m=d.conflicts.filter(c=>c.tier===3).length,day=new Date(d.updated).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
+ document.getElementById('count').textContent=`${n} armed conflicts on one map, ${m} of them major wars, with death tolls compared across sources.`;
+ document.getElementById('when').textContent=d.preview?`Preview figures from ${day}.`:`Last updated ${day}.`;
+ ro.observe(map);
+}).catch(e=>{console.error(e);map.style.display='none'});
+}
+</script>
+</body>
+</html>
