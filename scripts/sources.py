@@ -14,7 +14,7 @@ VIOLENCE = re.compile(r"\b(kill|dead|death|die[sd]?\b|attack|strike|airstrike|ai
                       r"|missile|shell(ed|ing)|bomb|war\b|wartorn|ceasefire|truce|displac|offensive|army|insurgen|violen|hostage|massacre"
                       r"|peacekeep|siege|besieged|armed|conflict|gunm[ae]n|shot|shoot|front ?line|invasion|cartel)", re.I)
 
-NOISE = re.compile(r"\b(plane|aircraft|bus|car|train|road) (crash|accident)|earthquake|cyclone|hurricane|football|cricket|soccer|box office|review:|Cuba", re.I)
+NOISE = re.compile(r"\b(plane|aircraft|bus|car|train|road) (crash|accident)|avalanche|landslide|relief fund|earthquake|cyclone|hurricane|football|cricket|soccer|box office|review:|Cuba", re.I)
 
 
 def get(url, tries=3, timeout=90):

@@ -182,6 +182,8 @@ def gather(cfg, old, today, wiki):
             print(name, "unavailable:", e)
             got = [n for n in old.get("news", []) if n.get("via") == name and n["date"] >= str(today - timedelta(days=7))]
             status[name] = False
+        if name == "GDELT" and status[name]:  # it often answers only some searches, so keep the last few days
+            got += [n for n in old.get("news", []) if n.get("via") == name and n["date"] >= str(today - timedelta(days=3)) and not src.NOISE.search(n["text"])]
         print(f"{name}: {len(got)} reports")
         news += got
     if not any(v for k, v in status.items() if k != "Wikipedia"):

@@ -35,7 +35,7 @@
 {"id": "libya", "match": "^Libya", "label": "Libya", "region": "Africa", "points": [[14, 31.5]], "ucdp": ["Libya"], "terms": ["Libya", "Libyan", "Tripoli"]},
 {"id": "mozambique", "match": "Cabo Delgado", "label": "Mozambique (Cabo Delgado)", "region": "Africa", "points": [[39.7, -12]], "ucdp": ["Mozambique"], "terms": ["Mozambique", "Cabo Delgado"]},
 {"id": "honduras", "match": "^Hondura", "label": "Honduras", "region": "Americas", "points": [[-86.8, 14.8]], "ucdp": ["Honduras"], "terms": ["Honduras", "Honduran"]},
-{"id": "ghana", "match": "Ghana", "label": "Ghana", "region": "Africa", "points": [[-0.8, 9.8]], "ucdp": ["Ghana"], "terms": ["Bawku", "Ghana"]},
+{"id": "ghana", "match": "Ghana|Bawku", "label": "Ghana", "region": "Africa", "points": [[-0.8, 9.8]], "ucdp": ["Ghana"], "terms": ["Bawku", "Ghana"]},
 {"id": "sabah", "match": "Sabah", "label": "Sabah, Malaysia", "region": "Asia-Pacific", "points": [[118, 5.3]], "ucdp": ["Malaysia"], "terms": ["Sabah"]},
 {"id": "western-sahara", "match": "^Western Sahara", "label": "Western Sahara", "region": "Africa", "points": [[-13, 25]], "ucdp": ["Morocco", "Western Sahara"], "terms": ["Western Sahara", "Polisario"]},
 {"id": "laos", "match": "Laos", "label": "Laos", "region": "Asia-Pacific", "points": [[103, 19]], "ucdp": ["Laos"], "terms": ["Laos"]},
