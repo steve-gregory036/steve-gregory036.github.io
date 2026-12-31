@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:25:34Z",
+ "updated": "2026-12-31T20:11:47Z",
  "years": [
   2025,
   2026
@@ -8,8 +8,8 @@
   "Wikipedia": true,
   "UCDP": true,
   "UN News": true,
-  "ReliefWeb": true,
-  "GDELT": true
+  "ReliefWeb": false,
+  "GDELT": false
  },
  "conflicts": [
   {
@@ -2523,6 +2523,41 @@
  "changes": [],
  "news": [
   {
+   "date": "2026-12-31",
+   "topic": "Sudanese civil war",
+   "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
+   "sources": [
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322974"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sudan"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Sudanese civil war",
+   "text": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "sources": [
+    {
+     "name": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sudan",
+    "ukraine"
+   ]
+  },
+  {
    "date": "2026-12-30",
    "topic": "Houthi–Saudi conflict",
    "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
@@ -2555,7 +2590,22 @@
   {
    "date": "2026-12-30",
    "topic": "Attacks in Russia during the Russo-Ukrainian war",
-   "text": "Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia.",
+   "text": "Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia.",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Kharkiv strikes, Kryvyi Rih strikes, Kyiv strikes, Odesa strikes, Russian strikes against Ukrainian infrastructure",
+   "text": "Ukrainian regional authorities report that Russian attacks have killed at least eight civilians, injured dozens more, and disrupted utilities in Kharkiv, Kryvyi Rih, Kyiv, and Odesa.",
    "sources": [
     {
      "name": "CNN",
