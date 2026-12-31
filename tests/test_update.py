@@ -1,4 +1,5 @@
 import json, sys, unittest
+from collections import defaultdict
 from datetime import date
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +26,11 @@ class T(unittest.TestCase):
         self.assertEqual(by["png"]["label"], "Papua New Guinea")
         self.assertEqual(by["iran-internal"]["cur"], "7,060+")
         u.check(r)
+
+    def test_name_after_an_empty_bullet(self):
+        html = fixture.page().replace('<li><a href="#">Ethnic conflict in Ghana</a>', '<li></li><li><a href="#">Ethnic conflict in Ghana</a>')
+        r, *_ = u.parse_conflicts(html, CFG, CC)
+        self.assertEqual([x["label"] for x in r if x["since"] == "1957"], ["Ghana"])
 
     def test_new_year_columns(self):
         r, years, _ = rows(years=(2026, 2027))
@@ -96,11 +102,12 @@ class T(unittest.TestCase):
         self.assertEqual(ids("Famine projected in South Sudan"), ["sudan"])
 
     def test_gdelt_keeps_named_outlets_only(self):
-        arts = [{"url": "https://www.reuters.com/a", "title": "Drone strike kills 10 in Sudan , army says", "domain": "reuters.com", "seendate": "20261230T010000Z"},
+        arts = [{"url": "https://www.reuters.com/a", "title": "Reuters | Drone strike kills 10 in Sudan , army says", "domain": "reuters.com", "seendate": "20261230T010000Z"},
                 {"url": "https://spam.example/a", "title": "Sudan attack", "domain": "spam.example", "seendate": "20261230T010000Z"},
                 {"url": "https://www.bbc.com/b", "title": "Sudan wins football cup", "domain": "bbc.com", "seendate": "20261230T010000Z"},
+                {"url": "https://www.bbc.com/c", "title": "Nigerian pilot dies after plane crash", "domain": "bbc.com", "seendate": "20261230T010000Z"},
                 {"url": "javascript:x", "title": "Sudan attack", "domain": "apnews.com", "seendate": "20261230T010000Z"}]
-        got = src.gdelt_items(json.dumps({"articles": arts}), "sudan", src.matcher(CFG), {"reuters.com": "Reuters", "bbc.com": "BBC", "apnews.com": "AP"})
+        got = src.gdelt_items(json.dumps({"articles": arts}), src.matcher(CFG), {"reuters.com": "Reuters", "bbc.com": "BBC", "apnews.com": "AP"}, defaultdict(set))
         self.assertEqual([(g["date"], g["text"]) for g in got], [("2026-12-30", "Drone strike kills 10 in Sudan, army says")])
 
     def test_wikipedia_alone_is_refused(self):

@@ -94,10 +94,13 @@ def parse_conflicts(html, cfg, countries):
                 skipped += 1
                 continue
             cell = cells[col["Conflict"]]
-            li = cell.find("li")
-            name = re.sub(r"\s*\((since|tribal|crisis)[^)]*\)", "", own_text(li) if li else clean(cell.get_text()))
+            whole = clean(cell.get_text(" "))
+            top = next((t for t in map(own_text, cell.find_all("li")) if t), whole)
+            name = re.sub(r"\s*\((since|tribal|crisis)[^)]*\)", "", top)
             place = [clean(a.get_text()) for a in cells[col["Location"]].find_all("a") if clean(a.get_text())]
             hit = next((c for c in cfg if c["id"] not in used and re.search(c["match"], name, re.I)), None)
+            if not name:
+                name = ", ".join(place[:2]) or "Unnamed conflict"
             if hit:
                 used.add(hit["id"])
                 base = {k: hit[k] for k in ("id", "label", "region", "points", "ucdp")}
@@ -188,8 +191,9 @@ def gather(cfg, old, today, wiki):
     seen, out = set(), []
     order = {"Wikipedia": 0, "UN News": 1, "ReliefWeb": 2, "GDELT": 3}
     for n in sorted(sorted(news, key=lambda n: order[n["via"]]), key=lambda n: n["date"], reverse=True):
-        if n["sources"][0]["url"] not in seen:
-            seen.add(n["sources"][0]["url"])
+        key = re.sub(r"\W+", "", n["text"].lower())[:60]
+        if n["sources"][0]["url"] not in seen and key not in seen:
+            seen |= {n["sources"][0]["url"], key}
             out.append(n)
     return status, ucdp, out
 

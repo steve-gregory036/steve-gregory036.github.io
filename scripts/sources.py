@@ -14,6 +14,8 @@ VIOLENCE = re.compile(r"\b(kill|dead|death|die[sd]?\b|attack|strike|airstrike|ai
                       r"|missile|shell(ed|ing)|bomb|war\b|wartorn|ceasefire|truce|displac|offensive|army|insurgen|violen|hostage|massacre"
                       r"|peacekeep|siege|besieged|armed|conflict|gunm[ae]n|shot|shoot|front ?line|invasion|cartel)", re.I)
 
+NOISE = re.compile(r"\b(plane|aircraft|bus|car|train|road) (crash|accident)|earthquake|cyclone|hurricane|football|cricket|soccer|box office|review:|Cuba", re.I)
+
 
 def get(url, tries=3, timeout=90):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -120,47 +122,53 @@ def un_feed(name, ids, today):
 
 # ---- GDELT (free index of the world's online news; we keep headlines from named outlets) ----
 
-def gdelt_items(raw, cid, terms_ids, outlets):
-    out, used = [], set()
+def headline(t):
+    """Drop site names around a headline, as in 'Arab News | Troops killed'."""
+    return max((p.strip() for p in re.split(r"\s\|\s", tidy(t))), key=len)
+
+
+def gdelt_items(raw, ids, outlets, count):
+    """Keep conflict headlines from named outlets, up to five per conflict and one per outlet for each."""
+    out = []
     for a in json.loads(raw, strict=False).get("articles", []):
         host = (a.get("domain") or "").lower()
         site = next((d for d in outlets if host == d or host.endswith("." + d)), None)
-        title, url = tidy(a.get("title")), a.get("url", "")
-        if not site or outlets[site] in used or not VIOLENCE.search(title) or cid not in terms_ids(title):
+        title, s = headline(a.get("title")), a.get("seendate", "")
+        url = re.sub(r"^http://", "https://", a.get("url", ""))
+        if not site or not url.startswith("https://") or not re.match(r"\d{8}T", s) or not VIOLENCE.search(title) or NOISE.search(title):
             continue
-        s = a.get("seendate", "")
-        if not re.match(r"\d{8}T", s):
+        name = outlets[site]
+        hit = [i for i in ids(title) if len(count[i]) < 5 and name not in count[i]]
+        if not hit:
             continue
-        url = re.sub(r"^http://", "https://", url)
-        if not url.startswith("https://"):
-            continue
-        used.add(outlets[site])
-        out.append({"date": f"{s[:4]}-{s[4:6]}-{s[6:8]}", "topic": "", "text": title, "ids": terms_ids(title), "via": "GDELT",
-                    "sources": [{"name": outlets[site], "url": url}]})
-        if len(out) == 5:
-            break
+        for i in hit:
+            count[i].add(name)
+        out.append({"date": f"{s[:4]}-{s[4:6]}-{s[6:8]}", "topic": "", "text": title, "ids": ids(title), "via": "GDELT",
+                    "sources": [{"name": name, "url": url}]})
     return out
 
 
-def gdelt(cfg, ids, outlets, pause=6):
-    out, seen, fails, good = [], set(), 0, 0
-    for c in cfg:
-        q = " OR ".join(f'"{t}"' if re.search(r"[\s'-]", t) else t for t in c["terms"][:7] if len(t) > 2)
-        q = f"({q})" if " OR " in q else q
-        url = GDELT + urllib.parse.urlencode({"query": q + " (killed OR attack OR airstrike OR clashes OR troops OR ceasefire) sourcelang:english",
-                                              "mode": "artlist", "format": "json", "timespan": "3d", "maxrecords": 150, "sort": "datedesc"})
-        try:
-            for i in gdelt_items(get(url, tries=1, timeout=40), c["id"], ids, outlets):
-                if i["text"].lower() not in seen:
-                    seen.add(i["text"].lower())
-                    out.append(i)
-            good += 1
-            fails = 0
-        except (OSError, ValueError):
-            fails += 1
-            if fails == 4 and not good:
+def gdelt(cfg, ids, outlets, pause=8, size=5):
+    """A few grouped searches, spaced out, because GDELT slows down callers who ask too often."""
+    out, count, good = [], defaultdict(set), 0
+    groups = [cfg[i:i + size] for i in range(0, len(cfg), size)]
+    for n, group in enumerate(groups):
+        terms = [t for c in group for t in c["terms"][:2] if len(t) > 2]
+        q = "(" + " OR ".join(f'"{t}"' if re.search(r"[^A-Za-z]", t) else t for t in terms) + ")"
+        url = GDELT + urllib.parse.urlencode({"query": q + " (killed OR attack OR airstrike OR clashes OR troops) sourcelang:english",
+                                              "mode": "artlist", "format": "json", "timespan": "2d", "maxrecords": 250, "sort": "hybridrel"})
+        for attempt in range(2):
+            time.sleep(pause * (1 + 2 * attempt))
+            try:
+                got = gdelt_items(get(url, tries=1, timeout=60), ids, outlets, count)
+                out += got
+                good += 1
                 break
-        time.sleep(pause)
+            except (OSError, ValueError) as e:
+                print(f"GDELT search {n + 1}: {str(e)[:80]}")
+        if n == 2 and not good:
+            break
+    print(f"GDELT searches answered: {good} of {len(groups)}")
     if not good:
         raise RuntimeError("GDELT did not answer")
     return out
