@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#d5dadd,#33424a);--panel:light-dark(#e3ecf0,#1a272e);--land:light-dark(#d3dbdf,#33444d);--red:light-dark(#c90e06,#ff6b5e);--t0:light-dark(#ee8d8d,#a83a38);--t1:light-dark(#dc4140,#e25553);--t2:light-dark(#a32424,#f59b96);--t3:light-dark(#4d0f0f,#ffe3e0)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#d5dadd,#33424a);--panel:light-dark(#e3ecf0,#1a272e);--land:light-dark(#c3ced3,#3b4e58);--red:light-dark(#c90e06,#ff6b5e);--t0:light-dark(#ee8d8d,#a83a38);--t1:light-dark(#dc4140,#e25553);--t2:light-dark(#a32424,#f59b96);--t3:light-dark(#4d0f0f,#ffe3e0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -43,7 +43,7 @@ button,input{font:inherit;color:inherit}
 </style>
 <header class="band top"><div class="in">
 <div class="tab"></div>
-<p class="home small"><a href="../index.html">Steve Gregory</a></p>
+<p class="home small"><a href="../index.html">Lines of Supply</a></p>
 <div class="head"><div><h1 id="title">Global conflict tracker</h1><p id="status" class="soft">Loading the latest figures.</p><p id="checked" class="soft small"></p></div>
 <button class="pill" id="share">Share this page</button></div>
 <div class="row" id="regions" role="group" aria-label="Region"></div>
@@ -107,11 +107,12 @@ function draw(){
  const path=d3.geoPath(pr),s=d3.select('#map').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H);
  s.selectAll('*').remove();
  s.append('g').selectAll('path').data(land).join('path').attr('d',path).attr('fill','var(--land)').attr('stroke','var(--panel)').attr('stroke-width',.7);
- const k=(region==='World'?1:1.7)*Math.max(.55,Math.min(1.15,W/900)),rad=[8,12,18,26];
+ const k=(region==='World'?1:1.5)*Math.max(.62,Math.min(1.15,W/900)),rad=[3.6,4.8,6.6,9];
  const pts=D.conflicts.flatMap(c=>c.points.map(p=>({c,q:pr(p)}))).filter(o=>o.q&&o.q[0]>0&&o.q[0]<W&&o.q[1]>0&&o.q[1]<H).sort((a,b)=>b.c.tier-a.c.tier);
  const g=s.append('g').attr('pointer-events','none');
- for(const o of pts)for(const [r,a] of [[1,.15],[.72,.24],[.46,.42],[.22,1]])g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',rad[o.c.tier]*k*r).attr('fill',`var(--t${o.c.tier})`).attr('fill-opacity',a);
- for(const o of pts)if(o.c.id===sel)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',rad[o.c.tier]*k+3).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',2);
+ for(const o of pts)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',rad[o.c.tier]*k*2.1).attr('fill',`var(--t${o.c.tier})`).attr('fill-opacity',.16);
+ for(const o of pts)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',rad[o.c.tier]*k).attr('fill',`var(--t${o.c.tier})`).attr('stroke','var(--panel)').attr('stroke-width',1);
+ for(const o of pts)if(o.c.id===sel)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',rad[o.c.tier]*k+3.5).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',2);
  s.on('click',e=>{const m=d3.pointer(e,s.node());let best,bd=30;for(const o of pts){const r=Math.hypot(o.q[0]-m[0],o.q[1]-m[1]);if(r<bd){bd=r;best=o.c}}if(best)pick(best)});
 }
 function pick(c){
@@ -161,7 +162,7 @@ $('more').onclick=()=>{shown+=9;news()};
 $('share').onclick=async()=>{const b=$('share'),u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'Global conflict tracker',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')b.textContent='Copy the link from your address bar'}};
 const ro=new ResizeObserver(()=>draw());
 const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
-Promise.all([get('data.json'),get('vendor/world-110m.json')]).then(([d,w])=>{D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'))}).catch(e=>{console.error(e);$('status').textContent='The figures could not be loaded. Please refresh the page.'});
+Promise.all([get('data.json'),get('vendor/world-50m.json')]).then(([d,w])=>{D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'))}).catch(e=>{console.error(e);$('status').textContent='The figures could not be loaded. Please refresh the page.'});
 }
 </script>
 </body>

@@ -1,4 +1,4 @@
-# steve-gregory036.github.io
+# Lines of Supply
 
 A personal site with a landing page and a conflict tracker that refreshes itself every morning.
 
