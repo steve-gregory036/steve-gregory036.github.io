@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:43:46Z",
+ "updated": "2026-12-31T00:00:33Z",
  "years": [
   2025,
   2026
@@ -1239,8 +1239,8 @@
    ]
   },
   {
-   "id": "",
-   "label": "",
+   "id": "bawku-conflict",
+   "label": "Bawku conflict",
    "region": "Africa",
    "points": [
     [
@@ -2630,38 +2630,6 @@
   {
    "date": "2026-12-30",
    "topic": "",
-   "text": "Sudan FM: Ethiopia has allowed its territory to be used by rebel groups | Border Disputes News",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "UK, Germany alarm at RSF attack on Sudan El Gedaref from Ethiopia",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Dabanga",
-     "url": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
    "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
    "ids": [
     "sudan",
@@ -2678,46 +2646,32 @@
   {
    "date": "2026-12-30",
    "topic": "",
-   "text": "Arab News | Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "text": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
    "ids": [
-    "sudan",
-    "ethiopia"
+    "sahel",
+    "cameroon"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Israeli troops set up temporary checkpoint in Syria Quneitra: Syrian media",
+   "ids": [
+    "israel-iran",
+    "syria"
    ],
    "via": "GDELT",
    "sources": [
     {
      "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting-3018263"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Owerri plane crash: Nigerian co - pilot Benita Ndoms dies after Imo crash",
-   "ids": [
-    "nigeria"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "US case for Cuba strike echoes the war on Iraq, Cuba ambassador tells Euronews",
-   "ids": [
-    "iraq"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews"
+     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
     }
    ]
   },
@@ -2847,6 +2801,217 @@
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169084"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Satellite images show destruction after RSF offensive in eastern Sudan: AFP analysis",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/satellite-images-show-destruction-after-rsf-offensive-in-eastern-sudan-afp-analysis-3018207"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article71870131.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Militants kill five security personnel in Pakistan northwest: officials",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/militants-kill-five-security-personnel-in-pakistans-northwest-officials-3018165"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "UN warns of alarming reports from Sudan as fears rise over cross - border conflict",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+   "ids": [
+    "haiti"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Expelled Arabs race from Niger as borders close, deadline looms",
+   "ids": [
+    "sahel"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/expelled-arabs-race-from-niger-as-borders-close-deadline-looms-3018224"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+   "ids": [
+    "nigeria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Niger governor announces ₦500m relief fund for Agwara clash victims",
+   "ids": [
+    "sahel"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Avalanche kills four soldiers in Indian - administered Kashmir",
+   "ids": [
+    "kashmir"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Bangladesh continues to witness political violence after Sheikh Hasina failed bid to return home",
+   "ids": [
+    "bangladesh"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Seven killed as ethnic violence flares in India Manipur",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Forces bent on fomenting discord continue to wreak havoc in Manipur: Biren condemned killing of Seven Nagas",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/manipur/forces-bent-on-fomenting-discord-continue-to-wreak-havoc-in-manipur-biren-condemned-killing-of-seven-nagas/article71867561.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Turkiye to sell Bangladesh 6 attack helicopters",
+   "ids": [
+    "bangladesh"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/turkiye-to-sell-bangladesh-6-attack-helicopters-3018202"
     }
    ]
   },
@@ -3018,154 +3183,6 @@
   },
   {
    "date": "2026-12-27",
-   "topic": "Houthi–Saudi conflict",
-   "text": "A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia.",
-   "sources": [
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "yemen"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "Siege of Taiz",
-   "text": "At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "yemen"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "Siege of Taiz",
-   "text": "A general of the Yemeni military is killed in combat while leading troops to break the siege.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "yemen"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "2026 Lebanon war",
-   "text": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth.",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "israel-iran"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "2026 Blue Nile campaign",
-   "text": "Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
-   "sources": [
-    {
-     "name": "AFP via Euronews",
-     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
-    },
-    {
-     "name": "NYT",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "2026 Bangladesh political violence",
-   "text": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh.",
-   "sources": [
-    {
-     "name": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "bangladesh"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "2026 Bangladesh political violence",
-   "text": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh.",
-   "sources": [
-    {
-     "name": "bdnews24",
-     "url": "https://bdnews24.com/bangladesh/0nl28ak37u"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "bangladesh"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "2026 Bangladesh political violence",
-   "text": "At least 12 police personnel are injured and two police vehicles are vandalised when Awami League supporters attack officers in Bhanga Upazila, Faridpur District, Bangladesh.",
-   "sources": [
-    {
-     "name": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/12-police-personnel-injured-awami-league-attack-faridpur-4371126"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "bangladesh"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "Nigerian bandit conflict",
-   "text": "At least 21 people are killed, several are injured, and fifty women are abducted in a shooting and arson attack in Bukkuyum, Zamfara State, Nigeria.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "nigeria"
-   ]
-  },
-  {
-   "date": "2026-12-27",
    "topic": "",
    "text": "Escalating violence forces thousands to flee in Sudan",
    "ids": [
@@ -3191,39 +3208,6 @@
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169056"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "topic": "",
-   "text": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-   "ids": [
-    "israel-iran",
-    "ukraine",
-    "afghanistan",
-    "haiti"
-   ],
-   "via": "UN News",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169066"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "topic": "",
-   "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "ids": [
-    "sudan"
-   ],
-   "via": "UN News",
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1169061"
     }
    ]
   }
