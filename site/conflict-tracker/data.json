@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:12:40Z",
+ "updated": "2026-12-31T00:25:34Z",
  "years": [
   2025,
   2026
@@ -2528,10 +2528,6 @@
    "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-    },
-    {
      "name": "Middle East Monitor",
      "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
     }
@@ -2547,7 +2543,7 @@
    "text": "Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis.",
    "sources": [
     {
-     "name": "AFP via Arab News",
+     "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
     }
    ],
@@ -2588,19 +2584,6 @@
   },
   {
    "date": "2026-12-30",
-   "topic": "2026 United States attack on Cuba",
-   "text": "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
-   "sources": [
-    {
-     "name": "AP",
-     "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": []
-  },
-  {
-   "date": "2026-12-30",
    "topic": "",
    "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
    "ids": [
@@ -2626,6 +2609,130 @@
     {
      "name": "ReliefWeb",
      "url": "https://reliefweb.int/report/south-sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Sudan FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
+   "ids": [
+    "sahel",
+    "cameroon"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Israeli troops set up temporary checkpoint in Syria Quneitra: Syrian media",
+   "ids": [
+    "israel-iran",
+    "syria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Mozambique condemns militant attacks after reported massacre",
+   "ids": [
+    "mozambique"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/mozambique-condemns-militant-attacks-after-reported-massacre-3018314"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+   "ids": [
+    "mozambique"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+   "ids": [
+    "brazil"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Brazilian goalkeeper Diógenes Vinicius killed in boating accident along with mother, infant son and nanny",
+   "ids": [
+    "brazil"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
     }
    ]
   },
@@ -2686,54 +2793,6 @@
     {
      "name": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
-   "ids": [
-    "sahel",
-    "cameroon"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Israeli troops set up temporary checkpoint in Syria Quneitra: Syrian media",
-   "ids": [
-    "israel-iran",
-    "syria"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
     }
    ]
   },
@@ -2869,6 +2928,157 @@
   {
    "date": "2026-12-29",
    "topic": "",
+   "text": "Satellite images show destruction after RSF offensive in eastern Sudan: AFP analysis",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/satellite-images-show-destruction-after-rsf-offensive-in-eastern-sudan-afp-analysis-3018207"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Seven killed as ethnic violence flares in India Manipur",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Gaza death toll hits 75, 000 as humanitarian crisis deepens",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/29/gazas-death-toll-hits-75000-as-humanitarian-crisis-deepens/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "UN warns of alarming reports from Sudan as fears rise over cross - border conflict",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Death toll reaches 75, 000 in Gaza, Hamas - run health authority says",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Palestinians say Israeli troops kill teen in occupied West Bank",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/palestinians-say-israeli-troops-kill-teen-in-occupied-west-bank-3018208"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+   "ids": [
+    "haiti"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Expelled Arabs race from Niger as borders close, deadline looms",
+   "ids": [
+    "sahel"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/expelled-arabs-race-from-niger-as-borders-close-deadline-looms-3018224"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+   "ids": [
+    "nigeria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Iran boosts arms and cash to Iraqi militia ally facing government pressure",
+   "ids": [
+    "israel-iran",
+    "iraq"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure-3018182"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
    "text": "US envoy condemns Houthi brutality as fighting rages in Taiz",
    "ids": [
     "yemen"
@@ -2899,21 +3109,6 @@
   {
    "date": "2026-12-29",
    "topic": "",
-   "text": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
-   "ids": [
-    "haiti"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
    "text": "Russian attacks kill three in Ukraine Zaporizhzhia before prisoner swap",
    "ids": [
     "ukraine"
@@ -2923,21 +3118,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Satellite images show destruction after RSF offensive in eastern Sudan: AFP analysis",
-   "ids": [
-    "sudan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/satellite-images-show-destruction-after-rsf-offensive-in-eastern-sudan-afp-analysis-3018207"
     }
    ]
   },
@@ -2990,21 +3170,6 @@
   {
    "date": "2026-12-29",
    "topic": "",
-   "text": "UN warns of alarming reports from Sudan as fears rise over cross - border conflict",
-   "ids": [
-    "sudan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
    "text": "Bangladesh continues to witness political violence after Sheikh Hasina failed bid to return home",
    "ids": [
     "bangladesh"
@@ -3014,21 +3179,6 @@
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Seven killed as ethnic violence flares in India Manipur",
-   "ids": [
-    "india"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117"
     }
    ]
   },
@@ -3059,36 +3209,6 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/turkiye-to-sell-bangladesh-6-attack-helicopters-3018202"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Expelled Arabs race from Niger as borders close, deadline looms",
-   "ids": [
-    "sahel"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/expelled-arabs-race-from-niger-as-borders-close-deadline-looms-3018224"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
-   "ids": [
-    "nigeria"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
     }
    ]
   },
