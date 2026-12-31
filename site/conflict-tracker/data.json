@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:00:33Z",
+ "updated": "2026-12-31T00:12:40Z",
  "years": [
   2025,
   2026
@@ -1239,16 +1239,18 @@
    ]
   },
   {
-   "id": "bawku-conflict",
-   "label": "Bawku conflict",
+   "id": "ghana",
+   "label": "Ghana",
    "region": "Africa",
    "points": [
     [
-     -1.2,
-     7.9
+     -0.8,
+     9.8
     ]
    ],
-   "auto": true,
+   "ucdp": [
+    "Ghana"
+   ],
    "tier": 0,
    "since": "1957",
    "countries": [
@@ -2630,6 +2632,66 @@
   {
    "date": "2026-12-30",
    "topic": "",
+   "text": "Deadly strikes hit Russia and Ukraine hours before US - brokered ceasefire",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "SBS",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Yemen Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ukrainian drone attack kills 18 in Russia border Kursk region, governor says",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
    "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
    "ids": [
     "sudan",
@@ -2807,6 +2869,66 @@
   {
    "date": "2026-12-29",
    "topic": "",
+   "text": "US envoy condemns Houthi brutality as fighting rages in Taiz",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Russian strikes kill three in Ukraine northeast as both sides reportedly prepare prisoner swap",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+   "ids": [
+    "haiti"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Russian attacks kill three in Ukraine Zaporizhzhia before prisoner swap",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
    "text": "Satellite images show destruction after RSF offensive in eastern Sudan: AFP analysis",
    "ids": [
     "sudan"
@@ -2883,81 +3005,6 @@
   {
    "date": "2026-12-29",
    "topic": "",
-   "text": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
-   "ids": [
-    "haiti"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Expelled Arabs race from Niger as borders close, deadline looms",
-   "ids": [
-    "sahel"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/expelled-arabs-race-from-niger-as-borders-close-deadline-looms-3018224"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
-   "ids": [
-    "nigeria"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Niger governor announces ₦500m relief fund for Agwara clash victims",
-   "ids": [
-    "sahel"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Premium Times",
-     "url": "https://www.premiumtimesng.com/news/more-news/935450-niger-governor-announces-%E2%82%A6500m-relief-fund-for-agwara-clash-victims.html"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
-   "text": "Avalanche kills four soldiers in Indian - administered Kashmir",
-   "ids": [
-    "kashmir"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "",
    "text": "Bangladesh continues to witness political violence after Sheikh Hasina failed bid to return home",
    "ids": [
     "bangladesh"
@@ -3012,6 +3059,36 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/turkiye-to-sell-bangladesh-6-attack-helicopters-3018202"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Expelled Arabs race from Niger as borders close, deadline looms",
+   "ids": [
+    "sahel"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/expelled-arabs-race-from-niger-as-borders-close-deadline-looms-3018224"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "",
+   "text": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+   "ids": [
+    "nigeria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
     }
    ]
   },
