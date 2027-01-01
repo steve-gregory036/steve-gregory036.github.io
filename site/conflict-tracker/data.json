@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:08:09Z",
+ "updated": "2027-01-01T08:17:36Z",
  "years": [
   2025,
   2026
@@ -2692,6 +2692,81 @@
   {
    "date": "2026-12-31",
    "topic": "",
+   "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Russia - Ukraine New Year ceasefire begins after deadly strikes",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Thousands gather in Manipur Ukhrul to bid farewell to seven Nagas killed in attack",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
    "text": "Pakistan: Dozens killed as Baloch rebels target army post",
    "ids": [
     "pakistan"
@@ -2731,21 +2806,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Thousands gather in Manipur Ukhrul to bid farewell to seven Nagas killed in attack",
-   "ids": [
-    "india"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece"
     }
    ]
   },
@@ -2924,6 +2984,51 @@
   {
    "date": "2026-12-30",
    "topic": "",
+   "text": "Deadly strikes hit Russia and Ukraine hours before US - brokered ceasefire",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "SBS",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ukrainian drone attack kills 18 in Russia border Kursk region, governor says",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
    "text": "Mozambique condemns militant attacks after reported massacre",
    "ids": [
     "mozambique"
@@ -3032,21 +3137,6 @@
   {
    "date": "2026-12-30",
    "topic": "",
-   "text": "Deadly strikes hit Russia and Ukraine hours before US - brokered ceasefire",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "SBS",
-     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
    "text": "Yemen Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
    "ids": [
     "yemen"
@@ -3056,36 +3146,6 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Ukrainian drone attack kills 18 in Russia border Kursk region, governor says",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
     }
    ]
   },
