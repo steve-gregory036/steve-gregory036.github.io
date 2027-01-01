@@ -1,0 +1,31 @@
+{
+ "feeds": {
+  "DefenseScoop": "https://defensescoop.com/feed/",
+  "The Defense Post": "https://thedefensepost.com/feed/",
+  "Defence Industry Europe": "https://defence-industry.eu/feed/",
+  "DroneXL": "https://dronexl.co/feed/",
+  "Breaking Defense": "https://breakingdefense.com/feed/",
+  "Defense News": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+  "The War Zone": "https://www.twz.com/feed",
+  "Army Recognition": "https://www.armyrecognition.com/news/army-news?format=feed&type=rss",
+  "Naval News": "https://www.navalnews.com/feed/",
+  "USNI News": "https://news.usni.org/feed",
+  "Defence Blog": "https://defence-blog.com/feed/",
+  "Baird Maritime": "https://www.bairdmaritime.com/stories.rss",
+  "UK Defence Journal": "https://ukdefencejournal.org.uk/feed/",
+  "Militarnyi": "https://militarnyi.com/en/feed/",
+  "DVIDS": "https://www.dvidshub.net/rss/news",
+  "Euromaidan Press": "https://euromaidanpress.com/feed/",
+  "The Strategist": "https://www.aspistrategist.org.au/feed/",
+  "Army Technology": "https://www.army-technology.com/feed/",
+  "Naval Technology": "https://www.naval-technology.com/feed/",
+  "The Robot Report": "https://www.therobotreport.com/feed/",
+  "sUAS News": "https://www.suasnews.com/feed/",
+  "Interesting Engineering": "https://interestingengineering.com/feed",
+  "Militaer Aktuell": "https://militaeraktuell.at/en/feed/",
+  "3D Printing Industry": "https://3dprintingindustry.com/feed/",
+  "NextGen Defense": "https://nextgendefense.com/feed/",
+  "Microgrid Knowledge": "https://www.microgridknowledge.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+  "VoxelMatters": "https://www.voxelmatters.com/feed/"
+ }
+}

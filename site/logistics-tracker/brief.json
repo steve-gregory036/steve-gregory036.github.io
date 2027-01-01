@@ -1,0 +1,284 @@
+{
+ "week": "2027-01-01",
+ "domains": {
+  "land": {
+   "head": "Ukraine is supplying its front line by robot",
+   "text": "Ukraine says ground robots ran 31,769 supply and evacuation missions in November, more than four times January's total. The US Army is still testing its options."
+  },
+  "air": {
+   "head": "Buyers want drones that lift far more",
+   "text": "The US Army is asking for cargo drones that carry at least 136 kg without a runway. The US Navy's refuelling drone has flown 1,400 km in one hop."
+  },
+  "sea": {
+   "head": "An autonomous ship is on a real supply run",
+   "text": "The US Army has given one vessel six cargo voyages in 90 days. US Marines in Okinawa are learning to run a low-profile supply boat."
+  },
+  "sustain": {
+   "head": "Repair and power move closer to the front",
+   "text": "The US Navy printed 18 pipe fittings for an aircraft carrier repair. A hybrid power unit cut generator use by an estimated 30 to 50% in early tests."
+  }
+ },
+ "stories": [
+  {
+   "domain": "sustain",
+   "date": "2026-12-31",
+   "stage": 1,
+   "tags": [
+    "3D printing",
+    "Repair"
+   ],
+   "title": "US Navy prints pipe fittings to repair an aircraft carrier",
+   "text": "It made 18 copper-nickel fittings for USS Gerald R. Ford's chilled water system. They were delivered about two weeks after the request.",
+   "why": "One missing part can keep a warship in port. Printing common parts could return ships to sea sooner.",
+   "check": "The Navy's own account. The widely quoted 48 hours covers printing only, and the report doesn't confirm the parts were fitted.",
+   "sources": [
+    {
+     "name": "3D Printing Industry",
+     "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/"
+    }
+   ]
+  },
+  {
+   "domain": "sustain",
+   "date": "2026-12-23",
+   "stage": 1,
+   "tags": [
+    "3D printing",
+    "Repair"
+   ],
+   "title": "A container workshop prints and flies two new drones in a week",
+   "text": "Firestorm's unit worked from US Air Force design files it hadn't seen before. It also made spare parts at the test event in California.",
+   "why": "If this proves reliable, a force could send design files instead of spares and make parts nearby. Those files would then need protecting like any supply line.",
+   "check": "The company's own account. Flight times and costs were not given.",
+   "sources": [
+    {
+     "name": "3D Printing Industry",
+     "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/"
+    }
+   ]
+  },
+  {
+   "domain": "sustain",
+   "date": "2026-12-27",
+   "stage": 1,
+   "tags": [
+    "3D printing",
+    "Repair"
+   ],
+   "title": "US Army tests large metal 3D printing for helicopter parts",
+   "text": "A research institute will make and inspect sample parts, building on a very large metal printer developed with the Army.",
+   "why": "Ageing fleets often wait on parts that few companies still make. Printing them could reduce reliance on single suppliers.",
+   "check": "Proof, not production. Parts must be approved before they can fly.",
+   "sources": [
+    {
+     "name": "NextGen Defense",
+     "url": "https://nextgendefense.com/us-armys-giant-metal-3d-printer-team-turns-to-helicopter-parts/"
+    }
+   ]
+  },
+  {
+   "domain": "sustain",
+   "date": "2026-11-18",
+   "stage": 2,
+   "tags": [
+    "Power",
+    "Fuel"
+   ],
+   "title": "Hybrid power unit cuts generator use by an estimated 30 to 50%",
+   "text": "The containerised system stores power in batteries and was tested in the Philippines. Its maker has a US contract worth up to US$49 million.",
+   "why": "Generators burn fuel, and fuel has to be carried forward. Cutting demand shrinks the supply line instead of having to defend it.",
+   "check": "An early estimate. Final spending depends on orders through to 2031.",
+   "sources": [
+    {
+     "name": "Microgrid Knowledge",
+     "url": "https://www.microgridknowledge.com/microgrids/military/news/55419705/hybrid-microgrid-cuts-generator-runtime-in-army-exercise"
+    },
+    {
+     "name": "US Army",
+     "url": "https://www.army.mil/article/296686"
+    }
+   ]
+  },
+  {
+   "domain": "land",
+   "date": "2026-12-08",
+   "stage": 3,
+   "tags": [
+    "Resupply",
+    "Casualty evacuation"
+   ],
+   "title": "Ukraine's ground robots pass 200,000 missions in 11 months",
+   "text": "The defence ministry counts 203,019 supply and evacuation runs from January to November 2026. November was a record.",
+   "why": "Supply by robot lets a force hold ground that is too dangerous for trucks and people. It also makes robot production part of a country's staying power.",
+   "check": "The ministry's own count. No independent check was cited.",
+   "sources": [
+    {
+     "name": "SOFX",
+     "url": "https://www.sofx.com/ukraine-says-ai-driven-ground-robots-completed-front-line-missions/"
+    }
+   ]
+  },
+  {
+   "domain": "land",
+   "date": "2026-12-11",
+   "stage": 1,
+   "tags": [
+    "Resupply",
+    "Self-driving"
+   ],
+   "title": "A robot drives 93% of a 20 km supply route by itself",
+   "text": "An operator took over for one 1.4 km stretch of the October run. The goal is for one person to oversee several robots.",
+   "why": "Jamming is a cheap way to cut a supply line. Robots that can drive without a radio link make that harder, and let a small force supply more positions.",
+   "check": "Reported by the unit that ran it.",
+   "sources": [
+    {
+     "name": "SOFX",
+     "url": "https://www.sofx.com/ukraine-says-ai-driven-ground-robots-completed-front-line-missions/"
+    },
+    {
+     "name": "Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/12/13/ukrainian-ground-robots-ran-a-17-hour-route-and-a-20-km-one-both-with-ai-at-the-wheel-ukraines-defense-ministry-says/"
+    }
+   ]
+  },
+  {
+   "domain": "land",
+   "date": "2026-12-04",
+   "stage": 2,
+   "tags": [
+    "Resupply",
+    "Casualty evacuation"
+   ],
+   "title": "Soldiers help pick six supply robots in Hawaii",
+   "text": "Six companies won US Army prototype contracts after trials in November. Five are worth US$150,000 each, and soldiers held 51% of the vote.",
+   "why": "Testing in Hawaii points to the Pacific, where forces would be spread across islands with few roads and ports. Small, quick contracts also widen the pool of suppliers.",
+   "check": "Small prototype deals, not a fleet order.",
+   "sources": [
+    {
+     "name": "Militär Aktuell",
+     "url": "https://militaeraktuell.at/en/u-s-army-is-pushing-ahead-with-autonomous-logistics-using-ground-robots/"
+    }
+   ]
+  },
+  {
+   "domain": "land",
+   "date": "2026-12-22",
+   "stage": 1,
+   "tags": [
+    "Last mile"
+   ],
+   "title": "Rheinmetall's Mission Master passes a safety evaluation",
+   "text": "It is one of six entrants in a US Army search for a vehicle to cover the last stretch to the front. A unit is due to assess the field in early 2027.",
+   "why": "Supply is most exposed on the last stretch to the front. A vehicle approved for US use could also appeal to allies that want common equipment.",
+   "check": "Based on a company announcement. The test results were not published.",
+   "sources": [
+    {
+     "name": "Army Recognition",
+     "url": "https://www.armyrecognition.com/news/army-news/2026/rheinmetalls-mission-master-sp-ugv-clears-safety-test-for-u-s-army-contested-resupply-program"
+    }
+   ]
+  },
+  {
+   "domain": "air",
+   "date": "2026-12-22",
+   "stage": 0,
+   "tags": [
+    "Resupply",
+    "Casualty evacuation"
+   ],
+   "title": "US Army seeks cargo drones that lift 136 kg or more",
+   "text": "The target is 363 kg or more, with no runway. Proposals are due on 18 January 2027, and chosen aircraft will go to a fly-off.",
+   "why": "Forces that don't depend on runways or roads are harder to pin down. Buying ready-made designs also tests whether industry can build cargo drones in wartime numbers.",
+   "check": "A request to industry. Nothing has been bought.",
+   "sources": [
+    {
+     "name": "DefenseScoop",
+     "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply/"
+    }
+   ]
+  },
+  {
+   "domain": "air",
+   "date": "2026-12-20",
+   "stage": 2,
+   "tags": [
+    "Fuel"
+   ],
+   "title": "The US Navy's refuelling drone flies 1,400 km non-stop",
+   "text": "The MQ-25A is built to carry about 7 tonnes of fuel to aircraft 925 km away. Production is under contract, with deliveries from 2029.",
+   "why": "Fuel limits how far a carrier's aircraft can reach. More of it in the air lets the ships stay further from missiles.",
+   "check": "A delivery flight, not a refuelling test.",
+   "sources": [
+    {
+     "name": "SlashGear",
+     "url": "https://slashgear.com/2359247/us-navy-mq-25a-stingray-nonstop-flight-milestone"
+    }
+   ]
+  },
+  {
+   "domain": "air",
+   "date": "2026-11-22",
+   "stage": 1,
+   "tags": [
+    "Resupply",
+    "Airdrop"
+   ],
+   "title": "Pyka finishes its second DropShip cargo aircraft",
+   "text": "The maker says it can carry 227 kg more than 1,600 km and take off from short grass strips. Flight trials of the second aircraft come next.",
+   "why": "Long range from short strips opens up more islands and airfields, so an opponent has more places to watch. It is unproven against strong air defences.",
+   "check": "Mostly the company's own figures.",
+   "sources": [
+    {
+     "name": "Army Recognition",
+     "url": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-company-pyka-advances-dropship-cargo-drone-with-potential-to-resupply-dispersed-military-forces"
+    }
+   ]
+  },
+  {
+   "domain": "sea",
+   "date": "2026-12-16",
+   "stage": 1,
+   "tags": [
+    "Resupply",
+    "Self-driving"
+   ],
+   "title": "US Army puts an autonomous ship on a 90-day supply run",
+   "text": "Six voyages from Charleston will carry rations, clothing, building materials and parts to ports serving Honduras, Guantanamo Bay and Panama.",
+   "why": "If the costs hold up, remote bases could be supplied without tying up crewed ships. Those ships would then be free for a larger conflict.",
+   "check": "Some reports say nobody is aboard. Baird Maritime reports a rotating team of four.",
+   "sources": [
+    {
+     "name": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/us-army-autonomous-resupply-trial"
+    },
+    {
+     "name": "US Army",
+     "url": "https://www.army.mil/article/297506/us_army_launches_autonomous_surface_vessel"
+    }
+   ]
+  },
+  {
+   "domain": "sea",
+   "date": "2026-12-23",
+   "stage": 1,
+   "tags": [
+    "Resupply",
+    "Last mile"
+   ],
+   "title": "US Marines train on a low-profile supply boat in Okinawa",
+   "text": "The uncrewed boat rides low in the water to stay hard to see. It is meant to deliver supplies to small groups across the Pacific.",
+   "why": "Supplying island forces within missile range is a central problem in any Pacific conflict. Many small, hard-to-see boats are harder to stop than a few large ships.",
+   "check": "Training only. No date for operational use was given.",
+   "sources": [
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/23/us-marines-semi-submersible-drone/"
+    },
+    {
+     "name": "The War Zone",
+     "url": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons"
+    }
+   ]
+  }
+ ]
+}

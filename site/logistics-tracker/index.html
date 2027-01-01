@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logistics technology tracker</title>
+<meta name="claude:search" content="Logistics technology tracker, a weekly news summary of technology for supply on land, in the air and at sea, and for sustainment. Four realistic 3D renders of a ground robot, cargo drone, supply vessel and robot arm, each with a red load, above story cards. Also called a defence logistics robotics news page.">
+<meta name="description" content="The technology changing how forces are moved, supplied and kept running. A weekly summary with links to the reporting.">
+<meta property="og:title" content="Logistics technology tracker">
+<meta property="og:description" content="The technology changing how forces are moved, supplied and kept running. A weekly summary with links to the reporting.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://steve-gregory036.github.io/logistics-tracker/">
+<meta property="og:image" content="https://steve-gregory036.github.io/logistics-tracker/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#d5dadd,#33424a);--panel:light-dark(#e3ecf0,#1a272e);--red:light-dark(#c90e06,#ff6b5e);--a:light-dark(#cfe0e8,#20333d);--b:light-dark(#a9cad9,#2c5f78);--c:light-dark(#2e6f8e,#74b6d4);--d:light-dark(#082b3d,#dcebf2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:22px;line-height:1.18}
+p{margin:0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.soft{color:var(--soft)}.small{font-size:14px}.tint{background:var(--panel)}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.top{padding-top:0;padding-bottom:0}.tab{width:48px;height:14px;background:var(--red);margin-bottom:22px}
+.home{margin:-6px 0 12px}.home a,.home span{display:inline-block;padding:10px 0}
+#lead{margin-top:12px;font-size:17px}#status{margin-top:8px}
+#domains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:28px;background:var(--bg)}
+.dom{display:flex;flex-direction:column;border:0;padding:0;text-align:left;background:var(--panel)}
+.dom img{display:block;width:100%;height:auto;background:var(--a)}
+.dom span{display:block}.dom .b{padding:20px clamp(16px,2vw,26px) 24px;display:flex;flex-direction:column;flex:1}
+.dom .n{font-weight:600;color:var(--c)}.dom .h{font:600 clamp(22px,2.2vw,28px)/1.14 "Source Serif 4",Georgia,serif;margin:4px 0 10px;text-wrap:balance}
+.dom .go{margin-top:auto;padding-top:16px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.dom:hover .go{color:var(--red)}
+.dom[aria-pressed=true]{box-shadow:inset 0 -6px var(--red)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:36px 40px;margin-top:28px}
+article{border-top:2px solid var(--ink);padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.why{border-radius:4px;background:var(--panel);padding:12px 14px}.why b{display:block}
+.stage{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.stage i{height:6px;background:var(--line)}.stage i.on{background:var(--c)}.stage span{grid-column:1/-1;font-size:14px;margin-top:2px}
+.src{margin-top:auto}.src a{display:inline-block;padding:6px 0}
+#news{list-style:none;margin:18px 0 0;padding:0}#news li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:120px minmax(0,1fr);gap:2px 20px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}dt{font-weight:600}dd{margin:0}
+@media(max-width:1080px){#domains{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#domains{grid-template-columns:minmax(0,1fr);gap:18px;margin-inline:calc(-1*max(4vw,16px))}#news li{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<div class="tab"></div><p class="home small"><a href="../index.html">Lines of Supply</a></p>
+<h1>Logistics technology tracker</h1>
+<p id="lead">The technology changing how forces are moved, supplied and kept running.</p><p id="status" class="soft small">Loading the latest summary.</p>
+<div id="domains"></div>
+</div></header>
+
+<section class="band" id="list" tabindex="-1" style="outline:0"><div class="in"><h2 id="listhead">Top stories</h2>
+<div class="row" id="tags" role="group" aria-label="Topic"></div><div id="stories"></div>
+<p id="none" class="soft" style="margin-top:20px" hidden>No stories on this topic here. Choose another topic or All topics.</p></div></section>
+
+<section class="band tint"><div class="in"><h2>Latest headlines</h2><p class="small soft" style="margin-top:8px">Collected each day from defence and robotics news sites. Sorted by computer and not reviewed.</p><ul id="news"></ul></div></section>
+
+<section class="band"><div class="in" style="display:grid;gap:16px"><h2>How to read this</h2>
+<p>The stage shows how far each system has come. It is a judgement based on the reporting, not an official rating.</p>
+<dl><dt>Planned</dt><dd>A buyer has asked for it, or a maker has announced it.</dd><dt>Trial</dt><dd>It exists and is being tested, including by troops.</dd><dt>Contract</dt><dd>Money is committed, even if only for prototypes.</dd><dt>In service</dt><dd>Units use it as part of normal work.</dd></dl>
+<p>"Strategic relevance" is opinion: how the development could affect reach, resilience or industrial capacity if it works at scale. Makers and governments supply most of the figures, and few are independently checked. Coverage leans towards English-language reporting and the United States.</p>
+<p class="small soft">The tile images are computer-generated illustrations, not real equipment. Built from public sources only. This site does not represent the views of any employer or organisation.</p></div></section>
+<!--SEED-->
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const day=s=>new Date(s.slice(0,10)+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
+const NAME={land:'Land',air:'Air',sea:'Sea',sustain:'Sustainment'},IN={land:'on land',air:'in the air',sea:'at sea',sustain:'in sustainment'},STAGE=['Planned','Trial','Contract','In service'];
+const PIC={land:'land.webp',air:'air.webp',sea:'sea.webp',sustain:'sustain.webp'};
+let B,N,dom=null,tag=null;
+const pill=(x,on,f)=>{const b=el('button',x,'pill');b.setAttribute('aria-pressed',on);b.onclick=f;return b};
+const draw=()=>{
+ $('domains').replaceChildren(...Object.keys(NAME).map(k=>{const s=B.domains[k],n=B.stories.filter(x=>x.domain===k).length,b=el('button',null,'dom');
+  b.setAttribute('aria-pressed',dom===k);const im=el('img');im.src=PIC[k];im.alt='';im.width=1040;im.height=676;b.append(im);
+  const t=el('span',null,'b');t.append(el('span',NAME[k],'n'),el('span',s.head,'h'),el('span',s.text),el('span',dom===k?'Show all stories':`Read ${n} ${n===1?'story':'stories'}`,'go'));
+  b.append(t);b.onclick=()=>{dom=dom===k?null:k;tag=null;draw();$('domains').querySelectorAll('.dom')[Object.keys(NAME).indexOf(k)].focus({preventScroll:true});if(dom)$('list').scrollIntoView({behavior:'smooth'})};return b}));
+ const pool=B.stories.filter(x=>!dom||x.domain===dom),tags=[...new Set(pool.flatMap(x=>x.tags))].sort();
+ $('listhead').textContent=dom?`Top stories ${IN[dom]}`:'Top stories';
+ $('tags').replaceChildren(pill('All topics',!tag,()=>{tag=null;draw()}),...tags.map(t=>pill(t,tag===t,()=>{tag=t;draw()})));
+ const xs=pool.filter(x=>!tag||x.tags.includes(tag)).sort((a,b)=>b.date.localeCompare(a.date));
+ $('none').hidden=xs.length>0;
+ $('stories').replaceChildren(...xs.map(x=>{const a=el('article'),st=el('div',null,'stage'),w=el('p',x.why,'why'),s=el('p','Read: ','src small');
+  STAGE.forEach((_,i)=>st.append(el('i',null,i<=x.stage?'on':'')));st.append(el('span','Stage: '+STAGE[x.stage]));
+  w.prepend(el('b','Strategic relevance'));x.sources.forEach((q,i)=>{const l=el('a',q.name);l.href=q.url;l.rel='noopener';l.target='_blank';if(i)s.append(', ');s.append(l)});
+  a.append(el('p',`${NAME[x.domain]}, ${day(x.date)}`,'small soft'),el('h3',x.title),el('p',x.text),st,w,el('p','Check: '+x.check,'small soft'),s);return a}));
+ $('news').replaceChildren(...N.items.filter(x=>!dom||x.domain===dom).slice(0,20).map(x=>{const l=el('li'),p=el('p'),a=el('a',x.title);a.href=x.url;a.rel='noopener';a.target='_blank';p.append(a,el('span',` ${x.source}`,'soft small'));l.append(el('span',`${NAME[x.domain]}, ${new Date(x.date+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short'})}`,'small soft'),p);return l}));
+};
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const seed=$('seed');
+(seed?Promise.resolve(JSON.parse(seed.textContent)):Promise.all([get('brief.json'),get('news.json').catch(()=>({items:[]}))])).then(([b,n])=>{B=b;N=n;
+ $('status').textContent=`Summary updated ${day(b.week)}. New headlines added daily.`;draw()}).catch(e=>{console.error(e);$('status').textContent='The summary could not be loaded. Try again in a few minutes.'});
+}
+</script>
+</body>
+</html>

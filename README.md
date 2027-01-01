@@ -4,6 +4,7 @@ A personal site with a landing page and a conflict tracker that refreshes itself
 
 - `site/index.html` is the landing page.
 - `site/conflict-tracker/` is the tracker. Its `data.json` holds the figures and is rewritten daily.
+- `site/logistics-tracker/` is the logistics technology tracker. `brief.json` is the weekly summary, edited by hand. `news.json` is headlines collected daily by `scripts/logistics.py`.
 - `site/cyber-tracker/` is the cyber attack tracker, built by `scripts/cyber.py` from EuRepoC (downloaded once a day at most) and CISA.
 - `config/cyber_countries.json` matches country names to the map and regions.
 - `scripts/update.py` reads the conflict list and daily events from Wikipedia, checks the result and writes the data file.
