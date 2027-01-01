@@ -1,0 +1,14 @@
+name: Probe
+on:
+  push:
+    branches: [probe]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q playwright openpyxl
+      - run: python probe.py
