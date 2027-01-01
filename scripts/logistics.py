@@ -1,4 +1,4 @@
-"""Collect headlines about automation and robotics in defence logistics, and sort them into land, air and sea."""
+"""Collect headlines about technology in defence logistics, and sort them into land, air, sea and sustainment."""
 import json, re, sys, urllib.robotparser
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
@@ -10,14 +10,15 @@ import sources as src
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site/logistics-tracker/news.json"
 R = lambda s: re.compile(r"(?<![\w])(" + s + r")", re.I)
-LOGISTICS = R(r"logistic|re-?suppl|sustainment|cargo|suppl(y|ies) (run|route|mission|drone|boat|ship|vessel|chain|line|robot|convoy)|convoy|last (tactical )?mile"
-              r"|casualty evac|casevac|medevac|medical evac|warehous|refuel|tanker|airdrop|replenish|fuel deliver|deliver(s|ed|y|ing)? (supplies|ammunition|blood|parts)|ammunition (handling|resupply)"
-              r"|heavy.lift|3D.print|additive manufactur|predictive maintenance|lighterage|freight")
-ROBOT = R(r"autonom|robot|unmanned|uncrewed|crewless|driverless|drone|UGVs?\b|UAVs?\b|UAS\b|USVs?\b|UUVs?\b|AI\b|self-driving|automat|3D.print|additive manufactur|predictive maintenance")
+LOGISTICS = R(r"logistic|haul(s|ing)?\b|re-?suppl|sustainment|cargo|suppl(y|ies) (run|route|mission|drone|boat|ship|vessel|chain|line|robot|convoy)|convoy|last (tactical )?mile"
+              r"|casualty evac|casevac|medevac|medical evac|warehous|refuel|tanker (drone|aircraft)|airdrop|replenish|fuel deliver|deliver(s|ed|y|ing)? (supplies|ammunition|blood|parts)|ammunition (handling|resupply)"
+              r"|heavy.lift|3D.print|additive manufactur|predictive maintenance|lighterage|freight|spare parts|repair|overhaul|microgrid|hybrid power|water purif")
+ROBOT = R(r"autonom|robot|unmanned|uncrewed|crewless|driverless|drone|UGVs?\b|UAVs?\b|UAS\b|USVs?\b|UUVs?\b|AI\b|self-driving|automat|3D.print|additive manufactur|predictive maintenance|microgrid|hybrid power|water purif|digital twin|exoskeleton")
 DEFENCE = R(r"army|armies|navy|naval|marine corps|marines\b|air force|military|defen[cs]e|soldier|troop|battlefield|front.?line|NATO\b|pentagon|brigade|warfighter|war\b|combat")
 SEA = R(r"ship|vessel|boat|maritime|naval|navy|sea\b|submersible|submarine|underwater|USVs?\b|UUVs?\b|port\b|marauder")
 LAND = R(r"ground (robot|vehicle|drone|system)|UGVs?\b|truck|convoy|rover|robot dog|quadruped|tracked|wheeled|driverless|warehous|self-driving|robotic (vehicle|mule)")
 AIR = R(r"drone|aircraft|aerial|UAVs?\b|UAS\b|helicopter|airdrop|flight|flies|VTOL|air force|refuel|tanker")
+SUSTAIN = R(r"3D.print|additive manufactur|predictive maintenance|spare parts|repair|maintenance|overhaul|microgrid|hybrid power|generator|water purif|depot|sustainment (tech|hub)")
 SKIP = R(r"deal of|discount|% off|coupon|podcast|webinar|sponsored|stocks?\b")
 
 
@@ -27,6 +28,8 @@ def clean(s):
 
 def domain(title, body=""):
     for text in (title, body):
+        if SUSTAIN.search(text):
+            return "sustain"
         if re.search(r"ground (drone|robot|vehicle)|\bUGV", text, re.I):
             return "land"
         for name, pat in (("sea", SEA), ("land", LAND), ("air", AIR)):
