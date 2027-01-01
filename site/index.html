@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lines of Supply</title>
-<meta name="claude:search" content="Lines of Supply, a landing page that leads to a daily global conflict tracker and introduces a coming page on land logistics technology. White page with serif headlines and a red heat map of the world. Also called a home page or portfolio front page.">
-<meta name="description" content="Tracking armed conflict around the world and the technology that moves and supplies land forces.">
+<meta name="claude:search" content="Lines of Supply, a landing page that leads to daily conflict and cyber attack trackers and introduces a coming page on land logistics technology. White page with serif headlines and a red heat map of the world. Also called a home page or portfolio front page.">
+<meta name="description" content="Tracking armed conflict and cyber attacks around the world, and the technology that moves and supplies land forces.">
 <meta property="og:title" content="Lines of Supply">
-<meta property="og:description" content="Tracking armed conflict around the world and the technology that moves and supplies land forces.">
+<meta property="og:description" content="Tracking armed conflict and cyber attacks around the world, and the technology that moves and supplies land forces.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://steve-gregory036.github.io/">
 <meta property="og:image" content="https://steve-gregory036.github.io/conflict-tracker/social.jpg">
@@ -31,18 +31,20 @@ header.band{padding-top:0;padding-bottom:clamp(20px,3vw,36px)}.tab{width:48px;he
 h1{font-size:clamp(34px,5vw,52px)}header p{margin-top:12px}
 </style>
 <header class="band"><div class="in"><div class="tab"></div><h1>Lines of Supply</h1>
-<p>Tracking armed conflict around the world, and the technology that moves and supplies land forces.</p></div></header>
+<p>Tracking armed conflict and cyber attacks around the world, and the technology that moves and supplies land forces.</p></div></header>
 <style>
 .track{background:var(--panel);color:inherit;text-decoration:none;display:block}
 .track svg{display:block;width:100%}.track .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
 h2{font-size:clamp(26px,3.4vw,38px)}.track p{margin-top:12px}.go{display:inline-flex;align-items:center;min-height:48px;margin-top:20px;padding:0 20px;background:var(--ink);color:var(--bg);border-radius:4px;font-weight:600}
-.track:hover .go{background:var(--red)}@media(max-width:760px){.track .in{grid-template-columns:minmax(0,1fr)}}
+.cyber{background:var(--bg);--c0:light-dark(#d9dddf,#33424a);--c1:light-dark(#a9cad9,#2c5f78);--c2:light-dark(#6aa3bd,#3f86a8);--c3:light-dark(#2e6f8e,#74b6d4);--c4:light-dark(#174a63,#a9d8ec);--c5:light-dark(#082b3d,#e4f5fc)}.cyber .in{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}[hidden]{display:none!important}
+.track:hover .go{background:var(--red)}@media(max-width:760px){.cyber svg{order:-1}.track .in,.cyber .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main>
 <a class="band track" id="tracker" href="conflict-tracker/index.html"><div class="in"><svg id="map" aria-hidden="true"></svg>
 <div><h2>Global conflict tracker</h2><p id="count">Every armed conflict in the world on one map, with death tolls compared across sources.</p><p id="when" class="soft">Updated every morning.</p><span class="go">Open the tracker</span></div></div></a>
+<a class="band track cyber" id="cyber" href="cyber-tracker/index.html" hidden><div class="in"><div><h2>Cyber attack tracker</h2><p id="ccount"></p><p id="cwhen" class="soft"></p><span class="go">Open the tracker</span></div><svg id="cmap" aria-hidden="true"></svg></div></a>
 <section class="band"><div class="in"><h2>Land logistics technology</h2>
-<p style="margin-top:12px">A second tracker is on the way. It will follow the technology changing how land forces are moved, supplied and repaired: autonomous vehicles, cargo drones, power and fuel, 3D-printed parts and predictive maintenance.</p>
+<p style="margin-top:12px">Another tracker is on the way. It will follow the technology changing how land forces are moved, supplied and repaired: autonomous vehicles, cargo drones, power and fuel, 3D-printed parts and predictive maintenance.</p>
 <p class="soft" style="margin-top:12px">Coming next.</p></div></section>
 </main>
 <footer class="band" style="padding-top:0"><div class="in"><p class="soft" style="font-size:14px;border-top:1px solid var(--line);padding-top:16px;max-width:none"><strong style="color:var(--ink)">By Steve Gregory.</strong> A personal site built from public sources. It does not represent the views of any employer or organisation.</p></div></footer>
@@ -63,12 +65,20 @@ const draw=()=>{
 };
 const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 const ro=new ResizeObserver(draw);
+let C,counts;const cmap=document.getElementById('cmap');
+const drawC=()=>{if(!C||!land)return;const W=cmap.clientWidth,H=Math.round(W*.5),pr=d3.geoNaturalEarth1().rotate([-11,0]).fitExtent([[2,2],[W-2,H-2]],{type:'MultiPoint',coordinates:[[-122,0],[160,0],[19,-46],[19,70]]}).clipExtent([[0,0],[W,H]]),path=d3.geoPath(pr);
+ const s=d3.select(cmap).attr('viewBox',`0 0 ${W} ${H}`).attr('height',H);s.selectAll('*').remove();
+ s.selectAll('path').data(land).join('path').attr('d',path).attr('stroke','var(--bg)').attr('stroke-width',.6).attr('fill',f=>{const n=counts[f.id]||0;return `var(--c${[1,5,20,50,100].filter(x=>n>=x).length})`})};
+const rc=new ResizeObserver(drawC);
+const cyber=()=>get('cyber-tracker/data.json').then(d=>{C=d;counts={};for(const x of d.incidents)for(const i of x.in)counts[i]=(counts[i]||0)+1;
+ document.getElementById('ccount').textContent=`${(counts['036']||0).toLocaleString('en-AU')} attacks reported in Australia in the past 12 months, and ${d.incidents.length.toLocaleString('en-AU')} worldwide. See who was hit, how, and who was blamed.`;
+ document.getElementById('cwhen').textContent='Last updated '+new Date(d.fetched).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'})+'.';document.getElementById('cyber').hidden=false;rc.observe(cmap)}).catch(()=>{});
 Promise.all([get('conflict-tracker/data.json'),get('conflict-tracker/vendor/world-50m.json')]).then(([d,w])=>{
  D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');
  const n=d.conflicts.length,m=d.conflicts.filter(c=>c.tier===3).length,day=new Date(d.updated).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
  document.getElementById('count').textContent=`${n} armed conflicts on one map, ${m} of them major wars, with death tolls compared across sources.`;
  document.getElementById('when').textContent=d.preview?`Preview figures from ${day}.`:`Last updated ${day}.`;
- ro.observe(map);
+ ro.observe(map);cyber();
 }).catch(e=>{console.error(e);map.style.display='none'});
 }
 </script>

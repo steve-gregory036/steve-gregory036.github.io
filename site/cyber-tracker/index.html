@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber attack tracker</title>
+<meta name="description" content="Reported cyber attacks in Australia and around the world over the past 12 months, updated daily with links to the reporting.">
+<meta property="og:title" content="Cyber attack tracker">
+<meta property="og:description" content="Reported cyber attacks in Australia and around the world over the past 12 months, updated daily with links to the reporting.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://steve-gregory036.github.io/cyber-tracker/">
+<meta property="og:image" content="https://steve-gregory036.github.io/cyber-tracker/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#d5dadd,#33424a);--panel:light-dark(#e3ecf0,#1a272e);--red:light-dark(#c90e06,#ff6b5e);--sea:light-dark(#f3f6f7,#152026);--edge:light-dark(#fff,#152026);--c0:light-dark(#d9dddf,#33424a);--c1:light-dark(#a9cad9,#2c5f78);--c2:light-dark(#6aa3bd,#3f86a8);--c3:light-dark(#2e6f8e,#74b6d4);--c4:light-dark(#174a63,#a9d8ec);--c5:light-dark(#082b3d,#e4f5fc)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:16px;margin:0 0 10px}
+p{margin:0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.soft{color:var(--soft)}.small{font-size:14px}.tint{background:var(--panel)}
+button,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.pill,select{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);cursor:pointer}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.top{padding-top:0}.tab{width:48px;height:14px;background:var(--red);margin-bottom:22px}
+.home{margin:-6px 0 12px}.home a{display:inline-block;padding:10px 0}
+.head{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:end}.head>div{flex:1 1 420px}
+#lead{margin-top:12px;font-size:17px}#status{margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;align-items:center}select{max-width:100%;font-size:16px}
+#map{display:block;width:100%;margin-top:14px;background:var(--sea);cursor:pointer;touch-action:manipulation}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px}.key span{display:flex;align-items:center;gap:7px}.key i{width:16px;height:12px;flex:none}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 44px;margin-top:24px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:5px 0;width:100%;text-align:left;border:0;background:none}
+.bar b{font-weight:600;font-variant-numeric:tabular-nums}.bar i{grid-column:1/-1;height:8px;background:var(--c3);border-radius:0 4px 4px 0;min-width:3px}
+button.bar{cursor:pointer;min-height:44px}button.bar span{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px 36px;margin-top:24px}
+article{border-top:2px solid var(--ink);padding-top:12px}article p+p{margin-top:6px}article .t{font-weight:600}
+#more{margin-top:24px}[hidden]{display:none!important}
+ul{list-style:none;padding:0;margin:18px 0 0;columns:2 340px;column-gap:44px}li{padding:9px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<div class="tab"></div><p class="home small"><a href="../index.html">Lines of Supply</a></p>
+<div class="head"><div><h1 id="title">Cyber attack tracker</h1><p id="lead"></p><p id="status" class="soft small">Loading the latest incidents.</p></div><button class="pill" id="share">Share this page</button></div>
+<div class="row" id="scope" role="group" aria-label="Area"></div>
+<div class="row" style="margin-top:8px"><label for="pick" class="small soft">Or choose a country</label><select id="pick"></select></div>
+<svg id="map" role="img" aria-label="World map shaded by reported cyber attacks. The same counts are in the lists below."></svg>
+<div class="key small soft" id="key"></div>
+</div></header>
+
+<section class="band tint"><div class="in"><h2 id="whathead">What was hit, and how</h2><div class="charts" id="charts"></div>
+<p class="small soft" style="margin-top:22px">One incident can count in more than one row.</p></div></section>
+
+<section class="band"><div class="in"><h2 id="lasthead">Latest incidents</h2><p class="small soft" style="margin-top:8px">Recorded by EuRepoC. Links go to the original reporting. Where only the month of an attack is known, the date shows as the first of that month.</p>
+<div id="list"></div><p id="none" class="soft" style="margin-top:20px" hidden>No incidents recorded here in the past 12 months. That may mean none were publicly reported.</p><button class="pill" id="more" hidden>Show more incidents</button></div></section>
+
+<section class="band tint"><div class="in"><h2 id="flawhead">Software flaws under attack now</h2><p class="soft small" style="margin-top:8px">Flaws that CISA, the US cyber agency, has confirmed attackers are using, added in the past 30 days. These affect users everywhere. If you use one of these products, install its latest update.</p>
+<ul id="flaws"></ul><button class="pill" id="moreflaws" style="margin-top:20px" hidden>Show all</button></div></section>
+
+<section class="band"><div class="in" style="display:grid;gap:14px"><h2>How to read this</h2>
+<p>This counts publicly reported incidents that researchers judged significant, often because they hit government, critical infrastructure or had a political side. It is not every cyber attack. Most are never made public.</p>
+<p>Countries with open reporting and strong disclosure laws show more incidents. A dark country is not always a bigger target, and a pale one is not always safe. Recent months are usually undercounted, because attacks can take months to come to light.</p>
+<p>"Attributed to" means someone has publicly blamed a group or government linked to that country. It is not proof, and it does not always mean the government was involved. Most incidents have no known culprit.</p>
+<p>The latest entries have not all been through EuRepoC's expert review, so details can change.</p>
+<p class="small">Sources: <a href="https://eurepoc.eu/table-view/">European Repository of Cyber Incidents (EuRepoC)</a>, adapted under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: categories are renamed, and incidents are counted by country. <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a>, public domain. Boundaries: Natural Earth. They do not imply a position on any disputed territory. The incident data on this page may be reused for non-commercial purposes only, with credit to EuRepoC.</p>
+</div></section>
+
+<script src="../conflict-tracker/vendor/d3.min.js"></script>
+<script src="../conflict-tracker/vendor/topojson-client.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const num=n=>n.toLocaleString('en-AU');
+const VIEW={World:[-122,-50,160,70],Africa:[-19,-35,53,38],'Middle East':[25,11,64,43],Europe:[-12,35,42,68],'Asia-Pacific':[66,-46,178,50],Americas:[-125,-54,-34,58]};
+const HOME='036',STEP=[1,5,20,50,100];
+let D,land,scope=HOME,shown=9,allFlaws=false;
+const day=s=>new Date(s.slice(0,10)+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
+const isC=s=>!(s in VIEW),name=i=>D.countries[i]?.[0]||i,the=s=>s==='World'?'the world':/^(United|Netherlands|Philippines|Middle East|Americas|Maldives|Bahamas|Czech R|Dominican R|Central A)/.test(s)?'the '+s:s;
+const label=()=>isC(scope)?name(scope):scope;
+const inside=(i,s=scope)=>s==='World'||i===s||D.countries[i]?.[1]===s;
+const pickIn=s=>D.incidents.filter(x=>s==='World'||x.in.some(i=>inside(i,s)));
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-');
+const shade=n=>{let k=0;STEP.forEach((s,i)=>{if(n>=s)k=i+1});return `var(--c${k})`};
+const fid=f=>f.id||(f.properties.name==='Kosovo'?'XK':null);
+const tally=(xs,f)=>d3.rollups(xs.flatMap(f),v=>v.length,x=>x).sort((a,b)=>b[1]-a[1]);
+let counts;
+
+function bounds(){
+ if(!isC(scope))return VIEW[scope];
+ if(scope===HOME)return [108,-46,160,-8];
+ const f=land.find(x=>fid(x)===scope);if(!f)return VIEW[D.countries[scope][1]]||VIEW.World;
+ let g=f;if(f.geometry.type==='MultiPolygon')g=f.geometry.coordinates.map(c=>({type:'Polygon',coordinates:c})).sort((a,b)=>d3.geoArea(b)-d3.geoArea(a))[0];
+ let [[a,b],[c,d]]=d3.geoBounds(g);if(c<a)c+=360;const px=Math.max((c-a)*.35,7),py=Math.max((d-b)*.35,5);return [a-px,Math.max(b-py,-80),c+px,Math.min(d+py,83)];
+}
+function draw(){
+ if(!D||!land)return;const v=bounds(),W=$('map').clientWidth,H=Math.round(W*(W<600?.86:.5)),cx=(v[0]+v[2])/2,box=[];
+ for(let i=0;i<=20;i++){const x=v[0]+(v[2]-v[0])*i/20,y=v[1]+(v[3]-v[1])*i/20;box.push([x,v[1]],[x,v[3]],[v[0],y],[v[2],y])}
+ const pr=d3.geoNaturalEarth1().rotate([scope==='World'?-11:-cx,0]).fitExtent([[6,6],[W-6,H-6]],{type:'MultiPoint',coordinates:box}).clipExtent([[0,0],[W,H]]),path=d3.geoPath(pr);
+ const s=d3.select('#map').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H);s.selectAll('*').remove();
+ s.selectAll('path').data(land).join('path').attr('d',path).attr('fill',f=>shade(counts.get(fid(f))||0)).attr('stroke','var(--edge)').attr('stroke-width',.7)
+  .on('click',(e,f)=>{const i=fid(f);if(i&&D.countries[i])go(i)}).append('title').text(f=>{const i=fid(f);return i&&D.countries[i]?`${name(i)}: ${num(counts.get(i)||0)}`:''});
+ if(isC(scope)){const f=land.find(x=>fid(x)===scope);if(f){s.append('path').attr('d',path(f)).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',1.6).attr('pointer-events','none');
+  if(d3.geoArea(f)<2e-4){const q=pr(d3.geoCentroid(f));if(q)s.append('circle').attr('cx',q[0]).attr('cy',q[1]).attr('r',14).attr('fill','none').attr('stroke','var(--red)').attr('stroke-width',2.5)}}}
+}
+function bars(title,rows,total,click){
+ const d=el('div');d.append(el('h3',title));if(!rows.length)d.append(el('p','Nothing recorded.','soft'));
+ const top=rows.length?rows[0][1]:1;
+ for(const [k,n] of rows){const b=el(click?'button':'div',null,'bar'),i=el('i');i.style.width=100*n/top+'%';b.append(el('span',click?name(k):k),el('b',num(n)),i);if(click)b.onclick=()=>{go(k);scrollTo({top:0})};d.append(b)}
+ return d;
+}
+function render(){
+ const xs=pickIn(scope),n=xs.length,L=label(),now=isC(scope)?D.prev[scope]||0:scope==='World'?D.prev_all:null;
+ const r=xs.filter(x=>x.type.includes('Ransomware')).length,k=xs.filter(x=>x.by.length).length;
+ $('title').textContent=scope==='World'?`${num(n)} cyber attacks reported worldwide in 12 months`:`${num(n)} cyber attack${n===1?'':'s'} reported in ${the(L)} in 12 months`;
+ $('lead').textContent=n?`${num(r)} involved ransomware. ${num(k)} ${k===1?'has':'have'} been publicly attributed to someone in a named country.`+(now!=null?` The 12 months before had ${num(now)}.`:''):'';
+ for(const b of $('scope').children)b.setAttribute('aria-pressed',b.dataset.s===scope);
+ $('pick').value=isC(scope)?scope:'';
+ const c=$('charts');c.textContent='';
+ if(!isC(scope))c.append(bars('Most affected countries',tally(xs,x=>x.in.filter(i=>inside(i))).slice(0,8),n,true));
+ c.append(bars('What happened',tally(xs,x=>x.type).slice(0,7),n),bars('Who was hit',tally(xs,x=>x.sector).slice(0,8),n),bars('Attributed to',tally(xs,x=>x.by).slice(0,8),n,true));
+ $('whathead').textContent=`What was hit in ${the(L)}, and how`;$('lasthead').textContent=`Latest incidents in ${the(L)}`;
+ const g=$('list');g.textContent='';
+ for(const x of xs.slice(0,shown)){const a=el('article');a.append(el('p',day(x.date)+(isC(scope)?'':' · '+(x.in.slice(0,4).map(name).join(', ')||'Country not given')),'soft small'),el('p',x.name,'t'),el('p',[...x.type].join(', '),'small'));
+  const s=el('p',null,'small');x.links.forEach((l,i)=>{if(!/^https:\/\//.test(l.url))return;if(i)s.append(', ');const h=el('a',l.name);h.href=l.url;h.rel='noopener nofollow';s.append(h)});if(x.links.length)a.append(s);g.append(a)}
+ $('none').hidden=n>0;$('more').hidden=shown>=n;draw();
+}
+function go(s,keep){scope=s;shown=9;if(!keep)history.replaceState(null,'',s===HOME?location.pathname:'#'+slug(label()));render()}
+function drawFlaws(){
+ const u=$('flaws'),f=D.flaws;u.textContent='';if(!f)return;$('flawhead').textContent=`${num(f.count)} software flaws under attack now`;
+ for(const x of f.items.slice(0,allFlaws?60:10)){const l=el('li'),a=el('a',x.what.toLowerCase().startsWith(x.who.toLowerCase())?x.what:`${x.who} ${x.what}`);a.href='https://nvd.nist.gov/vuln/detail/'+x.id;a.rel='noopener';l.append(a,el('div',`${x.id}, added ${day(x.date)}${x.ransom?'. Used in ransomware attacks':''}`,'small soft'));u.append(l)}
+ $('moreflaws').hidden=allFlaws||f.items.length<=10;
+}
+function start(){
+ counts=new Map(tally(D.incidents,x=>x.in));
+ const age=(Date.now()-new Date(D.fetched))/864e5;
+ $('status').textContent=`Incidents since ${day(D.from)}. Updated ${new Date(D.fetched).toLocaleString('en-AU',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'})} your time.`+(age>3?' The daily update has stopped, so this may be out of date.':'');
+ for(const [s,t] of [[HOME,'Australia'],['Asia-Pacific','Asia-Pacific'],['World','World'],['Europe','Europe'],['Americas','Americas'],['Middle East','Middle East'],['Africa','Africa']]){const b=el('button',t,'pill');b.dataset.s=s;b.onclick=()=>go(s);$('scope').append(b)}
+ $('pick').append(new Option('All countries',''));
+ for(const [i,[n]] of Object.entries(D.countries).filter(([i])=>counts.get(i)||i===HOME).sort((a,b)=>a[1][0].localeCompare(b[1][0])))$('pick').append(new Option(`${n} (${counts.get(i)||0})`,i));
+ $('pick').onchange=e=>{const v=e.target.value||'World';if(!e.target.value||D.countries[v])go(v)};
+ $('key').append(el('span','Incidents in 12 months:'));[['0','None'],['1','1 to 4'],['2','5 to 19'],['3','20 to 49'],['4','50 to 99'],['5','100 or more']].forEach(([k,t])=>{const s=el('span'),i=el('i');i.style.background=`var(--c${k})`;s.append(i,t);$('key').append(s)});
+ const h=decodeURIComponent(location.hash.slice(1)),m=h&&([...Object.keys(VIEW)].find(s=>slug(s)===h)||Object.keys(D.countries).find(i=>slug(name(i))===h));
+ drawFlaws();go(m||HOME,true);
+}
+$('more').onclick=()=>{shown+=9;render()};
+$('moreflaws').onclick=()=>{allFlaws=true;drawFlaws()};
+$('share').onclick=async()=>{const b=$('share'),u=location.href;try{if(navigator.share)await navigator.share({title:'Cyber attack tracker',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')b.textContent='Copy the link from your address bar'}};
+const ro=new ResizeObserver(()=>draw());
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+Promise.all([get('data.json'),get('../conflict-tracker/vendor/world-50m.json')]).then(([d,w])=>{D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'))}).catch(e=>{console.error(e);$('status').textContent='The incidents could not be loaded. Please refresh the page.'});
+}
+</script>
+</body>
+</html>
