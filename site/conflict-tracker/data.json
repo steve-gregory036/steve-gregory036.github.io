@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:11:24Z",
+ "updated": "2027-01-01T23:24:08Z",
  "years": [
   2025,
   2026
@@ -8,7 +8,7 @@
   "Wikipedia": true,
   "UCDP": true,
   "UN News": true,
-  "ReliefWeb": true,
+  "ReliefWeb": false,
   "GDELT": true
  },
  "conflicts": [
@@ -2524,12 +2524,42 @@
  "news": [
   {
    "date": "2027-01-01",
-   "topic": "2026–2027 Yemen offensives",
-   "text": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+   "topic": "2026 Iran war",
+   "text": "The United States and Israel launch large-scale strikes on Iran, with blasts reported in Tehran, Qom, Isfahan, and Karaj among other cities.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://aje.news/xmjeo3?update=5296343"
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "2026 Iran war",
+   "text": "Iranian supreme leader Mojtaba Khamenei is reportedly targeted by an Israeli strike.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "2026–2027 Yemen offensives",
+   "text": "The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen.",
+   "sources": [
+    {
+     "name": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
     }
    ],
    "via": "Wikipedia",
@@ -2540,11 +2570,11 @@
   {
    "date": "2027-01-01",
    "topic": "Israeli bombing of the Gaza Strip",
-   "text": "At least 20 Palestinians are killed by Israeli attacks across Gaza, including two children and a paramedic.",
+   "text": "Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://aje.news/xmjeo3?update=5297143"
+     "name": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
     },
     {
      "name": "BBC News",
@@ -2559,7 +2589,7 @@
   {
    "date": "2027-01-01",
    "topic": "Israeli bombing of the Gaza Strip",
-   "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+   "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks.",
    "sources": [
     {
      "name": "The Jerusalem Post",
@@ -2574,7 +2604,7 @@
   {
    "date": "2027-01-01",
    "topic": "Colombian conflict",
-   "text": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+   "text": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more.",
    "sources": [
     {
      "name": "The Punch",
@@ -2584,6 +2614,52 @@
    "via": "Wikipedia",
    "ids": [
     "colombia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Colombian conflict",
+   "text": "Colombian authorities blame the National Liberation Army for the explosion, saying the truck was laden with explosives.",
+   "sources": [
+    {
+     "name": "Jamaica Observer",
+     "url": "https://www.jamaicaobserver.com/2027/01/01/two-civilians-killed-truck-bombing-colombia/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "colombia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Colombian conflict",
+   "text": "The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+   "sources": [
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "colombia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Ethiopia PM accuses unnamed external partie of exploiting Sudan war",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
+    }
    ]
   },
   {
@@ -2786,31 +2862,15 @@
   {
    "date": "2026-12-31",
    "topic": "",
-   "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "text": "Pakistan: Dozens killed as Baloch rebels target army post",
    "ids": [
-    "sudan"
+    "pakistan"
    ],
    "via": "GDELT",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Drone attack on Sudan near Ethiopia border kills cameraman",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece"
+     "name": "DW",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
     }
    ]
   },
@@ -2842,6 +2902,82 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Drone attack on Sudan near Ethiopia border kills cameraman",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "ids": [
+    "colombia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Thousands gather in Manipur Ukhrul to bid farewell to seven Nagas killed in attack",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
     }
    ]
   },
@@ -2923,51 +3059,6 @@
   {
    "date": "2026-12-31",
    "topic": "",
-   "text": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "ids": [
-    "pakistan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "ids": [
-    "colombia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-   "ids": [
-    "pakistan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
    "text": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
    "ids": [
     "israel-iran",
@@ -3023,21 +3114,6 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Thousands gather in Manipur Ukhrul to bid farewell to seven Nagas killed in attack",
-   "ids": [
-    "india"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece"
     }
    ]
   },
