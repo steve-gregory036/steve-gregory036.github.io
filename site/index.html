@@ -37,13 +37,14 @@ h1{font-size:clamp(34px,5vw,52px)}header p{margin-top:12px}
 .track svg,.track img{display:block;width:100%;height:auto}.track .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center}
 h2{font-size:clamp(26px,3.4vw,38px)}.track p{margin-top:12px}.go{display:inline-flex;align-items:center;min-height:48px;margin-top:20px;padding:0 20px;background:var(--ink);color:var(--bg);border-radius:4px;font-weight:600}
 .cyber{background:var(--bg);--c0:light-dark(#d9dddf,#33424a);--c1:light-dark(#a9cad9,#2c5f78);--c2:light-dark(#6aa3bd,#3f86a8);--c3:light-dark(#2e6f8e,#74b6d4);--c4:light-dark(#174a63,#a9d8ec);--c5:light-dark(#082b3d,#e4f5fc)}.cyber .in{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}[hidden]{display:none!important}
-.track:hover .go{background:var(--red)}@media(max-width:760px){.cyber svg{order:-1}.track .in,.cyber .in{grid-template-columns:minmax(0,1fr)}}
+.logi{background:var(--bg)}.track:hover .go{background:var(--red)}@media(max-width:760px){.cyber svg{order:-1}.track .in,.cyber .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main>
 <a class="band track" id="tracker" href="conflict-tracker/index.html"><div class="in"><svg id="map" aria-hidden="true"></svg>
 <div><h2>Global conflict tracker</h2><p id="count">Every armed conflict in the world on one map, with death tolls compared across sources.</p><p id="when" class="soft">Updated every morning.</p><span class="go">Open the tracker</span></div></div></a>
 <a class="band track cyber" id="cyber" href="cyber-tracker/index.html" hidden><div class="in"><div><h2>Cyber attack tracker</h2><p id="ccount"></p><p id="cwhen" class="soft"></p><span class="go">Open the tracker</span></div><svg id="cmap" aria-hidden="true"></svg></div></a>
-<a class="band track" id="logistics" href="logistics-tracker/index.html"><div class="in"><img src="logistics-tracker/land.webp" width="1040" height="676" alt="" loading="lazy">
+<a class="band track" id="shipping" href="shipping-tracker/index.html"><div class="in"><svg id="smap" aria-hidden="true"></svg><div><h2>Global shipping tracker</h2><p id="scount">Attacks, piracy, accidents and disruption affecting world shipping, with traffic through key passages and carrier news.</p><p id="swhen" class="soft"></p><span class="go">Open the tracker</span></div></div></a>
+<a class="band track logi" id="logistics" href="logistics-tracker/index.html"><div class="in"><img src="logistics-tracker/land.webp" width="1040" height="676" alt="" loading="lazy">
 <div><h2>Logistics technology tracker</h2><p>How robots, drones, uncrewed ships and new repair methods are changing supply, with links to the reporting and a view on strategic relevance.</p><p id="lwhen" class="soft">New summary every week.</p><span class="go">Open the tracker</span></div></div></a>
 </main>
 <footer class="band"><div class="in"><p class="soft" style="font-size:14px;max-width:none"><strong style="color:var(--ink)">By Steve Gregory.</strong> A personal site built from public sources. It does not represent the views of any employer or organisation.</p></div></footer>
@@ -73,8 +74,17 @@ const rc=new ResizeObserver(drawC);
 const cyber=()=>get('cyber-tracker/data.json').then(d=>{C=d;counts={};for(const x of d.incidents)for(const i of x.in)counts[i]=(counts[i]||0)+1;
  document.getElementById('ccount').textContent=`${(counts['036']||0).toLocaleString('en-AU')} attacks reported in Australia in the past 12 months, and ${d.incidents.length.toLocaleString('en-AU')} worldwide. See who was hit, how, and who was blamed.`;
  document.getElementById('cwhen').textContent='Last updated '+new Date(d.fetched).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'})+'.';document.getElementById('cyber').hidden=false;rc.observe(cmap)}).catch(()=>{});
+let S;const smap=document.getElementById('smap');
+const drawS=()=>{if(!S||!land)return;const W=smap.clientWidth,H=Math.round(W*.5),pr=d3.geoNaturalEarth1().rotate([-11,0]).fitExtent([[2,2],[W-2,H-2]],{type:'MultiPoint',coordinates:[[-122,0],[160,0],[19,-46],[19,70]]}).clipExtent([[0,0],[W,H]]),path=d3.geoPath(pr);
+ const s=d3.select(smap).attr('viewBox',`0 0 ${W} ${H}`).attr('height',H),shape={attack:d3.symbolCircle,piracy:d3.symbolDiamond,accident:d3.symbolTriangle,disruption:d3.symbolSquare},ink={attack:'var(--red)',piracy:'light-dark(#173f5f,#cfe3f2)',accident:'light-dark(#b36b00,#f0b04a)',disruption:'light-dark(#2b7f9e,#62b6d4)'};s.selectAll('*').remove();
+ s.selectAll('path').data(land).join('path').attr('d',path).attr('fill','var(--land)').attr('stroke','var(--panel)').attr('stroke-width',.6);
+ for(const x of S){const q=pr(x.at);if(q)s.append('path').attr('transform',`translate(${q})`).attr('d',d3.symbol(shape[x.type],W<500?36:80)()).attr('fill',ink[x.type]).attr('stroke','var(--panel)')}};
+const rs=new ResizeObserver(drawS);
+const ship=()=>Promise.all([get('shipping-tracker/incidents.json'),get('shipping-tracker/data.json')]).then(([b,d])=>{const end=Date.parse(d.updated);S=[...b.incidents,...(d.auto||[])].filter(x=>end-Date.parse(x.date+'T00:00:00Z')<=30*864e5);
+ document.getElementById('scount').textContent=`${S.length} incidents mapped in 30 days, ${S.filter(x=>x.type==='attack').length} of them attacks. See piracy, accidents, disrupted sea lanes and carrier news in one place.`;
+ document.getElementById('swhen').textContent='Last updated '+new Date(d.updated).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'})+'.';rs.observe(smap)}).catch(()=>{});
 Promise.all([get('conflict-tracker/data.json'),get('conflict-tracker/vendor/world-50m.json')]).then(([d,w])=>{
- D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');
+ D=d;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');ship();
  const n=d.conflicts.length,m=d.conflicts.filter(c=>c.tier===3).length,day=new Date(d.updated).toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
  document.getElementById('count').textContent=`${n} armed conflicts on one map, ${m} of them major wars, with death tolls compared across sources.`;
  document.getElementById('when').textContent=d.preview?`Preview figures from ${day}.`:`Last updated ${day}.`;

@@ -1,0 +1,22 @@
+{
+ "feeds": {
+  "gCaptain": "https://gcaptain.com/feed/",
+  "Splash247": "https://splash247.com/feed/",
+  "The Maritime Executive": "https://maritime-executive.com/articles.rss",
+  "Hellenic Shipping News": "https://www.hellenicshippingnews.com/feed/",
+  "SAFETY4SEA": "https://safety4sea.com/feed/",
+  "Baird Maritime": "https://www.bairdmaritime.com/stories.rss",
+  "The Loadstar": "https://theloadstar.com/feed/",
+  "Container News": "https://container-news.com/feed/",
+  "Port Technology": "https://www.porttechnology.org/feed/",
+  "Shipping Telegraph": "https://shippingtelegraph.com/feed/",
+  "Seatrade Maritime": "https://www.seatrade-maritime.com/rss.xml"
+ },
+ "passages": {
+  "Strait of Hormuz": [56.5, 26.5], "Suez Canal": [32.4, 30.4], "Bab el-Mandeb Strait": [43.4, 12.6],
+  "Cape of Good Hope": [18.3, -35.2], "Panama Canal": [-79.7, 9.1], "Malacca Strait": [100.6, 3.2],
+  "Bosporus Strait": [29.1, 41.1], "Gibraltar Strait": [-5.6, 35.95], "Dover Strait": [1.4, 51.0],
+  "Taiwan Strait": [119.6, 24.6], "Korea Strait": [129.3, 34.5], "Luzon Strait": [121.2, 20.3],
+  "Sunda Strait": [105.3, -6.1], "Lombok Strait": [115.8, -8.7], "Torres Strait": [142.2, -10.3], "Kerch Strait": [36.6, 45.2]
+ }
+}

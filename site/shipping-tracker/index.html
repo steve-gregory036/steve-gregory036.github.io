@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global shipping tracker</title>
+<meta name="claude:search" content="A world map of incidents affecting merchant shipping: attacks, piracy, accidents and disruption to ports and sea lanes. Shows daily traffic through key passages, carrier news and a searchable list, each linked to its source. White page with red markers and serif headlines. Also called a maritime security map or piracy tracker.">
+<meta name="description" content="A map of attacks, piracy, accidents and disruption affecting world shipping, with traffic through key passages and carrier news.">
+<meta property="og:title" content="Global shipping tracker">
+<meta property="og:description" content="A map of attacks, piracy, accidents and disruption affecting world shipping, with traffic through key passages and carrier news.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://steve-gregory036.github.io/shipping-tracker/">
+<meta property="og:image" content="https://steve-gregory036.github.io/shipping-tracker/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#f1f3f4);--soft:light-dark(#555,#aab6bc);--line:light-dark(#d5dadd,#33424a);--panel:light-dark(#e3ecf0,#1a272e);--land:light-dark(#c3ced3,#3b4e58);--red:light-dark(#c90e06,#ff6b5e);--attack:light-dark(#c90e06,#ff6b5e);--piracy:light-dark(#173f5f,#cfe3f2);--accident:light-dark(#b36b00,#f0b04a);--disruption:light-dark(#2b7f9e,#62b6d4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,32px)}
+p{margin:0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.soft{color:var(--soft)}.small{font-size:14px}
+h3{text-wrap:balance}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.pill{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:none;cursor:pointer}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding-top:0}.tab{width:48px;height:14px;background:var(--red);margin-bottom:22px}
+.home{margin:-6px 0 12px}.home a{display:inline-block;padding:10px 0}
+.head{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:end}.head>div{flex:1 1 420px}
+#checked{margin-top:4px}
+#status{margin-top:10px}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.row+.row{margin-top:8px}@media(max-width:700px){.row{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px;scrollbar-width:none}.row .pill{flex:none}}
+#map{display:block;width:100%;margin-top:14px;background:var(--panel);cursor:pointer;touch-action:manipulation}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}.key span{display:flex;align-items:center;gap:7px}.mark{flex:none;width:14px;height:14px;overflow:visible}
+#pick{margin-top:14px;padding:16px;background:var(--panel);min-height:112px}#pick>b{font:600 22px/1.2 "Source Serif 4",Georgia,serif;display:block}#pick p{margin-top:8px}
+</style>
+<header class="band top"><div class="in">
+<div class="tab"></div>
+<p class="home small"><a href="../index.html">Lines of Supply</a></p>
+<div class="head"><div><h1 id="title">Global shipping tracker</h1><p id="status" class="soft">Loading the latest reports.</p><p id="checked" class="soft small"></p></div>
+<button class="pill" id="share">Share this page</button></div>
+<div class="row" id="regions" role="group" aria-label="Region"></div>
+<div class="row" id="types" role="group" aria-label="Type of incident"></div>
+<svg id="map" role="img" aria-label="World map of shipping incidents and key passages. The same information is in the lists below."></svg>
+<div class="key small soft" id="key"></div>
+<div id="pick" aria-live="polite" aria-atomic="true"><b>Tap a marker on the map</b><span class="soft">Tap a cluster to zoom in. You can also choose from the lists below.</span></div>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 36px;margin-top:24px}
+.grid article{border-top:2px solid var(--ink);padding-top:12px}.grid h3{font-size:18px;line-height:1.3;margin:0 0 6px}.grid article .small{margin-top:6px}
+</style>
+<section class="band" style="background:var(--panel)"><div class="in"><h2>What matters now</h2><p class="soft small" id="bwhen" style="margin-top:8px"></p><div class="grid" id="brief"></div></div></section>
+
+<style>
+#pass{margin-top:22px;display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;align-items:baseline;font-variant-numeric:tabular-nums}
+.p strong{font-weight:600}.p .down{color:var(--red);font-weight:600}.bar{grid-column:1/-1;height:8px;background:var(--land);position:relative;margin-top:4px;justify-self:start}.bar i{position:absolute;inset:0 auto 0 0;background:var(--disruption)}.bar.up{background:none}
+</style>
+<section class="band"><div class="in"><h2 id="phead">Traffic through key passages</h2><p class="soft small" id="pwhen" style="margin-top:8px"></p><div id="pass"></div>
+<p class="soft small" style="margin-top:14px">Counts come from ships' tracking signals. Many ships near Iran and Russia turn theirs off, so true traffic there is higher. Naval coordinators counted about 35 ships a day through Hormuz with US help from 24 to 26 December (<a href="https://hejon07.substack.com/p/the-sailor-behind-the-warning-number">source</a>).</p></div></section>
+
+<style>#more{margin-top:24px}#more[hidden]{display:none}#news h3{font-size:16px}#news .row{margin-top:0}</style>
+<section class="band" style="background:var(--panel)"><div class="in"><h2>Latest reports</h2><p class="soft small" style="margin-top:8px">Headlines from shipping and news outlets, sorted by subject. Every item links to its source.</p>
+<div class="row" id="tags" role="group" aria-label="Subject"></div><div class="grid" id="news"></div><button class="pill" id="more" hidden>Show more reports</button></div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:12px}
+#find{min-height:44px;width:min(100%,320px);padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-size:16px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:14px;color:var(--soft);font-weight:600}.d{white-space:nowrap;width:5.5em}
+td button{background:none;border:0;padding:6px 0;min-height:44px;text-align:left;cursor:pointer;display:flex;gap:10px;align-items:center}td button u{text-decoration-color:var(--line);text-underline-offset:4px}
+td small{display:none}@media(max-width:700px){.wide{display:none}table{font-size:15px}td small{display:block;color:var(--soft);font-size:14px}}
+#all{margin-top:18px}#all[hidden]{display:none}
+</style>
+<section class="band"><div class="in"><div class="tools"><h2 id="listhead">Every incident</h2><div><label class="small soft" for="find">Search by ship, place or event</label><br><input id="find" type="search" autocomplete="off"></div></div>
+<table><thead><tr><th class="d">Date</th><th>Incident</th><th class="wide">Place</th><th class="wide">Crew harmed</th></tr></thead><tbody id="list"></tbody></table><p id="none" class="soft" hidden>No incidents match.</p><button class="pill" id="all" hidden></button></div></section>
+
+<section class="band" style="background:var(--panel)"><div class="in" style="display:grid;gap:14px"><h2>How to read this</h2>
+<p>This is a selection of public reports, not a full record. Security firms MS Risk and ATL counted <a href="https://theinsurer.com/ti/news/gulf-maritime-incidents-reach-46-in-four-weeks-ms-risk-and-atl-report-2026-12-31">70 security incidents worldwide</a> in the four weeks to 28 December. Coverage here is thinner for 14 to 20 December, and for accidents and port disruption throughout.</p>
+<p>Attacks include strikes by armed forces as well as by unknown parties. Responsibility is often unclear, so the tracker names a party only where a source does. Piracy includes armed robbery and theft from ships at anchor.</p>
+<p>Some positions are approximate and are marked that way. Early reports often change, and one event can be logged twice by different agencies.</p>
+<p>Traffic figures average the latest seven days available and compare them with the same dates a year earlier. Short-term swings can come from weather, holidays or gaps in tracking.</p>
+<p>Do not use this page for navigation or voyage planning. Check official warnings from <a href="https://www.ukmto.org/recent-incidents">UKMTO</a>, <a href="https://www.recaap.org/">ReCAAP</a> and your flag state.</p>
+<p class="small">Sources: traffic from <a href="https://portwatch.imf.org/">IMF PortWatch</a>. Incidents from the reports linked beside each one. Headlines belong to their publishers. Boundaries: Natural Earth. They do not imply a position on any disputed territory. Sea lanes are drawn for orientation only.</p>
+</div></section>
+
+<script src="../conflict-tracker/vendor/d3.min.js"></script>
+<script src="../conflict-tracker/vendor/topojson-client.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const TYPE={attack:['Attack or military action','Attacks',d3.symbolCircle],piracy:['Piracy or robbery','Piracy',d3.symbolDiamond],accident:['Accident','Accidents',d3.symbolTriangle],disruption:['Port, lane or crew disruption','Disruption',d3.symbolSquare]};
+const TAG={all:'All',attack:'Attacks and security',piracy:'Piracy',company:'Shipping companies',lanes:'Lanes and ports',accident:'Accidents'};
+const VIEW={World:[-168,-44,188,68,.52],'Gulf and Red Sea':[31,9.5,62,31,.66],'Hormuz close-up':[53.6,23.9,58.6,27.6,.75],'Europe and Black Sea':[-12,34,46,62,.62],Africa:[-20,-37,60,22,.8],'Asia-Pacific':[62,-42,180,48,.7],Americas:[-130,-50,-32,52,.95]};
+const LANES=[[[121.8,31],[122.5,28],[119,23.6],[114,18],[110,10],[105,2.5],[103.9,1.25],[102.5,1.9],[100.3,3.6],[97,5.9],[94.5,6.2],[80.5,5.6],[73,8],[58,12.5],[51.5,12.3],[45,12],[43.3,12.6],[41.5,15.5],[38,20.5],[34.5,26.5],[32.55,29.8],[32.35,31.3],[25,33.6],[15,35.9],[11,37.5],[2,37.3],[-5.6,35.95],[-9.6,36.7],[-10,43.5],[-5.5,48.8],[1.4,51],[3.5,52]],
+[[80.5,5.6],[60,-12],[42,-31],[28,-35],[18,-35.3],[8,-22],[-14,2],[-19,15],[-15.5,29],[-9.8,38]],
+[[56.9,25.2],[56.5,26.5],[54,25.8],[51,27.6],[48.9,29.5]],[[56.9,25.2],[59.9,22.8],[64,17],[73,8]],
+[[122.5,30.5],[130.5,30.5],[141,34.5],[160,43],[180,48.5],[-160,49.5],[-140,45],[-123,37],[-118.3,33.6]],
+[[-118.3,33.6],[-111,22],[-97,13],[-83,7],[-79.5,8.8],[-79.9,9.4],[-75,16.5],[-74,20],[-73.5,30],[-73.8,40.3]],
+[[-73.8,40.3],[-50,42],[-30,46.5],[-5.5,48.8]],[[103.9,1.25],[106.8,-2.5],[107.2,-5],[105.5,-6.2],[104,-9],[110,-25],[115,-35.5],[140,-40],[150.5,-37.5],[151.5,-33.8]],[[29.1,41.4],[32,43.5],[37.5,44.4]],[[29.1,41],[26,40],[25,37.5],[25,33.6]]];
+let D,B,land,X=[],region='World',type='all',tagged='all',sel=null,shown=9,rowsShown=15;
+const day=(s,y=true)=>new Date(s.slice(0,10)+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:y?'long':'short',...(y?{year:'numeric'}:{})});
+const link=x=>{if(!/^https:\/\//.test(x.url))return el('span',x.name);const a=el('a',x.name);a.href=x.url;a.rel='noopener nofollow';return a};
+const links=(p,s)=>{s.forEach((x,i)=>{if(i)p.append(', ');p.append(link(x))});return p};
+const mark=t=>{const s=d3.create('svg').attr('class','mark').attr('viewBox','-7 -7 14 14').attr('aria-hidden','true');s.append('path').attr('d',d3.symbol(TYPE[t][2],90)()).attr('fill',`var(--${t})`);return s.node()};
+const inside=x=>{const v=VIEW[region];return region==='World'||x.region===region||region==='Hormuz close-up'&&x.at[0]>v[0]&&x.at[0]<v[2]&&x.at[1]>v[1]&&x.at[1]<v[3]};
+const ok=x=>inside(x)&&(type==='all'||x.type===type);
+const pct=p=>Math.round((p.now/p.year-1)*100);
+const move=p=>{const n=pct(p);return n===0?'No change':n<0?`Down ${-n}%`:`Up ${n}%`};
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+const show=()=>$('map').scrollIntoView({block:'center',behavior:calm()});
+
+function draw(){
+ if(!D||!land)return;
+ const v=VIEW[region],W=$('map').clientWidth,H=Math.round(W*(W<600?Math.min(v[4]*1.2,1.05):Math.min(v[4],.6)));
+ const box=[];for(let i=0;i<=20;i++){const x=v[0]+(v[2]-v[0])*i/20,y=v[1]+(v[3]-v[1])*i/20;box.push([x,v[1]],[x,v[3]],[v[0],y],[v[2],y])}
+ const pr=d3.geoNaturalEarth1().rotate([-(v[0]+v[2])/2,0]).fitExtent([[2,2],[W-2,H-2]],{type:'MultiPoint',coordinates:box}).clipExtent([[0,0],[W,H]]);
+ const path=d3.geoPath(pr),s=d3.select('#map').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H);
+ s.selectAll('*').remove();
+ s.append('g').attr('fill','none').attr('stroke','var(--disruption)').attr('stroke-opacity',.45).attr('stroke-width',region==='World'?1.2:1.8).attr('stroke-dasharray','5 4').selectAll('path').data(LANES).join('path').attr('d',c=>path({type:'LineString',coordinates:c}));
+ s.append('g').selectAll('path').data(land).join('path').attr('d',path).attr('fill','var(--land)').attr('stroke','var(--panel)').attr('stroke-width',.7);
+ const world=region==='World',k=Math.max(.72,Math.min(1.1,W/900))*(world?1:1.35),g=s.append('g').attr('pointer-events','none');
+ const on=q=>q&&q[0]>0&&q[0]<W&&q[1]>0&&q[1]<H;
+ const gates=(D.passages?.list||[]).map(p=>({p,q:pr(p.at)})).filter(o=>on(o.q));
+ for(const o of gates){g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',(W<600&&world?5:7)*k).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',sel===o.p.name?3:1.4)}
+ const pts=X.filter(ok).map(x=>({x,q:pr(x.at)})).filter(o=>on(o.q)).reverse();
+ for(const o of pts)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',9*k).attr('fill',`var(--${o.x.type})`).attr('fill-opacity',.13);
+ for(const o of pts)g.append('path').attr('transform',`translate(${o.q})`).attr('d',d3.symbol(TYPE[o.x.type][2],78*k*k)()).attr('fill',`var(--${o.x.type})`).attr('stroke','var(--panel)').attr('stroke-width',1);
+ for(const o of pts)if(o.x.id===sel)g.append('circle').attr('cx',o.q[0]).attr('cy',o.q[1]).attr('r',9*k).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',2);
+ if(!world||W>800){const names=g.append('g').attr('font-size',12.5).attr('font-weight',600).attr('fill','var(--ink)').attr('stroke','var(--panel)').attr('stroke-width',3.5).attr('paint-order','stroke'),used=[];
+  const big=world?['Strait of Hormuz','Suez Canal','Panama Canal','Cape of Good Hope','Bosporus Strait','Bab el-Mandeb Strait','Malacca Strait']:gates.map(o=>o.p.name);
+  for(const o of gates)if(big.includes(o.p.name)){const t=o.p.name.replace(/^Strait of | Strait$| Canal$/g,''),w=t.length*7.2;let end=o.q[0]+14*k+w>W,x=end?o.q[0]-11*k-w:o.q[0]+11*k,y=o.q[1]+4;
+   if(used.some(b=>x<b[0]+b[2]&&b[0]<x+w&&Math.abs(y-b[1])<15))continue;used.push([x,y,w]);names.append('text').attr('x',end?o.q[0]-11*k:x).attr('y',y).attr('text-anchor',end?'end':'start').text(t)}}
+ s.on('click',e=>{const m=d3.pointer(e,s.node()),near=pts.map(o=>[Math.hypot(o.q[0]-m[0],o.q[1]-m[1]),o.x]).filter(o=>o[0]<26).sort((a,b)=>a[0]-b[0]);
+  if(world&&near.length>4)return go(near[0][1].region);
+  if(region==='Gulf and Red Sea'&&near.length>4&&near[0][1].at[0]>54)return go('Hormuz close-up');
+  const gate=gates.map(o=>[Math.hypot(o.q[0]-m[0],o.q[1]-m[1]),o.p]).filter(o=>o[0]<24).sort((a,b)=>a[0]-b[0])[0];
+  if(near[0]&&(!gate||near[0][0]<=gate[0]+3)){const same=near.filter(o=>o[0]<near[0][0]+5).map(o=>o[1]),i=same.findIndex(x=>x.id===sel);return pick(same[(i+1)%same.length],same.length)}
+  if(gate)gatePick(gate[1])});
+}
+function pick(x,n=1){
+ sel=x.id;const p=$('pick');p.textContent='';
+ p.append(el('b',x.title),el('div',`${TYPE[x.type][0]}. ${x.place}${x.near?' (approximate position)':''}. ${day(x.date)}.`,'soft small'),el('p',x.text));
+ if(x.harm)p.append(el('p','Crew harmed: '+x.harm+'.'));
+ if(x.auto)p.append(el('p','Added automatically from an official report and not yet reviewed.','small soft'));
+ p.append(links(el('p','Source: ','small'),x.sources));
+ if(n>1)p.append(el('p',`${n} incidents sit close together here. Tap again for the next one.`,'small soft'));
+ draw();
+}
+function gatePick(q){
+ sel=q.name;const p=$('pick');p.textContent='';
+ p.append(el('b',q.name),el('p',`${q.now} ships a day on average in the week to ${day(D.passages.to)}. A year earlier it was ${q.year}. ${move(q)}.`),links(el('p','Source: ','small'),[{name:'IMF PortWatch',url:'https://portwatch.imf.org/'}]));draw();
+}
+function list(){
+ const q=$('find').value.trim().toLowerCase(),b=$('list');b.textContent='';
+ const rows=X.filter(x=>ok(x)&&[x.title,x.place,x.text,TYPE[x.type][0]].join(' ').toLowerCase().includes(q));
+ for(const x of rows.slice(0,rowsShown)){const r=el('tr'),n=el('td'),t=el('button'),s=el('span');s.append(el('u',x.title),el('small',x.place+(x.harm?'. '+x.harm:'')));t.append(mark(x.type),s);t.setAttribute('aria-label',`${x.title}, ${TYPE[x.type][0]}, ${x.place}`);
+  t.onclick=()=>{if(region==='World'||!inside(x))go(x.region);pick(x);show()};n.append(t);r.append(el('td',day(x.date,false),'d soft'),n,el('td',x.place,'wide soft'),el('td',x.harm||'','wide'));b.append(r)}
+ $('none').hidden=rows.length>0;$('all').hidden=rows.length<=rowsShown;$('all').textContent=`Show all ${rows.length} incidents`;
+ $('listhead').textContent=(type==='all'?'Every incident':TYPE[type][1])+(region==='World'?'':', '+region.replace(' close-up',''))+` (${rows.length})`;
+}
+function news(){
+ const b=$('news'),N=D.news.filter(n=>tagged==='all'||n.tag===tagged);b.textContent='';
+ for(const n of N.slice(0,shown)){const a=el('article');a.append(el('div',`${day(n.date)}. ${TAG[n.tag]||''}`,'soft small'),el('h3',n.title),links(el('p',null,'small'),[{name:n.source,url:n.url}]));b.append(a)}
+ if(!N.length)b.append(el('p','No reports on this subject in the last month.','soft'));$('more').hidden=shown>=N.length;
+ for(const c of $('tags').children)c.setAttribute('aria-pressed',c.dataset.v===tagged);
+}
+function press(){for(const b of $('regions').children)b.setAttribute('aria-pressed',b.dataset.v===region);for(const b of $('types').children)b.setAttribute('aria-pressed',b.dataset.v===type)}
+function go(r){region=r;rowsShown=15;press();draw();list()}
+const pills=(box,o,f)=>{for(const [v,t] of Object.entries(o)){const b=el('button',t,'pill');b.dataset.v=v;b.onclick=()=>f(v);$(box).append(b)}};
+function start(){
+ X=[...B.incidents,...(D.auto||[])].sort((a,b)=>b.date.localeCompare(a.date));
+ const end=Date.parse(D.updated),recent=X.filter(x=>end-Date.parse(x.date+'T00:00:00Z')<=30*864e5),hits=recent.filter(x=>x.type==='attack').length,age=(Date.now()-end)/864e5;
+ $('title').textContent=`${recent.length} shipping incidents mapped in 30 days, ${hits} of them attacks`;
+ $('status').textContent=D.preview?`Global shipping tracker. Preview as of ${day(D.updated)}, and not updating yet.`:`Global shipping tracker. Updated ${new Date(D.updated).toLocaleString('en-AU',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'})} your time.`+(age>3?' The daily update has stopped, so this may be out of date.':'');
+ const st=Object.entries(D.status||{});if(st.length){const up=st.filter(x=>x[1]).map(x=>x[0]),off=st.filter(x=>!x[1]).map(x=>x[0]);$('checked').textContent=`Sources checked: ${up.join(', ')}.`+(off.length?` Not available this time: ${off.join(', ')}.`:'')}
+ pills('regions',Object.fromEntries(Object.keys(VIEW).map(v=>[v,v])),go);
+ pills('types',{all:'All types',...Object.fromEntries(Object.entries(TYPE).map(([k,v])=>[k,v[1]]))},v=>{type=v;rowsShown=15;press();draw();list()});
+ pills('tags',TAG,v=>{tagged=v;shown=9;news()});
+ for(const t in TYPE){const s=el('span');s.append(mark(t),TYPE[t][0]);$('key').append(s)}
+ const r=el('span'),c=d3.create('svg').attr('class','mark').attr('viewBox','-7 -7 14 14');c.append('circle').attr('r',6).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',1.4);r.append(c.node(),'Key passage');$('key').append(r);
+ const l=el('span'),d=d3.create('svg').attr('class','mark').attr('viewBox','-7 -7 14 14');d.append('path').attr('d','M-8 0H8').attr('stroke','var(--disruption)').attr('stroke-width',2).attr('stroke-dasharray','4 3');l.append(d.node(),'Main sea lane');$('key').append(l);
+ $('bwhen').textContent=`Summary written ${day(B.reviewed)}.`;
+ for(const x of B.brief){const a=el('article');a.append(el('h3',x.head),el('p',x.text),links(el('p',null,'small'),x.sources));$('brief').append(a)}
+ const P=D.passages;if(P){const low=[...P.list].sort((a,b)=>a.now/a.year-b.now/b.year),max=Math.max(...P.list.flatMap(p=>[p.now,p.year]));const h=P.list.find(p=>p.name==='Strait of Hormuz');
+  if(h&&pct(h)<=-20)$('phead').textContent=`Tracked traffic through Hormuz is down ${-pct(h)}% on a year ago`;
+  $('pwhen').textContent=`Average ships a day in the week to ${day(P.to)}. The blue bar is now and the grey bar is a year earlier.`;
+  for(const p of low){const b=el('button',null,'p'),t=el('div',null,'bar'),i=el('i'),w=Math.max(p.now,p.year);b.append(el('strong',p.name),el('span',`${p.now} now, ${p.year} then. `));b.lastChild.append(el('span',move(p),pct(p)<=-20?'down':'soft'));
+   t.style.width=Math.max(w/max*100,1)+'%';if(p.now>p.year)t.style.background=`linear-gradient(90deg,var(--land) ${p.year/w*100}%,transparent 0)`;i.style.width=p.now/w*100+'%';if(p.now>p.year)i.style.borderRight='0';t.append(i);b.append(t);
+   b.onclick=()=>{go('World');gatePick(p);show()};$('pass').append(b)}}
+ news();go('World');
+}
+$('find').oninput=()=>D&&list();
+$('more').onclick=()=>{shown+=9;news()};
+$('all').onclick=()=>{rowsShown=1e4;list()};
+$('share').onclick=async()=>{const b=$('share'),u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'Global shipping tracker',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')b.textContent='Copy the link from your address bar'}};
+const ro=new ResizeObserver(()=>draw());
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+Promise.all([get('data.json'),get('incidents.json'),get('../conflict-tracker/vendor/world-50m.json')]).then(([d,b,w])=>{D=d;B=b;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'))}).catch(e=>{console.error(e);$('status').textContent='The reports could not be loaded. Please refresh the page.'});
+}
+</script>
+</body>
+</html>
