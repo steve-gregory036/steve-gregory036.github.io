@@ -29,6 +29,11 @@ class T(unittest.TestCase):
         self.assertEqual(d["incidents"][0]["by"], ["643", "364"])
         self.assertEqual(dict(missed), {"Narnia": 1})
 
+    def test_joined_labels_and_social_links(self):
+        d, _ = c.build([row(receiver_category="Not available - State institutions / political system - Corporate Targets", sources_url="https://x.com/a; https://www.facebook.com/b; https://netflix.com/c")], CC, TODAY)
+        self.assertEqual(d["incidents"][0]["sector"], ["Government", "Business"])
+        self.assertEqual([l["name"] for l in d["incidents"][0]["links"]], ["netflix.com"])
+
     def test_bad_files_refused(self):
         with self.assertRaises(RuntimeError):
             c.build([{"a": 1}], CC, TODAY)

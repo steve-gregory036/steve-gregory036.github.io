@@ -55,7 +55,7 @@ ul{list-style:none;padding:0;margin:18px 0 0;columns:2 340px;column-gap:44px}li{
 <section class="band tint"><div class="in"><h2 id="whathead">What was hit, and how</h2><div class="charts" id="charts"></div>
 <p class="small soft" style="margin-top:22px">One incident can count in more than one row.</p></div></section>
 
-<section class="band"><div class="in"><h2 id="lasthead">Latest incidents</h2><p class="small soft" style="margin-top:8px">Recorded by EuRepoC. Links go to the original reporting. Where only the month of an attack is known, the date shows as the first of that month.</p>
+<section class="band"><div class="in"><h2 id="lasthead">Latest incidents</h2><p class="small soft" style="margin-top:8px">Recorded by EuRepoC. Links go to the original reporting. Where only the month or year of an attack is known, the date shows as the first day of it.</p>
 <div id="list"></div><p id="none" class="soft" style="margin-top:20px" hidden>No incidents recorded here in the past 12 months. That may mean none were publicly reported.</p><button class="pill" id="more" hidden>Show more incidents</button></div></section>
 
 <section class="band tint"><div class="in"><h2 id="flawhead">Software flaws under attack now</h2><p class="soft small" style="margin-top:8px">Flaws that CISA, the US cyber agency, has confirmed attackers are using, added in the past 30 days. These affect users everywhere. If you use one of these products, install its latest update.</p>
@@ -125,7 +125,7 @@ function render(){
  c.append(bars('What happened',tally(xs,x=>x.type).slice(0,7),n),bars('Who was hit',tally(xs,x=>x.sector).slice(0,8),n),bars('Attributed to',tally(xs,x=>x.by).slice(0,8),n,true));
  $('whathead').textContent=`What was hit in ${the(L)}, and how`;$('lasthead').textContent=`Latest incidents in ${the(L)}`;
  const g=$('list');g.textContent='';
- for(const x of xs.slice(0,shown)){const a=el('article');a.append(el('p',day(x.date)+(isC(scope)?'':' · '+(x.in.slice(0,4).map(name).join(', ')||'Country not given')),'soft small'),el('p',x.name,'t'),el('p',[...x.type].join(', '),'small'));
+ for(const x of xs.slice(0,shown)){const a=el('article');a.append(el('p',day(x.date)+(isC(scope)?'':' · '+(x.in.slice(0,4).map(name).join(', ')||'A region or several countries')),'soft small'),el('p',x.name,'t'),el('p',[...x.type].join(', '),'small'));
   const s=el('p',null,'small');x.links.forEach((l,i)=>{if(!/^https:\/\//.test(l.url))return;if(i)s.append(', ');const h=el('a',l.name);h.href=l.url;h.rel='noopener nofollow';s.append(h)});if(x.links.length)a.append(s);g.append(a)}
  $('none').hidden=n>0;$('more').hidden=shown>=n;draw();
 }

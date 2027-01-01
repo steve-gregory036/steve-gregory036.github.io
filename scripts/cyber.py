@@ -16,13 +16,13 @@ TYPES = [("data theft & doxing", "Data stolen and leaked"), ("data theft", "Data
          ("hijacking without", "Unauthorised access"), ("hijacking with", "Systems broken into and misused"), ("ransomware", "Ransomware")]
 SECTORS = [("state institutions", "Government"), ("critical infra", "Critical infrastructure"), ("corporate", "Business"), ("social groups", "Community groups"),
            ("education", "Education"), ("media", "Media"), ("science", "Research"), ("end user", "Individuals"), ("international", "International bodies")]
-# Never link to places that host stolen data or the attackers' own channels.
-NO_LINK = re.compile(r"(\.onion|t\.me|telegram|breachforums|breached\.|leakbase|doxbin|pastebin|mega\.nz|gofile|anonfiles|ransomware\.live|ransomlook)", re.I)
+# Never link to places that host stolen data or the attackers' own channels, or to social media posts.
+NO_LINK = re.compile(r"(\.onion|//(www\.|m\.)?(x|twitter|facebook|instagram|vk|reddit)\.com|t\.me|telegram|breachforums|breached\.|leakbase|doxbin|pastebin|mega\.nz|gofile|anonfiles|ransomware\.live|ransomlook)", re.I)
 
 
 def split(v):
     out = []
-    for x in str(v if v is not None else "").split(";"):
+    for x in str(v if v is not None else "").replace(" - ", ";").split(";"):
         x = src.tidy(x)
         if x.lower() not in BLANK and x not in out:
             out.append(x)
