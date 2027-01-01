@@ -2,7 +2,8 @@ name: Daily update
 
 on:
   schedule:
-    - cron: "37 19 * * *" # 5:37 am in Brisbane
+    - cron: "37 19 * * *" # 5:37 am in Brisbane, every tracker
+    - cron: "37 7 * * *" # 5:37 pm in Brisbane, shipping tracker only
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,12 +31,15 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
       - name: Fetch the latest figures
+        if: github.event.schedule != '37 7 * * *'
         run: python scripts/update.py
       - name: Fetch cyber incidents
+        if: github.event.schedule != '37 7 * * *'
         continue-on-error: true
         timeout-minutes: 10
         run: python scripts/cyber.py
       - name: Collect logistics headlines
+        if: github.event.schedule != '37 7 * * *'
         continue-on-error: true
         timeout-minutes: 10
         run: python scripts/logistics.py

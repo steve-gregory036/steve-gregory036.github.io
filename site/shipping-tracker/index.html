@@ -240,7 +240,7 @@ function start(){
  X=[...B.incidents,...(D.auto||[])].sort((a,b)=>b.date.localeCompare(a.date));
  const end=Date.parse(D.updated),recent=X.filter(x=>end-Date.parse(x.date+'T00:00:00Z')<=30*864e5),hits=recent.filter(x=>x.type==='attack').length,age=(Date.now()-end)/864e5;
  $('title').textContent=`${recent.length} shipping incidents mapped in 30 days, ${hits} of them attacks`;
- $('status').textContent=D.preview?`Global shipping tracker. Preview as of ${day(D.updated)}, and not updating yet.`:`Global shipping tracker. Updated ${new Date(D.updated).toLocaleString('en-AU',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'})} your time.`+(age>3?' The daily update has stopped, so this may be out of date.':'');
+ $('status').textContent=D.preview?`Global shipping tracker. Preview as of ${day(D.updated)}, and not updating yet.`:`Global shipping tracker. Updated ${new Date(D.updated).toLocaleString('en-AU',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'})} your time.`+(age>2?' The regular update has stopped, so this may be out of date.':'');
  const st=Object.entries(D.status||{});if(st.length){const up=st.filter(x=>x[1]).map(x=>x[0]),off=st.filter(x=>!x[1]).map(x=>x[0]);$('checked').textContent=`Sources checked: ${up.join(', ')}.`+(off.length?` Not available this time: ${off.join(', ')}.`:'')}
  pills('regions',Object.fromEntries(Object.keys(VIEW).map(v=>[v,v])),go);
  pills('types',{all:'All types',...Object.fromEntries(Object.entries(TYPE).map(([k,v])=>[k,v[1]]))},v=>{type=v;rowsShown=15;press();draw();list()});
@@ -257,7 +257,7 @@ function start(){
    t.style.width=Math.max(w/max*100,1)+'%';if(p.now>p.year)t.style.background=`linear-gradient(90deg,var(--land) ${p.year/w*100}%,transparent 0)`;i.style.width=p.now/w*100+'%';if(p.now>p.year)i.style.borderRight='0';t.append(i);b.append(t);
    b.href='#'+(G.lanes.find(l=>l.name===p.name)?.id||'');$('pass').append(b)}}
  for(const [k,v] of Object.entries(F.watch)){const d=el('div'),u=el('ul');for(const x of v){const i=el('li');i.append(link(x),el('span',x.text,'small soft'));u.append(i)}d.append(el('h3',k),u);$('watch').append(d)}
- const fe=Object.values(D.feeds||{});$('fwhen').textContent=fe.length?`Read each morning. ${fe.filter(Boolean).length} of ${fe.length} news feeds answered last time.`:'These will be read each morning once the tracker is live. They have not been tested live yet.';
+ const fe=Object.values(D.feeds||{});$('fwhen').textContent=fe.length?`Read every 12 hours. ${fe.filter(Boolean).length} of ${fe.length} news feeds answered last time.`:'These are read every 12 hours.';
  const at=(x,t)=>{const i=el('li'),a=el('a',x.url.replace('https://',''));a.href=x.url;a.rel='noopener nofollow';i.append(el('strong',x.name),el('div',t,'small soft'));const d=el('div',null,'small');d.append(a);i.append(d);return i};
  for(const x of F.data)$('datafeeds').append(at(x,x.text));
  for(const x of F.feeds){const v=D.feeds?.[x.name];$('feeds').append(at(x,v==null?'':v?'Answered last time':'Did not answer last time'))}
