@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:11:47Z",
+ "updated": "2027-01-01T08:08:09Z",
  "years": [
   2025,
   2026
@@ -8,8 +8,8 @@
   "Wikipedia": true,
   "UCDP": true,
   "UN News": true,
-  "ReliefWeb": false,
-  "GDELT": false
+  "ReliefWeb": true,
+  "GDELT": true
  },
  "conflicts": [
   {
@@ -2524,6 +2524,21 @@
  "news": [
   {
    "date": "2026-12-31",
+   "topic": "Red Sea crisis, Houthi–Saudi conflict",
+   "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "topic": "Sudanese civil war",
    "text": "Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan.",
    "sources": [
@@ -2538,23 +2553,215 @@
    ]
   },
   {
-   "date": "2026-12-30",
-   "topic": "Sudanese civil war",
-   "text": "A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "date": "2026-12-31",
+   "topic": "2026 Lebanese protests",
+   "text": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon.",
    "sources": [
     {
-     "name": "Wall Street Journal",
-     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
-    },
-    {
-     "name": "Middle East Eye",
-     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html"
     }
    ],
    "via": "Wikipedia",
    "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
+   "ids": [
+    "haiti"
+   ],
+   "via": "ReliefWeb",
+   "sources": [
+    {
+     "name": "ReliefWeb",
+     "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Haiti: Haïti: Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+   "ids": [
+    "haiti"
+   ],
+   "via": "ReliefWeb",
+   "sources": [
+    {
+     "name": "ReliefWeb",
+     "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Drone attack on Sudan near Ethiopia border kills cameraman",
+   "ids": [
     "sudan",
-    "ukraine"
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Sudan drone attack kills Al Jazeera journalist, two others: NGO",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Israel killed one Palestinian every six hours in 2026, BTselem says",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Israeli army officers questioned over Gaza human shield allegations",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/israeli-army-officers-questioned-over-gaza-human-shield-allegations-3018428"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "ids": [
+    "colombia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Thousands gather in Manipur Ukhrul to bid farewell to seven Nagas killed in attack",
+   "ids": [
+    "india"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/manipur/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-nagas-killed-in-attack/article71875115.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "John Howard government cabinet papers: Newly released documents reveal US pressure for Iraq reconstruction and internal resistance to war realities",
+   "ids": [
+    "iraq"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Sydney Morning Herald",
+     "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html"
+    }
    ]
   },
   {
@@ -2634,6 +2841,26 @@
   },
   {
    "date": "2026-12-30",
+   "topic": "Sudanese civil war, Sudan–Ukraine relations",
+   "text": "A Wall Street Journal report claims that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher.",
+   "sources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+    },
+    {
+     "name": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "sudan",
+    "ukraine"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "topic": "",
    "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
    "ids": [
@@ -2644,21 +2871,6 @@
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169088"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "South Sudan: Blue Nile: Displacement to IDP Sites - Baw, Ed Damazine and Ar Rusayris localities ·December 2026 (Data as of 17–27 Dec 2026)",
-   "ids": [
-    "sudan"
-   ],
-   "via": "ReliefWeb",
-   "sources": [
-    {
-     "name": "ReliefWeb",
-     "url": "https://reliefweb.int/report/south-sudan/blue-nile-displacement-idp-sites-baw-ed-damazine-and-ar-rusayris-localities-december-2026-data-17-27-dec-2026"
     }
    ]
   },
@@ -2681,7 +2893,22 @@
   {
    "date": "2026-12-30",
    "topic": "",
-   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "text": "Gaza war death toll reaches 75, 000, health ministry says",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "UK, Germany alarm at RSF attack on Sudan El Gedaref from Ethiopia",
    "ids": [
     "sudan",
     "ethiopia"
@@ -2689,40 +2916,8 @@
    "via": "GDELT",
    "sources": [
     {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
-   "ids": [
-    "sahel",
-    "cameroon"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Israeli troops set up temporary checkpoint in Syria Quneitra: Syrian media",
-   "ids": [
-    "israel-iran",
-    "syria"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
+     "name": "Dabanga",
+     "url": "https://www.dabangasudan.org/en/all-news/article/uk-germany-alarm-at-rsf-attack-on-sudans-el-gedaref-from-ethiopia"
     }
    ]
   },
@@ -2783,6 +2978,54 @@
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
+   "ids": [
+    "sahel",
+    "cameroon"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Israeli troops set up temporary checkpoint in Syria Quneitra: Syrian media",
+   "ids": [
+    "israel-iran",
+    "syria"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
     }
    ]
   },
@@ -3260,172 +3503,6 @@
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/turkiye-to-sell-bangladesh-6-attack-helicopters-3018202"
     }
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Houthi–Saudi conflict",
-   "text": "Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "yemen"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Houthi–Saudi conflict",
-   "text": "The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "yemen"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Gaza war",
-   "text": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
-   "sources": [
-    {
-     "name": "AFP via Gulf Times",
-     "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "israel-iran"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "2026 United States attack on Cuba",
-   "text": "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
-   "sources": [
-    {
-     "name": "CNN",
-     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": []
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "2026 United States attack on Cuba",
-   "text": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes.",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": []
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "2026 United States attack on Cuba",
-   "text": "American Airlines and Delta Air Lines cancel flights to Cuba following the U.S. strikes.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": []
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "2026 United States attack on Cuba",
-   "text": "Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights.",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": []
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Kyiv strikes, Kharkiv strikes",
-   "text": "Eight people are killed in Russian drone strikes in Kyiv and Barvinkove, Kharkiv Oblast, Ukraine. DTEK reports that the attacks caused power outages across Kyiv Oblast.",
-   "sources": [
-    {
-     "name": "AFP via France 24",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "ukraine"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Russian attacks on civilians in the Russo-Ukrainian war",
-   "text": "Three people are killed in a Russian drone strike on a bomb shelter in Shostka, Sumy Oblast, Ukraine.",
-   "sources": [
-    {
-     "name": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "ukraine"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "2026 Bangladesh political violence",
-   "text": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing.",
-   "sources": [
-    {
-     "name": "The Business Standard",
-     "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
-    },
-    {
-     "name": "The Daily Star",
-     "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "bangladesh"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "Sudanese civil war, Amhara war",
-   "text": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured.",
-   "sources": [
-    {
-     "name": "Mereja",
-     "url": "https://mereja.com/index/840927"
-    }
-   ],
-   "via": "Wikipedia",
-   "ids": [
-    "sudan",
-    "ethiopia"
    ]
   },
   {
