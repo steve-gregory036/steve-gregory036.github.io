@@ -64,7 +64,7 @@ ul{list-style:none;padding:0;margin:18px 0 0;columns:2 340px;column-gap:44px}li{
 <section class="band"><div class="in" style="display:grid;gap:14px"><h2>How to read this</h2>
 <p>This counts publicly reported incidents that researchers judged significant, often because they hit government, critical infrastructure or had a political side. It is not every cyber attack. Most are never made public.</p>
 <p>Countries with open reporting and strong disclosure laws show more incidents. A dark country is not always a bigger target, and a pale one is not always safe. Recent months are usually undercounted, because attacks can take months to come to light.</p>
-<p>"Attributed to" means someone has publicly blamed a group or government linked to that country. It is not proof, and it does not always mean the government was involved. Most incidents have no known culprit.</p>
+<p>"Attributed to" means someone has publicly blamed a person, company, group or government based there. It is not proof, and it often does not mean the government was involved. Read the incident before drawing conclusions. Most incidents have no known culprit.</p>
 <p>The latest entries have not all been through EuRepoC's expert review, so details can change.</p>
 <p class="small">Sources: <a href="https://eurepoc.eu/table-view/">European Repository of Cyber Incidents (EuRepoC)</a>, adapted under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: categories are renamed, and incidents are counted by country. <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a>, public domain. Boundaries: Natural Earth. They do not imply a position on any disputed territory. The incident data on this page may be reused for non-commercial purposes only, with credit to EuRepoC.</p>
 </div></section>
@@ -122,7 +122,7 @@ function render(){
  $('pick').value=isC(scope)?scope:'';
  const c=$('charts');c.textContent='';
  if(!isC(scope))c.append(bars('Most affected countries',tally(xs,x=>x.in.filter(i=>inside(i))).slice(0,8),n,true));
- c.append(bars('What happened',tally(xs,x=>x.type).slice(0,7),n),bars('Who was hit',tally(xs,x=>x.sector).slice(0,8),n),bars('Attributed to',tally(xs,x=>x.by).slice(0,8),n,true));
+ c.append(bars('What happened',tally(xs,x=>x.type).slice(0,7),n),bars('Who was hit',tally(xs,x=>x.sector).slice(0,8),n),bars('Attributed to someone based in',tally(xs,x=>x.by).slice(0,8),n,true));
  $('whathead').textContent=`What was hit in ${the(L)}, and how`;$('lasthead').textContent=`Latest incidents in ${the(L)}`;
  const g=$('list');g.textContent='';
  for(const x of xs.slice(0,shown)){const a=el('article');a.append(el('p',day(x.date)+(isC(scope)?'':' · '+(x.in.slice(0,4).map(name).join(', ')||'A region or several countries')),'soft small'),el('p',x.name,'t'),el('p',[...x.type].join(', '),'small'));
