@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:25:31Z",
+ "updated": "2027-01-01T20:11:24Z",
  "years": [
   2025,
   2026
@@ -7,7 +7,7 @@
  "status": {
   "Wikipedia": true,
   "UCDP": true,
-  "UN News": false,
+  "UN News": true,
   "ReliefWeb": true,
   "GDELT": true
  },
@@ -2523,6 +2523,160 @@
  "changes": [],
  "news": [
   {
+   "date": "2027-01-01",
+   "topic": "2026–2027 Yemen offensives",
+   "text": "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aje.news/xmjeo3?update=5296343"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Israeli bombing of the Gaza Strip",
+   "text": "At least 20 Palestinians are killed by Israeli attacks across Gaza, including two children and a paramedic.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aje.news/xmjeo3?update=5297143"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Israeli bombing of the Gaza Strip",
+   "text": "The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in strikes in the Gaza Strip, including a Hamas sniper who took part in the October 7 attacks. The strikes are reported to be the first of 2027.",
+   "sources": [
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "israel-iran"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Colombian conflict",
+   "text": "A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding ten more. Authorities blame the ELN for the attack.",
+   "sources": [
+    {
+     "name": "The Punch",
+     "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "colombia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Israeli strikes in Gaza kill at least 14",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "DR Congo agrees one - month humanitarian ceasefire with rebel groups",
+   "ids": [
+    "dr-congo"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2027/01/01/sudanese-forced-to-abandon-their-elderly-as-they-flee-fighting-in-gedaref/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "The Houthis are not the only ones now using drones in Yemen",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/the-houthis-are-not-the-only-ones-now-using-drones-in-yemen-3018476"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Dozens hurt as Houthis strike Taiz mosque during Friday prayers, Yemen government says",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Ukraine reports six civilians killed during new year truce with Russia",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "topic": "Red Sea crisis, Houthi–Saudi conflict",
    "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
@@ -2530,6 +2684,21 @@
     {
      "name": "Reuters",
      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+    }
+   ],
+   "via": "Wikipedia",
+   "ids": [
+    "yemen"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "2026 Yemen offensives, Siege of Taiz",
+   "text": "A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen.",
+   "sources": [
+    {
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
     }
    ],
    "via": "Wikipedia",
@@ -2565,6 +2734,23 @@
    "via": "Wikipedia",
    "ids": [
     "israel-iran"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+   "ids": [
+    "israel-iran",
+    "sudan",
+    "mozambique"
+   ],
+   "via": "UN News",
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169098"
+    }
    ]
   },
   {
@@ -2677,6 +2863,51 @@
   {
    "date": "2026-12-31",
    "topic": "",
+   "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Russia - Ukraine New Year ceasefire begins after deadly strikes",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
    "text": "Israeli army officers questioned over Gaza human shield allegations",
    "ids": [
     "israel-iran"
@@ -2783,21 +3014,6 @@
   {
    "date": "2026-12-31",
    "topic": "",
-   "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "ids": [
-    "yemen"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
    "text": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes",
    "ids": [
     "yemen"
@@ -2807,36 +3023,6 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Russia - Ukraine New Year ceasefire begins after deadly strikes",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
     }
    ]
   },
@@ -2962,6 +3148,21 @@
     {
      "name": "UN News",
      "url": "https://news.un.org/en/story/2026/12/1169088"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Ukrainian drone attack kills 18 in Russia border Kursk region, governor says",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343"
     }
    ]
   },
@@ -3131,21 +3332,6 @@
     {
      "name": "SBS",
      "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Ukrainian drone attack kills 18 in Russia border Kursk region, governor says",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/ukrainian-drone-attack-kills-18-in-russias-border-kursk-region-governor-says-3018343"
     }
    ]
   },
