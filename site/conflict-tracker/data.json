@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:17:36Z",
+ "updated": "2027-01-01T08:28:03Z",
  "years": [
   2025,
   2026
@@ -2600,6 +2600,81 @@
   {
    "date": "2026-12-31",
    "topic": "",
+   "text": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Sudan drone attack kills Al Jazeera journalist, two others: NGO",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+   "ids": [
+    "pakistan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "ids": [
+    "colombia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Tehran says scientists assassinated: Israel history of killings in Iran",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
    "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
    "ids": [
     "sudan"
@@ -2609,6 +2684,21 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "John Howard government cabinet papers: Newly released documents reveal US pressure for Iraq reconstruction and internal resistance to war realities",
+   "ids": [
+    "iraq"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Sydney Morning Herald",
+     "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html"
     }
    ]
   },
@@ -2625,21 +2715,6 @@
     {
      "name": "The Hindu",
      "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Sudan drone attack kills Al Jazeera journalist, two others: NGO",
-   "ids": [
-    "sudan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/media/sudan-drone-attack-kills-al-jazeera-journalist-two-others-ngo-3018362"
     }
    ]
   },
@@ -2765,66 +2840,6 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "ids": [
-    "pakistan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-   "ids": [
-    "pakistan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "ids": [
-    "colombia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "John Howard government cabinet papers: Newly released documents reveal US pressure for Iraq reconstruction and internal resistance to war realities",
-   "ids": [
-    "iraq"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Sydney Morning Herald",
-     "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html"
-    }
-   ]
-  },
-  {
    "date": "2026-12-30",
    "topic": "Houthi–Saudi conflict",
    "text": "The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia.",
@@ -2937,6 +2952,82 @@
   {
    "date": "2026-12-30",
    "topic": "",
+   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
+   "ids": [
+    "sudan",
+    "ethiopia"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Mozambique condemns militant attacks after reported massacre",
+   "ids": [
+    "mozambique"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/world/mozambique-condemns-militant-attacks-after-reported-massacre-3018314"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+   "ids": [
+    "mozambique"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+   "ids": [
+    "brazil"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
+   "text": "Brazilian goalkeeper Diógenes Vinicius killed in boating accident along with mother, infant son and nanny",
+   "ids": [
+    "brazil"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "",
    "text": "Sudan FM: Ethiopia has allowed its territory to be used by rebel groups",
    "ids": [
     "sudan",
@@ -3023,82 +3114,6 @@
     {
      "name": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Mozambique condemns militant attacks after reported massacre",
-   "ids": [
-    "mozambique"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/world/mozambique-condemns-militant-attacks-after-reported-massacre-3018314"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
-   "ids": [
-    "mozambique"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
-   "ids": [
-    "brazil"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Brazilian goalkeeper Diógenes Vinicius killed in boating accident along with mother, infant son and nanny",
-   "ids": [
-    "brazil"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "",
-   "text": "Ethiopia accuses Sudan army of trying to drag it into civil war as thousands flee border fighting",
-   "ids": [
-    "sudan",
-    "ethiopia"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/article71873456.ece"
     }
    ]
   },
