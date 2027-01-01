@@ -21,13 +21,24 @@ R = lambda s: re.compile(r"(?<!\w)(" + s + r")", re.I)
 # The first group that matches the headline decides where it is filed.
 TAGS = [
     ("piracy", R(r"pira(te|cy)|hijack|armed robber|sea robber|boarded by|kidnap|ReCAAP|stowaway")),
-    ("attack", R(r"attack|missile|drone|projectile|struck by|mines?\b|houthi|UKMTO|war.risk|blockade|seiz(e|ed|ure)|sabotage|airstrike|warship|escort|shadow fleet|dark fleet")),
+    ("attack", R(r"attack|missile|drone|projectile|struck by|mines?\b|houthi|UKMTO|war.risk|blockade|seiz(e|es|ed|ure)|struck|hit (by|across|off|and damaged)|sabotage|airstrike|warship|escort|shadow fleet|dark fleet")),
     ("accident", R(r"collision|collid|aground|grounding|capsiz|sinks?\b|sank|sunk|sinking|fire\b|ablaze|explosion|oil spill|overboard|salvage|adrift|engine failure|allision|lost containers")),
     ("lanes", R(r"canal\b|strait|suez|hormuz|red sea|cape of good hope|congestion|port strike|dockworker|longshore|ILWU|ILA\b|tug ?boat strike|port clos|reopen|divert|reroute|transit|draft|draught|typhoon|cyclone|hurricane|low water|terminal")),
     ("company", R(r"maersk|MSC\b|CMA CGM|hapag|COSCO|evergreen|ONE\b|ocean network express|HMM\b|yang ming|ZIM\b|wan hai|PIL\b|wallenius|frontline|euronav|carriers?\b|shipowner|liner|alliance|freight rate|spot rate|surcharge|charter|fleet|newbuild|orderbook|merger|acqui|earnings|profit|bankrupt|insolven|abandon|sanction")),
 ]
 TAGCASE = re.compile(r"\b(ONE|PIL|ILA|MSC|ZIM|HMM)\b")
 SKIP = R(r"podcast|webinar|sponsored|cruise (deal|review)|superyacht|yacht|sailing race|regatta|obituar|recipe|job of|jobs?:|navy (commission|christen)")
+
+
+OFFTOPIC = R(r"aircraft carrier|(ford|nimitz).class|generation carrier|carrier (fighter|liaoning|fujian|shandong)|chinese carrier|attack boat|amphib|iron dome|raytheon|lockheed|missile (test|for army)|defen[cs]e budget|marine tracker|runway"
+             r"|aegis|parcel|uniuni|truck|brokers?\b|rail (merger|backlog)|railroad|union pacific|wind turbine|cruise terminal|cruise,|schooner|dredger|cocaine|narcotic|splinter fleet|drone facilities|PPI falls|terminals? . \d|surveillance drone")
+# General, naval and freight outlets: keep a headline only if it is plainly about merchant shipping.
+BROAD = {"USNI News", "Naval News", "The Defense Post", "FreightWaves", "Supply Chain Dive", "CIMSEC"}
+MERCHANT = R(r"ships?\b|shipping|vessels?|tankers?|ports?\b|pira(te|cy)|canal|strait|maritime|seafarer|hormuz|red sea|container|cargo|ocean|maersk|MSC\b|CMA CGM|hapag|COSCO|forwarder")
+
+
+def wanted(title, source=""):
+    return not SKIP.search(title) and not OFFTOPIC.search(title) and (source not in BROAD or bool(MERCHANT.search(title)))
 
 
 def tag(title):
@@ -64,7 +75,7 @@ def headlines(name, xml, since, cap=14):
         except (TypeError, ValueError):
             continue
         t = tag(title)
-        if t and day >= since and link.startswith("https://") and len(out) < cap:
+        if t and wanted(title, name) and day >= since and link.startswith("https://") and len(out) < cap:
             out.append({"date": str(day), "title": title, "url": link.split("?utm")[0], "source": name, "tag": t})
     return out, seen
 
@@ -163,7 +174,11 @@ HAZARD = {"TC": "Tropical cyclone", "EQ": "Earthquake", "FL": "Flood", "VO": "Vo
 
 def hazards(raw, since):
     out = []
-    for f in json.loads(raw).get("features", []):
+    found = json.loads(raw)
+    if "features" not in found:
+        raise RuntimeError("no data: " + str(found)[:90])
+    print("Hazard records:", len(found["features"]), "Newest:", str(found["features"][:1])[:600])
+    for f in found["features"]:
         a = {k.lower(): v for k, v in f["attributes"].items()}
         try:
             day = a["fromdate"]
@@ -196,7 +211,7 @@ def world_news(raw, outlets):
         host, when = (a.get("domain") or "").lower(), a.get("seendate", "")
         name = next((n for d, n in outlets.items() if host == d or host.endswith("." + d)), None)
         title, url = src.headline(a.get("title")), re.sub(r"^http://", "https://", a.get("url", ""))
-        t = tag(title) if MARITIME.search(title) else None
+        t = tag(title) if MARITIME.search(title) and wanted(title) else None
         if name and t and url.startswith("https://") and re.match(r"\d{8}T", when):
             out.append({"date": f"{when[:4]}-{when[4:6]}-{when[6:8]}", "title": title, "url": url, "source": name, "tag": t})
     return out
@@ -252,9 +267,9 @@ def main():
             print(f"{name}: unavailable ({str(e)[:90]})")
     status["shipping news feeds"] = ok > 0
     print(f"{ok} of {len(feeds)} feeds answered")
-    outlets, answered = json.loads((ROOT / "config/outlets.json").read_text()), 0
+    outlets, answered = {**json.loads((ROOT / "config/outlets.json").read_text()), **cfg["outlets"]}, 0
     for q in SEARCHES:
-        time.sleep(8)
+        time.sleep(20)
         try:
             found += world_news(src.get(src.GDELT + urlencode({"query": q + " sourcelang:english", "mode": "artlist", "format": "json", "timespan": "2d", "maxrecords": 100, "sort": "hybridrel"}), 1, 45), outlets)
             answered += 1
@@ -264,7 +279,8 @@ def main():
     out["feeds"] = feeds
     if not any(status.values()):
         sys.exit("No source answered, so the old data was kept")
-    out["news"] = merge(found, old["news"], since)[:240]
+    kept = [{**x, "tag": tag(x["title"]) or x["tag"]} for x in old["news"] if wanted(x["title"], x["source"])]
+    out["news"] = merge(found, kept, since)[:240]
     out.update(updated=datetime.now(timezone.utc).isoformat(timespec="seconds"), status=status)
     out.pop("preview", None)
     out.pop("planned", None)

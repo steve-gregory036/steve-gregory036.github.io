@@ -185,10 +185,6 @@
    "url": "https://container-news.com/feed/"
   },
   {
-   "name": "Port Technology",
-   "url": "https://www.porttechnology.org/feed/"
-  },
-  {
    "name": "Shipping Telegraph",
    "url": "https://shippingtelegraph.com/feed/"
   },
@@ -213,24 +209,12 @@
    "url": "https://www.ship-technology.com/feed/"
   },
   {
-   "name": "S&P Global Shipping",
-   "url": "https://www.spglobal.com/energy/en/rss/shipping"
-  },
-  {
    "name": "CIMSEC",
    "url": "https://cimsec.org/feed/"
   },
   {
-   "name": "TradeWinds",
-   "url": "https://www.tradewindsnews.com/rss"
-  },
-  {
    "name": "Offshore Energy",
    "url": "https://www.offshore-energy.biz/feed/"
-  },
-  {
-   "name": "Ship & Bunker",
-   "url": "https://shipandbunker.com/news/feed"
   },
   {
    "name": "FreightWaves",
@@ -239,10 +223,6 @@
   {
    "name": "Supply Chain Dive",
    "url": "https://www.supplychaindive.com/feeds/news/"
-  },
-  {
-   "name": "The DCN",
-   "url": "https://www.thedcn.com.au/feed/"
   },
   {
    "name": "Marine Log",
@@ -265,24 +245,12 @@
    "url": "https://thedefensepost.com/feed/"
   },
   {
-   "name": "Container xChange",
-   "url": "https://www.container-xchange.com/feed/"
-  },
-  {
-   "name": "ICIS",
-   "url": "https://www.icis.com/explore/feed/"
-  },
-  {
    "name": "Global Maritime Hub",
    "url": "https://globalmaritimehub.com/feed"
   },
   {
    "name": "UK MAIB",
    "url": "https://www.gov.uk/maib-reports.atom"
-  },
-  {
-   "name": "Palaemon Maritime",
-   "url": "https://palaemonmaritime.com/feed"
   }
  ]
 }

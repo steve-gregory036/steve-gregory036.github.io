@@ -8,31 +8,23 @@
   "Baird Maritime": "https://www.bairdmaritime.com/stories.rss",
   "The Loadstar": "https://theloadstar.com/feed/",
   "Container News": "https://container-news.com/feed/",
-  "Port Technology": "https://www.porttechnology.org/feed/",
   "Shipping Telegraph": "https://shippingtelegraph.com/feed/",
   "Seatrade Maritime": "https://www.seatrade-maritime.com/rss.xml",
   "MarineLink": "https://www.marinelink.com/news/rss",
   "Marine Insight": "https://www.marineinsight.com/feed/",
   "Africa Ports and Ships": "https://africaports.co.za/feed/",
   "Ship Technology": "https://www.ship-technology.com/feed/",
-  "S&P Global Shipping": "https://www.spglobal.com/energy/en/rss/shipping",
   "CIMSEC": "https://cimsec.org/feed/",
-  "TradeWinds": "https://www.tradewindsnews.com/rss",
   "Offshore Energy": "https://www.offshore-energy.biz/feed/",
-  "Ship & Bunker": "https://shipandbunker.com/news/feed",
   "FreightWaves": "https://www.freightwaves.com/feed",
   "Supply Chain Dive": "https://www.supplychaindive.com/feeds/news/",
-  "The DCN": "https://www.thedcn.com.au/feed/",
   "Marine Log": "https://www.marinelog.com/feed/",
   "Insurance Marine News": "https://insurancemarinenews.com/feed/",
   "USNI News": "https://news.usni.org/feed",
   "Naval News": "https://www.navalnews.com/feed/",
   "The Defense Post": "https://thedefensepost.com/feed/",
-  "Container xChange": "https://www.container-xchange.com/feed/",
-  "ICIS": "https://www.icis.com/explore/feed/",
   "Global Maritime Hub": "https://globalmaritimehub.com/feed",
-  "UK MAIB": "https://www.gov.uk/maib-reports.atom",
-  "Palaemon Maritime": "https://palaemonmaritime.com/feed"
+  "UK MAIB": "https://www.gov.uk/maib-reports.atom"
  },
  "passages": {
   "Strait of Hormuz": [
@@ -99,5 +91,23 @@
    36.6,
    45.2
   ]
+ },
+ "outlets": {
+  "splash247.com": "Splash247",
+  "safety4sea.com": "SAFETY4SEA",
+  "tradewindsnews.com": "TradeWinds",
+  "shipandbunker.com": "Ship & Bunker",
+  "thedcn.com.au": "The DCN",
+  "porttechnology.org": "Port Technology",
+  "lloydslist.com": "Lloyd's List",
+  "offshore-energy.biz": "Offshore Energy",
+  "insurancemarinenews.com": "Insurance Marine News",
+  "gcaptain.com": "gCaptain",
+  "maritime-executive.com": "The Maritime Executive",
+  "hellenicshippingnews.com": "Hellenic Shipping News",
+  "joc.com": "Journal of Commerce",
+  "rivieramm.com": "Riviera",
+  "seatrade-maritime.com": "Seatrade Maritime",
+  "gulfnews.com": "Gulf News"
  }
 }

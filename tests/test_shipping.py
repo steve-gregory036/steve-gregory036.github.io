@@ -35,6 +35,13 @@ class Shipping(unittest.TestCase):
         got = s.asam(raw, [{"at": [56.7, 24.6], "date": "2026-12-31"}], date(2026, 12, 1))
         self.assertEqual([(x["id"], x["type"], x["region"]) for x in got], [("nga-20271", "piracy", "Asia-Pacific")])
 
+    def test_off_topic_headlines_are_dropped(self):
+        for title, source in [("China Studying 6th Generation Carrier Fighter", "USNI News"), ("Carriers Are Pulling Trucks Away From Los Angeles", "FreightWaves"),
+                              ("US, Israel Resume Major Strikes in Joint Operation ‘True Alliance’", "The Defense Post"), ("Authorities Seize Cocaine at Port", "gCaptain")]:
+            self.assertFalse(s.wanted(title, source), title)
+        self.assertTrue(s.wanted("SSA Panama terminal handles record containers", "FreightWaves"))
+        self.assertEqual(s.tag("Four vessels struck off Iraq and in Strait of Hormuz"), "attack")
+
     def test_atom_feed(self):
         xml = '<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Collision of two ships</title><link href="https://a.test/1"/><updated>2027-01-01T09:00:00Z</updated></entry></feed>'
         self.assertEqual(s.headlines("A", xml, date(2026, 12, 1))[0][0]["date"], "2027-01-01")
