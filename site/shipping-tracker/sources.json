@@ -1,0 +1,288 @@
+{
+ "watch": {
+  "Attack and piracy reporting": [
+   {
+    "name": "UKMTO",
+    "url": "https://www.ukmto.org/recent-incidents",
+    "text": "Warnings for the Red Sea, Gulf and Indian Ocean"
+   },
+   {
+    "name": "MSCIO",
+    "url": "https://mscio.eu/",
+    "text": "EU naval alerts and weekly threat assessments"
+   },
+   {
+    "name": "JMIC",
+    "url": "https://www.ukmto.org/ukmto-products",
+    "text": "Coalition advisories, published through UKMTO"
+   },
+   {
+    "name": "ReCAAP",
+    "url": "https://www.recaap.org/",
+    "text": "Piracy and armed robbery in Asia"
+   },
+   {
+    "name": "IMB Piracy Reporting Centre",
+    "url": "https://icc-ccs.org/imb-piracy-reporting-centre-2/",
+    "text": "Global piracy reports and quarterly figures"
+   },
+   {
+    "name": "MDAT-GoG",
+    "url": "https://gog-mdat.org/home",
+    "text": "Gulf of Guinea reporting centre"
+   },
+   {
+    "name": "NATO Shipping Centre",
+    "url": "https://shipping.nato.int/nsc",
+    "text": "Mediterranean, Black Sea and Atlantic risk"
+   },
+   {
+    "name": "US MARAD",
+    "url": "https://maritime.dot.gov/msci/alertsadvisories-subscriptions",
+    "text": "US advisories for commercial ships"
+   },
+   {
+    "name": "IMO Middle East incidents",
+    "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+    "text": "Confirmed incidents and seafarer deaths"
+   }
+  ],
+  "Traffic, ports and hazards": [
+   {
+    "name": "IMF PortWatch",
+    "url": "https://portwatch.imf.org/",
+    "text": "Daily traffic for passages and more than 1,600 ports"
+   },
+   {
+    "name": "GDACS",
+    "url": "https://www.gdacs.org/",
+    "text": "Cyclones, earthquakes, floods and other hazards"
+   },
+   {
+    "name": "US EIA chokepoints",
+    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+    "text": "Oil and gas flows through key passages"
+   },
+   {
+    "name": "Hapag-Lloyd updates",
+    "url": "https://www.hapag-lloyd.com/en/services-information/operational-updates.html",
+    "text": "Port and route updates from a carrier"
+   },
+   {
+    "name": "Maersk updates",
+    "url": "https://www.maersk.com/stay-ahead",
+    "text": "Carrier advisories by region"
+   }
+  ],
+  "Weekly intelligence": [
+   {
+    "name": "Palaemon Maritime",
+    "url": "https://palaemonmaritime.com/",
+    "text": "Weekly incident lists with positions and sources"
+   },
+   {
+    "name": "ATL and MS Risk",
+    "url": "https://atlins.co.uk/",
+    "text": "Weekly global maritime security report"
+   },
+   {
+    "name": "Diaplous, via All About Shipping",
+    "url": "https://allaboutshipping.co.uk/",
+    "text": "Weekly regional highlights"
+   },
+   {
+    "name": "Maritime Optima",
+    "url": "https://maritimeoptima.com/maritime-news",
+    "text": "Ship by ship accident and attack reports"
+   },
+   {
+    "name": "MarineWise",
+    "url": "https://marinewise.co/",
+    "text": "Daily shipping summary"
+   }
+  ],
+  "Accident investigators": [
+   {
+    "name": "ATSB",
+    "url": "https://www.atsb.gov.au/",
+    "text": "Australia"
+   },
+   {
+    "name": "MAIB",
+    "url": "https://www.gov.uk/government/organisations/marine-accident-investigation-branch",
+    "text": "United Kingdom"
+   },
+   {
+    "name": "NTSB",
+    "url": "https://www.ntsb.gov/",
+    "text": "United States"
+   },
+   {
+    "name": "TSB",
+    "url": "https://www.tsb.gc.ca/",
+    "text": "Canada"
+   },
+   {
+    "name": "TAIC",
+    "url": "https://www.taic.org.nz/",
+    "text": "New Zealand"
+   }
+  ]
+ },
+ "data": [
+  {
+   "name": "IMF PortWatch passages",
+   "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0",
+   "text": "Ships a day through each passage"
+  },
+  {
+   "name": "IMF PortWatch disruptions",
+   "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/portwatch_disruptions_database/FeatureServer/0",
+   "text": "GDACS hazard alerts near ports and passages"
+  },
+  {
+   "name": "US NGA anti-shipping reports",
+   "url": "https://msi.nga.mil/api/publications/asam",
+   "text": "Attack and piracy reports with positions"
+  },
+  {
+   "name": "GDELT",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc",
+   "text": "Index of world news, limited to named outlets"
+  }
+ ],
+ "feeds": [
+  {
+   "name": "gCaptain",
+   "url": "https://gcaptain.com/feed/"
+  },
+  {
+   "name": "Splash247",
+   "url": "https://splash247.com/feed/"
+  },
+  {
+   "name": "The Maritime Executive",
+   "url": "https://maritime-executive.com/articles.rss"
+  },
+  {
+   "name": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/feed/"
+  },
+  {
+   "name": "SAFETY4SEA",
+   "url": "https://safety4sea.com/feed/"
+  },
+  {
+   "name": "Baird Maritime",
+   "url": "https://www.bairdmaritime.com/stories.rss"
+  },
+  {
+   "name": "The Loadstar",
+   "url": "https://theloadstar.com/feed/"
+  },
+  {
+   "name": "Container News",
+   "url": "https://container-news.com/feed/"
+  },
+  {
+   "name": "Port Technology",
+   "url": "https://www.porttechnology.org/feed/"
+  },
+  {
+   "name": "Shipping Telegraph",
+   "url": "https://shippingtelegraph.com/feed/"
+  },
+  {
+   "name": "Seatrade Maritime",
+   "url": "https://www.seatrade-maritime.com/rss.xml"
+  },
+  {
+   "name": "MarineLink",
+   "url": "https://www.marinelink.com/news/rss"
+  },
+  {
+   "name": "Marine Insight",
+   "url": "https://www.marineinsight.com/feed/"
+  },
+  {
+   "name": "Africa Ports and Ships",
+   "url": "https://africaports.co.za/feed/"
+  },
+  {
+   "name": "Ship Technology",
+   "url": "https://www.ship-technology.com/feed/"
+  },
+  {
+   "name": "S&P Global Shipping",
+   "url": "https://www.spglobal.com/energy/en/rss/shipping"
+  },
+  {
+   "name": "CIMSEC",
+   "url": "https://cimsec.org/feed/"
+  },
+  {
+   "name": "TradeWinds",
+   "url": "https://www.tradewindsnews.com/rss"
+  },
+  {
+   "name": "Offshore Energy",
+   "url": "https://www.offshore-energy.biz/feed/"
+  },
+  {
+   "name": "Ship & Bunker",
+   "url": "https://shipandbunker.com/news/feed"
+  },
+  {
+   "name": "FreightWaves",
+   "url": "https://www.freightwaves.com/feed"
+  },
+  {
+   "name": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/feeds/news/"
+  },
+  {
+   "name": "The DCN",
+   "url": "https://www.thedcn.com.au/feed/"
+  },
+  {
+   "name": "Marine Log",
+   "url": "https://www.marinelog.com/feed/"
+  },
+  {
+   "name": "Insurance Marine News",
+   "url": "https://insurancemarinenews.com/feed/"
+  },
+  {
+   "name": "USNI News",
+   "url": "https://news.usni.org/feed"
+  },
+  {
+   "name": "Naval News",
+   "url": "https://www.navalnews.com/feed/"
+  },
+  {
+   "name": "The Defense Post",
+   "url": "https://thedefensepost.com/feed/"
+  },
+  {
+   "name": "Container xChange",
+   "url": "https://www.container-xchange.com/feed/"
+  },
+  {
+   "name": "ICIS",
+   "url": "https://www.icis.com/explore/feed/"
+  },
+  {
+   "name": "Global Maritime Hub",
+   "url": "https://globalmaritimehub.com/feed"
+  },
+  {
+   "name": "UK MAIB",
+   "url": "https://www.gov.uk/maib-reports.atom"
+  },
+  {
+   "name": "Palaemon Maritime",
+   "url": "https://palaemonmaritime.com/feed"
+  }
+ ]
+}

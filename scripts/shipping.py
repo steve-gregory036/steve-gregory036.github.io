@@ -2,7 +2,7 @@
 
 incidents.json is the reviewed incident list and is edited by hand. This script never changes it.
 """
-import json, math, re, sys
+import json, math, re, sys, time
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
@@ -15,6 +15,7 @@ from logistics import allowed, clean, merge
 ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "site/shipping-tracker"
 PORTWATCH = "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?"
+DISRUPTIONS = PORTWATCH.replace("Daily_Chokepoints_Data", "portwatch_disruptions_database")
 ASAM = "https://msi.nga.mil/api/publications/asam?"
 R = lambda s: re.compile(r"(?<!\w)(" + s + r")", re.I)
 # The first group that matches the headline decides where it is filed.
@@ -41,13 +42,25 @@ def tag(title):
     return None
 
 
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def entries(xml):
+    """Title, link and date text for each story in an RSS or Atom feed."""
+    root = ET.fromstring(xml)
+    for it in root.iter("item"):
+        yield clean(it.findtext("title")), (it.findtext("link") or "").strip(), (it.findtext("pubDate") or "").strip()
+    for it in root.iter(ATOM + "entry"):
+        link = next((x.get("href", "") for x in it.iter(ATOM + "link") if x.get("rel", "alternate") == "alternate"), "")
+        yield clean(it.findtext(ATOM + "title")), link, (it.findtext(ATOM + "updated") or "").strip()
+
+
 def headlines(name, xml, since, cap=14):
     out, seen = [], 0
-    for it in ET.fromstring(xml).iter("item"):
+    for title, link, when in entries(xml):
         seen += 1
-        title, link = clean(it.findtext("title")), (it.findtext("link") or "").strip()
         try:
-            day = parsedate_to_datetime(it.findtext("pubDate")).date()
+            day = date.fromisoformat(when[:10]) if re.match(r"\d{4}-", when) else parsedate_to_datetime(when).date()
         except (TypeError, ValueError):
             continue
         t = tag(title)
@@ -143,6 +156,52 @@ def asam(raw, reviewed, since):
     return out
 
 
+# ---- Natural hazards near ports and passages (PortWatch, drawing on the GDACS alert system) ----
+
+HAZARD = {"TC": "Tropical cyclone", "EQ": "Earthquake", "FL": "Flood", "VO": "Volcano", "DR": "Drought", "WF": "Wildfire", "TS": "Tsunami"}
+
+
+def hazards(raw, since):
+    out = []
+    for f in json.loads(raw).get("features", []):
+        a = {k.lower(): v for k, v in f["attributes"].items()}
+        try:
+            day = a["fromdate"]
+            day = datetime.fromtimestamp(day / 1000, timezone.utc).date() if isinstance(day, (int, float)) else date.fromisoformat(str(day)[:10])
+            lat, lon = float(a["lat"]), float(a["long"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        kind = HAZARD.get(a.get("eventtype"))
+        if not kind or day < since or str(a.get("alertlevel", "")).upper() not in ("ORANGE", "RED"):
+            continue
+        name = clean(str(a.get("eventname") or ""))
+        out.append({"id": f"gdacs-{a.get('eventid')}", "date": str(day), "type": "disruption", "title": kind + (f" {name}" if name and name != "None" else ""),
+                    "place": clean(str(a.get("country") or "At sea"))[:80], "at": [lon, lat], "region": region(lon, lat), "auto": True, "near": True,
+                    "text": f"{str(a['alertlevel']).title()} alert for a hazard that may affect ports or shipping nearby. {clean(str(a.get('severitytext') or ''))}".strip(),
+                    "sources": [{"name": "GDACS", "url": "https://www.gdacs.org/"}]})
+    return out
+
+
+# ---- GDELT: a free index of world news. Only outlets in config/outlets.json are kept ----
+
+SEARCHES = ["(tanker OR \"cargo ship\" OR \"container ship\" OR \"bulk carrier\") (attack OR collision OR aground OR fire OR seized OR sank)",
+            "(pirates OR piracy OR hijacked) (ship OR vessel OR tanker)", "(Hormuz OR \"Red Sea\" OR \"Suez Canal\" OR \"Panama Canal\" OR \"Singapore Strait\") shipping",
+            "(Maersk OR \"Hapag-Lloyd\" OR MSC OR \"CMA CGM\" OR COSCO) shipping", "(port OR dockworkers) (strike OR congestion OR closure) shipping"]
+MARITIME = R(r"ships?\b|shipping|vessel|tanker|port\b|ports\b|pirate|piracy|canal|strait|maritime|carrier|cargo|seafarer|freight|hormuz|red sea|maersk")
+
+
+def world_news(raw, outlets):
+    out = []
+    for a in json.loads(raw, strict=False).get("articles", []):
+        host, when = (a.get("domain") or "").lower(), a.get("seendate", "")
+        name = next((n for d, n in outlets.items() if host == d or host.endswith("." + d)), None)
+        title, url = src.headline(a.get("title")), re.sub(r"^http://", "https://", a.get("url", ""))
+        t = tag(title) if MARITIME.search(title) else None
+        if name and t and url.startswith("https://") and re.match(r"\d{8}T", when):
+            out.append({"date": f"{when[:4]}-{when[4:6]}-{when[6:8]}", "title": title, "url": url, "source": name, "tag": t})
+    return out
+
+
 def main():
     today = date.today()
     cfg = json.loads((ROOT / "config/shipping.json").read_text())
@@ -159,18 +218,27 @@ def main():
         print("PortWatch:", str(e)[:120])
         status["IMF PortWatch"] = False
 
-    since = today - timedelta(days=90)
+    since, auto = today - timedelta(days=90), []
     try:
         got = asam(src.get(ASAM + urlencode({"output": "json", "minOccurDate": since, "maxOccurDate": today}), 2, 60), reviewed, since)
-        out["auto"] = sorted(got, key=lambda x: x["date"], reverse=True)[:150]
+        auto += got
         status["US NGA"] = True
     except Exception as e:
         print("NGA:", str(e)[:120])
         status["US NGA"] = False
-        out["auto"] = [x for x in old.get("auto", []) if x["date"] >= str(since)]
+        auto += [x for x in old.get("auto", []) if x["date"] >= str(since) and x["id"].startswith("nga-")]
+    try:
+        auto += hazards(src.get(DISRUPTIONS + urlencode({"where": "1=1", "outFields": "*", "resultRecordCount": 300, "returnGeometry": "false", "f": "json", "orderByFields": "fromdate DESC"}), 2, 60), today - timedelta(days=30))
+        status["GDACS hazards"] = True
+    except Exception as e:
+        print("Hazards:", str(e)[:120])
+        status["GDACS hazards"] = False
+        auto += [x for x in old.get("auto", []) if x["date"] >= str(today - timedelta(days=30)) and x["id"].startswith("gdacs-")]
+    out["auto"] = sorted(auto, key=lambda x: x["date"], reverse=True)[:200]
 
-    since, found, ok = today - timedelta(days=30), [], 0
+    since, found, ok, feeds = today - timedelta(days=30), [], 0, {}
     for name, url in cfg["feeds"].items():
+        feeds[name] = False
         try:
             if not allowed(url):
                 print(f"{name}: robots.txt says no, skipped")
@@ -178,15 +246,28 @@ def main():
             got, seen = headlines(name, src.get(url, 1, 30), since)
             print(f"{name}: {seen} items, {len(got)} relevant")
             found += got
+            feeds[name] = bool(seen)
             ok += bool(seen)
         except Exception as e:
             print(f"{name}: unavailable ({str(e)[:90]})")
     status["shipping news feeds"] = ok > 0
+    print(f"{ok} of {len(feeds)} feeds answered")
+    outlets, answered = json.loads((ROOT / "config/outlets.json").read_text()), 0
+    for q in SEARCHES:
+        time.sleep(8)
+        try:
+            found += world_news(src.get(src.GDELT + urlencode({"query": q + " sourcelang:english", "mode": "artlist", "format": "json", "timespan": "2d", "maxrecords": 100, "sort": "hybridrel"}), 1, 45), outlets)
+            answered += 1
+        except (OSError, ValueError) as e:
+            print("GDELT:", str(e)[:80])
+    status["GDELT world news"] = answered > 0
+    out["feeds"] = feeds
     if not any(status.values()):
         sys.exit("No source answered, so the old data was kept")
-    out["news"] = merge(found, old["news"], since)[:160]
+    out["news"] = merge(found, old["news"], since)[:240]
     out.update(updated=datetime.now(timezone.utc).isoformat(timespec="seconds"), status=status)
     out.pop("preview", None)
+    out.pop("planned", None)
     path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print(f"Saved {len(out['news'])} headlines, {len(out['auto'])} unreviewed reports. {status}")
 

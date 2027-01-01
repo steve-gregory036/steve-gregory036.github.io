@@ -1,0 +1,1256 @@
+{
+ "reviewed": "2027-01-02",
+ "lanes": [
+  {
+   "id": "hormuz",
+   "name": "Strait of Hormuz",
+   "span": 4.5,
+   "terms": "hormuz|persian gulf|arabian gulf|fujairah|khor fakkan|sohar|basra",
+   "head": "The Gulf's only sea exit, and the centre of the 2026 shipping crisis",
+   "facts": [
+    [
+     "Narrowest width",
+     "39 km"
+    ],
+    [
+     "Oil carried, early 2025",
+     "20.9 million barrels a day"
+    ],
+    [
+     "Share of seaborne oil",
+     "About a quarter"
+    ]
+   ],
+   "control": [
+    "Iran holds the north coast. Oman holds the Musandam Peninsula to the south, and the United Arab Emirates a small part of the south-west.",
+    "The usual traffic lanes lie in Omani waters. Very large ships also use Iranian waters.",
+    "Iran and Oman claim powers over warships that the United States disputes. In 2026 Iran has restricted passage and the US Navy has blockaded Iranian ports."
+   ],
+   "why": [
+    "Gulf gas exports have no pipeline alternative, so a closure stops them outright.",
+    "About a fifth of the world's liquefied gas and up to 30% of traded fertiliser normally pass through, so disruption reaches food as well as fuel."
+   ],
+   "risks": [
+    "Missiles, drones and mines threaten ships under way and at anchor.",
+    "War insurance can price ships out before the strait is physically closed. Rates rose four to six times in March 2026.",
+    "Paying Iran for passage may expose a company to US sanctions."
+   ],
+   "alt": "Saudi and Emirati pipelines can carry about 4.7 million barrels a day around the strait, less than a quarter of its normal flow.",
+   "time": [
+    {
+     "when": "1981 to 1988",
+     "text": "Iraq and Iran attack merchant ships in the tanker war."
+    },
+    {
+     "when": "April 1988",
+     "text": "The US strikes Iranian forces after a mine damages one of its warships."
+    },
+    {
+     "when": "July 1988",
+     "text": "USS Vincennes shoots down an Iranian airliner, killing 290 people."
+    },
+    {
+     "when": "April 2015",
+     "text": "Iranian patrol boats force the Maersk Tigris into Iranian waters."
+    },
+    {
+     "when": "June and July 2019",
+     "text": "Explosions hit tankers, and Iran seizes the Stena Impero."
+    },
+    {
+     "when": "April 2024",
+     "text": "Iran seizes the container ship MSC Aries."
+    },
+    {
+     "when": "28 February 2026",
+     "text": "War begins between the US, Israel and Iran. Iran says passage is not allowed."
+    },
+    {
+     "when": "March 2026",
+     "text": "Iran confirms the closure. Traffic falls by more than 90% and about a dozen mines are reported."
+    },
+    {
+     "when": "April 2026",
+     "text": "A ceasefire fails to hold, and the US begins a naval blockade of Iran."
+    },
+    {
+     "when": "August 2026",
+     "text": "Iran sets terms for reopening, including an end to the blockade and sanctions."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Strait of Hormuz",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    }
+   ]
+  },
+  {
+   "id": "bab-el-mandeb",
+   "name": "Bab el-Mandeb Strait",
+   "span": 5,
+   "terms": "bab.el.mandeb|red sea|houthi|gulf of aden|yemen|ras isa",
+   "head": "The southern gate to Suez, within reach of Yemen's war",
+   "facts": [
+    [
+     "Narrowest width",
+     "About 26 km"
+    ],
+    [
+     "Oil carried, early 2025",
+     "4.2 million barrels a day"
+    ],
+    [
+     "Gas carrier traffic",
+     "Fell to zero in 2024"
+    ]
+   ],
+   "control": [
+    "Yemen lies on the east side. Djibouti and Eritrea lie on the west. No single state controls it.",
+    "The Houthis and Yemen's national forces are the main forces on the Yemeni shore.",
+    "The United States, China, France, Japan and Italy all keep forces in Djibouti."
+   ],
+   "why": [
+    "Ships using Suez between Asia and Europe must also pass here. Trouble at one end empties both.",
+    "A non-state force with missiles and drones has shown it can divert much of a global trade route."
+   ],
+   "risks": [
+    "Houthi attacks could widen again. In July 2026 the group declared a blockade on shipping from Saudi Arabia.",
+    "Piracy has returned in the nearby Gulf of Aden.",
+    "Foreign forces crowd a small area, which raises the risk of miscalculation."
+   ],
+   "alt": "The Cape of Good Hope is the main alternative and adds about 15 days from the Arabian Sea to Europe. Some Saudi crude goes by pipeline to Red Sea ports.",
+   "time": [
+    {
+     "when": "1799",
+     "text": "The British East India Company seizes Perim island in the strait."
+    },
+    {
+     "when": "1869",
+     "text": "The Suez Canal opens and makes the strait a key trade route."
+    },
+    {
+     "when": "1967",
+     "text": "Britain leaves, and Perim passes to South Yemen."
+    },
+    {
+     "when": "1973",
+     "text": "Egypt blocks ships bound for Israel during the October War.",
+     "bg": true
+    },
+    {
+     "when": "2002",
+     "text": "The US takes over Camp Lemonnier in Djibouti."
+    },
+    {
+     "when": "November 2023",
+     "text": "Houthi forces seize the car carrier Galaxy Leader.",
+     "bg": true
+    },
+    {
+     "when": "December 2023",
+     "text": "The US announces a naval coalition to protect shipping."
+    },
+    {
+     "when": "2024",
+     "text": "The Rubymar and the Tutor sink after Houthi attacks.",
+     "bg": true
+    },
+    {
+     "when": "July 2025",
+     "text": "The Magic Seas and the Eternity C are sunk.",
+     "bg": true
+    },
+    {
+     "when": "July 2026",
+     "text": "The Houthis declare a blockade on ships from Saudi Arabia."
+    },
+    {
+     "when": "November 2026",
+     "text": "Transits reach 1,380, the most in a month since December 2023."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Bab-el-Mandeb",
+     "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+     "name": "SLS",
+     "url": "https://slstist.com/en/red-sea-suez-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "suez",
+   "name": "Suez Canal",
+   "span": 5,
+   "terms": "suez|ever given",
+   "head": "One canal, run by Egypt, sets the speed of Asia to Europe trade",
+   "facts": [
+    [
+     "Length",
+     "193 km"
+    ],
+    [
+     "Share of world sea trade",
+     "About 8%"
+    ],
+    [
+     "Ships in 2021",
+     "More than 20,600"
+    ]
+   ],
+   "control": [
+    "Egypt owns the canal. The state-run Suez Canal Authority operates it.",
+    "The 1888 Convention of Constantinople says it must stay open to ships of every flag in peace and war."
+   ],
+   "why": [
+    "It is the short route between Asia and Europe. When it is unsafe, ships sail around Africa and global capacity tightens.",
+    "Egypt depends on the tolls. Its president put losses from the Houthi attacks at about US$800 million a month."
+   ],
+   "risks": [
+    "A single grounded ship can close it, as the Ever Given showed.",
+    "Its traffic depends on safety in the Red Sea, which Egypt does not control.",
+    "A sudden return of ships to Suez can congest European ports and push freight rates down."
+   ],
+   "alt": "The Cape of Good Hope route adds about 15 days from the Arabian Sea to Europe. The SUMED pipeline can move 2.5 million barrels of oil a day past the canal.",
+   "time": [
+    {
+     "when": "November 1869",
+     "text": "The canal opens."
+    },
+    {
+     "when": "1882",
+     "text": "Britain invades Egypt and takes control of the canal."
+    },
+    {
+     "when": "1888",
+     "text": "The Convention of Constantinople makes it a neutral waterway."
+    },
+    {
+     "when": "July 1956",
+     "text": "Egypt nationalises the canal, which leads to the Suez Crisis."
+    },
+    {
+     "when": "November 1956 to April 1957",
+     "text": "The canal is closed."
+    },
+    {
+     "when": "1967 to 1975",
+     "text": "War closes the canal for eight years and traps 15 ships."
+    },
+    {
+     "when": "August 2015",
+     "text": "An expansion allows two-way traffic in the central section."
+    },
+    {
+     "when": "23 to 29 March 2021",
+     "text": "The Ever Given blocks the canal for six days."
+    },
+    {
+     "when": "From November 2023",
+     "text": "Red Sea attacks push most container lines around Africa."
+    },
+    {
+     "when": "December 2026",
+     "text": "Maersk and Hapag-Lloyd begin moving more Asia to Europe services back."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Suez Canal",
+     "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+     "name": "Shipping Telegraph",
+     "url": "https://shippingtelegraph.com/container-news/maersk-and-hapag-lloyd-move-more-services-via-suez-route/"
+    }
+   ]
+  },
+  {
+   "id": "cape",
+   "name": "Cape of Good Hope",
+   "span": 11,
+   "terms": "cape of good hope|south africa|durban|cape town|cape route",
+   "head": "The long way round, and the world's safety valve",
+   "facts": [
+    [
+     "Oil carried, early 2025",
+     "9.1 million barrels a day"
+    ],
+    [
+     "Share of seaborne oil",
+     "About 11%"
+    ],
+    [
+     "Extra time against Suez",
+     "Up to two weeks"
+    ]
+   ],
+   "control": [
+    "This is open ocean, so no state controls passage.",
+    "South Africa is the main coastal state for ports, rescue and pollution response."
+   ],
+   "why": [
+    "It keeps trade moving when Suez or the Red Sea is unsafe, at the cost of time, fuel and ships.",
+    "The largest bulk carriers cannot fit through Suez and use this route by necessity."
+   ],
+   "risks": [
+    "Winter storms and large seas damage ships and sweep containers overboard.",
+    "Long diversions tie up ships, which raises freight rates elsewhere.",
+    "Help can be far away for a disabled ship."
+   ],
+   "alt": "Suez is the shorter route when it is safe.",
+   "time": [
+    {
+     "when": "1488",
+     "text": "Bartolomeu Dias reaches the Cape."
+    },
+    {
+     "when": "1498",
+     "text": "Vasco da Gama completes the first recorded voyage to India by this route."
+    },
+    {
+     "when": "17th century",
+     "text": "The Dutch East India Company sets up a supply port at the Cape."
+    },
+    {
+     "when": "1869",
+     "text": "The Suez Canal opens and the route declines."
+    },
+    {
+     "when": "1967 to 1975",
+     "text": "Ships return to the Cape while Suez is closed.",
+     "bg": true
+    },
+    {
+     "when": "June 2000",
+     "text": "The Treasure sinks near Cape Town and oils thousands of penguins.",
+     "bg": true
+    },
+    {
+     "when": "March 2021",
+     "text": "The Ever Given blockage makes the Cape a fallback again."
+    },
+    {
+     "when": "From late 2023",
+     "text": "Container lines divert here to avoid the Red Sea."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Cape Route",
+     "url": "https://en.wikipedia.org/wiki/Cape_Route"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    }
+   ]
+  },
+  {
+   "id": "panama",
+   "name": "Panama Canal",
+   "span": 7,
+   "terms": "panama",
+   "head": "A freshwater canal, limited by rainfall and watched by rival powers",
+   "facts": [
+    [
+     "Length",
+     "82 km"
+    ],
+    [
+     "Share of world trade",
+     "More than 5%"
+    ],
+    [
+     "Water used by each ship",
+     "About 200 million litres"
+    ]
+   ],
+   "control": [
+    "Panama owns and runs the canal through the Panama Canal Authority.",
+    "Treaties signed in 1977 require it to stay permanently neutral.",
+    "Panama's maritime authority took over the ports at each end in February 2026, after a court cancelled CK Hutchison's concessions."
+   ],
+   "why": [
+    "It links Asia with the US east coast and is a main route for US fuel exports.",
+    "It matters to the US Navy and to Chinese trade, so port ownership has become a political contest."
+   ],
+   "risks": [
+    "Drought lowers Gatun Lake, which limits how many ships pass and how deep they sit.",
+    "Political pressure is a live risk. In January 2025 Donald Trump declined to rule out force to retake the canal.",
+    "Fees and slot auctions make costs hard to predict."
+   ],
+   "alt": "The Trans-Panama Pipeline can carry 864,000 barrels a day. Sailing around South America can add up to 8,000 miles. US railways carry some containers coast to coast.",
+   "time": [
+    {
+     "when": "1881 to 1889",
+     "text": "A French attempt fails. About 22,000 workers die."
+    },
+    {
+     "when": "1904",
+     "text": "The United States takes over the project."
+    },
+    {
+     "when": "August 1914",
+     "text": "The canal opens."
+    },
+    {
+     "when": "September 1977",
+     "text": "The US and Panama sign treaties to hand the canal over."
+    },
+    {
+     "when": "December 1999",
+     "text": "Panama takes full control."
+    },
+    {
+     "when": "June 2016",
+     "text": "Larger locks open."
+    },
+    {
+     "when": "December 2023 to January 2024",
+     "text": "Drought cuts daily transits from about 36 to 22."
+    },
+    {
+     "when": "March 2025",
+     "text": "A BlackRock-led group announces a deal for CK Hutchison's ports."
+    },
+    {
+     "when": "February 2026",
+     "text": "Panama takes over the Balboa and Cristobal ports."
+    },
+    {
+     "when": "September 2026",
+     "text": "Low rainfall cuts daily transits again, to 32."
+    },
+    {
+     "when": "27 December 2026",
+     "text": "The draft limit falls to 14.94 metres."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Panama Canal",
+     "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    }
+   ]
+  },
+  {
+   "id": "malacca",
+   "name": "Malacca Strait",
+   "span": 7,
+   "terms": "malacca|singapore strait|singapore|port klang|phillip channel",
+   "head": "The busiest strait in the world, and China's main energy route",
+   "facts": [
+    [
+     "Narrowest point",
+     "2.8 km"
+    ],
+    [
+     "Least depth",
+     "25 metres"
+    ],
+    [
+     "Oil carried, early 2025",
+     "23.2 million barrels a day"
+    ]
+   ],
+   "control": [
+    "Indonesia, Malaysia and Singapore border the main strait, with Thailand to the north.",
+    "The four states have run joint patrols since 2004. ReCAAP, based in Singapore, shares piracy reports across Asia."
+   ],
+   "why": [
+    "More oil passes here than through any other chokepoint, about 29% of the seaborne total.",
+    "China calls its reliance on the strait the Malacca dilemma. About 80% of its crude imports have been estimated to pass through."
+   ],
+   "risks": [
+    "Robbers board slow ships at night, mostly in the Singapore Strait.",
+    "Dense traffic in a narrow channel makes collisions likely. Smoke haze can cut visibility to 200 metres.",
+    "In a conflict, control of the strait would give leverage over East Asian economies."
+   ],
+   "alt": "Sunda is close but shallow. Lombok is deep and takes the largest tankers, at the cost of a longer voyage.",
+   "time": [
+    {
+     "when": "15th century",
+     "text": "The Malacca Sultanate grows rich on the strait's trade."
+    },
+    {
+     "when": "17th century",
+     "text": "It becomes the main route between the Indian and Pacific oceans."
+    },
+    {
+     "when": "1824",
+     "text": "Britain and the Netherlands divide the region along the strait.",
+     "bg": true
+    },
+    {
+     "when": "July 2004",
+     "text": "Coastal states step up joint patrols after a surge in piracy."
+    },
+    {
+     "when": "2005",
+     "text": "Insurers list the strait as high risk. The listing is later removed."
+    },
+    {
+     "when": "August 2017",
+     "text": "USS John S. McCain collides with a merchant ship, killing 10 sailors."
+    },
+    {
+     "when": "2025 and 2026",
+     "text": "Armed robbery rises sharply in the Singapore Strait, then falls. ReCAAP counted 31 incidents in the area by early December 2026."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Strait of Malacca",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Malacca"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+     "name": "ReCAAP",
+     "url": "https://x.com/recaapisc/status/2130210849646403863"
+    }
+   ]
+  },
+  {
+   "id": "bosporus",
+   "name": "Bosporus Strait",
+   "span": 5,
+   "terms": "bosporus|bosphorus|dardanelles|turkish strait|istanbul|black sea",
+   "head": "Türkiye holds the key to the Black Sea",
+   "facts": [
+    [
+     "Narrowest width",
+     "Under 1 km"
+    ],
+    [
+     "Ships in 2024",
+     "More than 45,000"
+    ],
+    [
+     "Oil carried, early 2025",
+     "3.3 million barrels a day"
+    ]
+   ],
+   "control": [
+    "Türkiye controls the Bosporus and the Dardanelles.",
+    "The 1936 Montreux Convention gives merchant ships free passage in peacetime. It limits warships, above all those from outside the Black Sea."
+   ],
+   "why": [
+    "Grain, oil and metals from Russia, Ukraine, Romania and the Caucasus have no other sea exit.",
+    "Montreux gives Türkiye rare leverage over Russia and NATO at once."
+   ],
+   "risks": [
+    "The channel bends sharply through a city of more than 15 million people, so an accident could be a disaster.",
+    "Drone strikes in the Black Sea send damaged ships through the strait.",
+    "Türkiye bars liquefied gas cargoes from the Bosporus."
+   ],
+   "alt": "Pipelines from Baku to Ceyhan and from Iraq to Türkiye move some oil. Most Black Sea cargo has no sea alternative.",
+   "time": [
+    {
+     "when": "1841",
+     "text": "European powers agree to close the straits to warships in peacetime."
+    },
+    {
+     "when": "1915 to 1916",
+     "text": "Allied forces fail to take the Dardanelles in the Gallipoli campaign."
+    },
+    {
+     "when": "1936",
+     "text": "The Montreux Convention is signed."
+    },
+    {
+     "when": "November 1979",
+     "text": "The tanker Independenta collides and explodes, killing 43 people.",
+     "bg": true
+    },
+    {
+     "when": "March 1994",
+     "text": "The tanker Nassia collides with a cargo ship, killing about 29 people.",
+     "bg": true
+    },
+    {
+     "when": "February 2022",
+     "text": "Türkiye limits warship passage after Russia invades Ukraine.",
+     "bg": true
+    },
+    {
+     "when": "December 2026",
+     "text": "The strait closes briefly so a drone-damaged bulk carrier can pass."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Turkish straits",
+     "url": "https://en.wikipedia.org/wiki/Turkish_straits"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+     "name": "Diaplous weekly report",
+     "url": "https://allaboutshipping.co.uk/2026/12/30/weekly-intelligence-report-23-30-dec-2026/"
+    }
+   ]
+  },
+  {
+   "id": "gibraltar",
+   "name": "Gibraltar Strait",
+   "span": 5,
+   "terms": "gibraltar|algeciras|tangier|tanger|ceuta",
+   "head": "The Mediterranean's western door, shared by three states",
+   "facts": [
+    [
+     "Narrowest width",
+     "14.2 km"
+    ],
+    [
+     "Depth",
+     "About 300 to 900 metres"
+    ],
+    [
+     "Passage rule",
+     "Open to all ships"
+    ]
+   ],
+   "control": [
+    "Spain and the British territory of Gibraltar lie to the north. Morocco and the Spanish city of Ceuta lie to the south.",
+    "Spain disputes British sovereignty over Gibraltar. Morocco disputes Spain's hold on Ceuta.",
+    "International law gives all ships transit passage."
+   ],
+   "why": [
+    "Every ship between the Atlantic and the Mediterranean passes here, including all Suez traffic for northern Europe.",
+    "Algeciras and Tanger Med are major container transfer hubs, so delays spread widely."
+   ],
+   "risks": [
+    "Dense crossing traffic, strong currents and fog raise collision risk.",
+    "Sovereignty disputes can slow the response to an accident.",
+    "Sanctions enforcement has led to ship seizures."
+   ],
+   "alt": "There is no practical sea alternative except around Africa to reach Suez from the south.",
+   "time": [
+    {
+     "when": "1704",
+     "text": "Britain and its allies capture Gibraltar.",
+     "bg": true
+    },
+    {
+     "when": "August 1936",
+     "text": "A Nationalist convoy breaks the naval blockade in the Spanish Civil War."
+    },
+    {
+     "when": "1941 to 1944",
+     "text": "Germany sends 62 submarines through. Nine are sunk in the attempt."
+    },
+    {
+     "when": "July 2002",
+     "text": "Morocco and Spain confront each other over the islet of Perejil."
+    },
+    {
+     "when": "July 2019",
+     "text": "British forces seize the tanker Grace 1, and Iran later seizes the Stena Impero.",
+     "bg": true
+    },
+    {
+     "when": "August 2022",
+     "text": "The bulk carrier OS 35 collides with a gas carrier and is beached off Gibraltar.",
+     "bg": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Strait of Gibraltar",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
+    }
+   ]
+  },
+  {
+   "id": "dover",
+   "name": "Dover Strait",
+   "span": 5,
+   "terms": "dover|english channel|calais|dunkirk|antwerp|rotterdam",
+   "head": "The gateway to northern Europe's ports, and the model for traffic lanes at sea",
+   "facts": [
+    [
+     "Narrowest width",
+     "About 33 km"
+    ],
+    [
+     "Commercial ships a day",
+     "More than 400"
+    ],
+    [
+     "Greatest depth",
+     "68 metres"
+    ]
+   ],
+   "control": [
+    "The United Kingdom and France share the strait.",
+    "HM Coastguard and the French maritime authorities watch it around the clock and enforce the traffic lanes."
+   ],
+   "why": [
+    "It feeds Rotterdam, Antwerp, Hamburg and the Thames.",
+    "Russian oil tankers from the Baltic pass through, which makes it a place to enforce sanctions."
+   ],
+   "risks": [
+    "Ferries cross the main lanes all day, so collision risk is constant.",
+    "Small boats carrying migrants cross the same lanes.",
+    "Storms and strikes at nearby ports back up traffic quickly."
+   ],
+   "alt": "Ships can sail north of Scotland, which adds distance and weather risk. The Channel Tunnel carries some freight.",
+   "time": [
+    {
+     "when": "1588",
+     "text": "The Spanish Armada is scattered off Gravelines.",
+     "bg": true
+    },
+    {
+     "when": "May and June 1940",
+     "text": "More than 338,000 Allied troops are evacuated from Dunkirk.",
+     "bg": true
+    },
+    {
+     "when": "1967",
+     "text": "The first voluntary traffic lanes are introduced."
+    },
+    {
+     "when": "Early 1971",
+     "text": "A chain of wrecks destroys three ships. Sixty-four people die at sea in four months."
+    },
+    {
+     "when": "July 1977",
+     "text": "The traffic lanes become compulsory for larger ships."
+    },
+    {
+     "when": "December 2002",
+     "text": "The car carrier Tricolor sinks after a collision, and other ships strike the wreck.",
+     "bg": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Strait of Dover",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Dover"
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "name": "Taiwan Strait",
+   "span": 6,
+   "terms": "taiwan|kinmen|xiamen|kaohsiung",
+   "head": "A main Asian trade route at the centre of a sovereignty dispute",
+   "facts": [
+    [
+     "Narrowest width",
+     "126 km"
+    ],
+    [
+     "Average depth",
+     "60 metres"
+    ],
+    [
+     "Agreed legal status",
+     "None"
+    ]
+   ],
+   "control": [
+    "China governs the west side and Taiwan the east.",
+    "China rejects describing the strait as international waters. Taiwan says it is international waters. US, Australian and French officials have raised concerns about China's position.",
+    "An informal median line dates from 1955. China does not recognise it and its aircraft now often cross it."
+   ],
+   "why": [
+    "Ships between Japan, Korea, northern China and the south use it daily.",
+    "Taiwan makes most of the world's advanced chips, so disruption would reach far beyond shipping."
+   ],
+   "risks": [
+    "Military drills can close areas of sea at short notice.",
+    "Coast guard inspections could be used to pressure shipping without open conflict.",
+    "A conflict would raise insurance costs and divert traffic across the region."
+   ],
+   "alt": "Ships can pass east of Taiwan through the Luzon Strait, which adds time and exposes them to Pacific weather.",
+   "time": [
+    {
+     "when": "1949",
+     "text": "The Chinese civil war leaves rival governments on each side.",
+     "bg": true
+    },
+    {
+     "when": "1954 and 1958",
+     "text": "Two crises break out over islands held by Taiwan.",
+     "bg": true
+    },
+    {
+     "when": "1955",
+     "text": "A US general draws the median line."
+    },
+    {
+     "when": "1995 and 1996",
+     "text": "China fires missiles near Taiwan, and the US sends two carrier groups.",
+     "bg": true
+    },
+    {
+     "when": "December 2008",
+     "text": "Direct shipping, flights and mail begin across the strait."
+    },
+    {
+     "when": "August 2022",
+     "text": "China holds large drills around Taiwan after a visit by the US House Speaker.",
+     "bg": true
+    },
+    {
+     "when": "December 2025",
+     "text": "China holds more drills, with 35 aircraft crossing the median line."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Taiwan Strait",
+     "url": "https://en.wikipedia.org/wiki/Taiwan_Strait"
+    }
+   ]
+  },
+  {
+   "id": "korea",
+   "name": "Korea Strait",
+   "span": 5,
+   "terms": "korea strait|busan|tsushima|korean",
+   "head": "North-east Asia's shared passage, kept open by choice",
+   "facts": [
+    [
+     "Width",
+     "About 200 km"
+    ],
+    [
+     "Average depth",
+     "90 to 100 metres"
+    ],
+    [
+     "Territorial limit",
+     "3 nautical miles"
+    ]
+   ],
+   "control": [
+    "South Korea and Japan lie on either side, with Tsushima island between two channels.",
+    "Both limit their territorial claims here to 3 nautical miles, which leaves an international corridor open."
+   ],
+   "why": [
+    "It serves Busan, one of the world's largest container transfer ports.",
+    "Russian and Chinese naval ships use it to move between seas."
+   ],
+   "risks": [
+    "Tension with North Korea can affect shipping insurance and schedules.",
+    "Typhoons and dense fishing traffic raise accident risk.",
+    "Rival naval patrols can lead to incidents."
+   ],
+   "alt": "Ships can sail around Japan, or use the Tsugaru Strait in the north.",
+   "time": [
+    {
+     "when": "1274 and 1281",
+     "text": "Mongol and Korean fleets cross to attack Japan and fail."
+    },
+    {
+     "when": "1419",
+     "text": "Korea attacks Tsushima to suppress pirates."
+    },
+    {
+     "when": "1592",
+     "text": "Japan invades Korea across the strait.",
+     "bg": true
+    },
+    {
+     "when": "May 1905",
+     "text": "Japan destroys the Russian fleet at the Battle of Tsushima."
+    },
+    {
+     "when": "June 1950",
+     "text": "South Korea sinks a North Korean troop ship near Busan on the first day of the war."
+    },
+    {
+     "when": "December 2026",
+     "text": "Two tankers collide off Jindo, to the west, and oil reaches Jeju."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Korea Strait",
+     "url": "https://en.wikipedia.org/wiki/Korea_Strait"
+    },
+    {
+     "name": "MarineWise",
+     "url": "https://marinewise.co/marinewise-news-30-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "luzon",
+   "name": "Luzon Strait",
+   "span": 6,
+   "terms": "luzon|bashi|batanes|balintang",
+   "head": "Deep water and data cables between Taiwan and the Philippines",
+   "facts": [
+    [
+     "Width",
+     "Up to 250 km"
+    ],
+    [
+     "Greatest depth",
+     "About 4,000 metres"
+    ],
+    [
+     "Main channels",
+     "Bashi, Balintang, Babuyan"
+    ]
+   ],
+   "control": [
+    "Taiwan lies to the north and the Philippines to the south.",
+    "The Batanes and Babuyan islands, which divide the channels, belong to the Philippines."
+   ],
+   "why": [
+    "It is the main way from the South China Sea to the open Pacific, and the alternative if the Taiwan Strait is unsafe.",
+    "Many undersea cables linking East Asia run through it."
+   ],
+   "risks": [
+    "Any conflict over Taiwan would probably reach these waters.",
+    "Earthquakes and anchors can cut cables. A 2006 earthquake damaged several in the region.",
+    "Typhoons are frequent."
+   ],
+   "alt": "The Taiwan Strait is the shorter route for most north to south traffic.",
+   "time": [
+    {
+     "when": "December 1941",
+     "text": "Japanese forces land on Batanes and northern Luzon."
+    },
+    {
+     "when": "1942 to 1945",
+     "text": "US submarines attack Japanese convoys here.",
+     "bg": true
+    },
+    {
+     "when": "December 2006",
+     "text": "An earthquake cuts cables and slows internet service across Asia."
+    },
+    {
+     "when": "Late December 2026",
+     "text": "Tracked traffic runs about 43% above a year earlier."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Luzon Strait",
+     "url": "https://en.wikipedia.org/wiki/Luzon_Strait"
+    },
+    {
+     "name": "IMF PortWatch",
+     "url": "https://portwatch.imf.org/"
+    }
+   ]
+  },
+  {
+   "id": "sunda",
+   "name": "Sunda Strait",
+   "span": 4,
+   "terms": "sunda|krakatoa|merak",
+   "head": "A short cut past Java that large ships avoid",
+   "facts": [
+    [
+     "Narrowest width",
+     "24 km"
+    ],
+    [
+     "Least depth",
+     "About 20 metres"
+    ],
+    [
+     "Coastal state",
+     "Indonesia"
+    ]
+   ],
+   "control": [
+    "Indonesia holds both sides.",
+    "Foreign ships have a right of passage along sea lanes Indonesia has designated through its islands."
+   ],
+   "why": [
+    "It is the nearest alternative to Malacca for smaller ships between the Indian Ocean and the Java Sea.",
+    "It matters to Australian trade with Asia."
+   ],
+   "risks": [
+    "Shallow water, strong tides, sandbanks and poor charts limit ship size.",
+    "Anak Krakatau is an active volcano in the strait.",
+    "Heavy ferry traffic crosses between Java and Sumatra."
+   ],
+   "alt": "Malacca is the main route. Lombok suits deeper ships.",
+   "time": [
+    {
+     "when": "August 1883",
+     "text": "Krakatoa erupts. The tsunamis and ash kill tens of thousands."
+    },
+    {
+     "when": "1 March 1942",
+     "text": "HMAS Perth and USS Houston are sunk in the Battle of Sunda Strait."
+    },
+    {
+     "when": "1964",
+     "text": "Indonesia objects to a British carrier group's passage during Confrontation.",
+     "bg": true
+    },
+    {
+     "when": "December 2018",
+     "text": "Anak Krakatau collapses and causes a tsunami that kills more than 400 people.",
+     "bg": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Sunda Strait",
+     "url": "https://en.wikipedia.org/wiki/Sunda_Strait"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    }
+   ]
+  },
+  {
+   "id": "lombok",
+   "name": "Lombok Strait",
+   "span": 4,
+   "terms": "lombok|makassar|bali",
+   "head": "The deep-water bypass for ships too big for Malacca",
+   "facts": [
+    [
+     "Narrowest width",
+     "About 20 km"
+    ],
+    [
+     "Least depth",
+     "250 metres"
+    ],
+    [
+     "Coastal state",
+     "Indonesia"
+    ]
+   ],
+   "control": [
+    "Indonesia holds both sides and is responsible for security on its designated sea lanes."
+   ],
+   "why": [
+    "The largest tankers and ore carriers use it when they are too deep for Malacca.",
+    "Iron ore from Western Australia passes through on the way to China.",
+    "If Malacca closed, this would be the main fallback."
+   ],
+   "risks": [
+    "Strong currents make navigation demanding.",
+    "Patrols and rescue services are thinner than in Malacca.",
+    "Heavier traffic would threaten reefs and fisheries."
+   ],
+   "alt": "Malacca and Sunda are shorter for ships that fit.",
+   "time": [
+    {
+     "when": "1942",
+     "text": "Allied and Japanese warships fight the Battle of Badung Strait nearby.",
+     "bg": true
+    },
+    {
+     "when": "2002",
+     "text": "Indonesia's designated archipelagic sea lanes take effect, including this route.",
+     "bg": true
+    },
+    {
+     "when": "2017",
+     "text": "The strait is proposed as an alternative route for Chinese trade."
+    },
+    {
+     "when": "2019",
+     "text": "Indonesia announces plans to seek special environmental protection for it."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Lombok Strait",
+     "url": "https://en.wikipedia.org/wiki/Lombok_Strait"
+    },
+    {
+     "name": "US Energy Information Administration, March 2026",
+     "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    }
+   ]
+  },
+  {
+   "id": "torres",
+   "name": "Torres Strait",
+   "span": 5,
+   "terms": "torres strait|great barrier reef|cape york|thursday island",
+   "head": "Australia's shallow northern passage",
+   "facts": [
+    [
+     "Narrowest width",
+     "150 km"
+    ],
+    [
+     "Typical depth",
+     "7 to 15 metres"
+    ],
+    [
+     "Deepest draft allowed",
+     "12.2 metres"
+    ]
+   ],
+   "control": [
+    "Australia and Papua New Guinea share the strait.",
+    "The Torres Strait Treaty, in force since 1985, sets the borders and protects traditional fishing and movement.",
+    "Larger ships need a pilot through the main channels."
+   ],
+   "why": [
+    "It is the short route between Asia and Australia's east coast.",
+    "It is home to Torres Strait Islander communities and borders the Great Barrier Reef."
+   ],
+   "risks": [
+    "Reefs, strong tides and little water under the keel leave small margins.",
+    "An oil spill would be hard to contain so far from major ports.",
+    "The border with Papua New Guinea is a route for smuggling and illegal fishing."
+   ],
+   "alt": "Ships can sail around Papua New Guinea to the east, which adds distance but avoids the shallows.",
+   "time": [
+    {
+     "when": "1606",
+     "text": "Luis Vaz de Torres sails through."
+    },
+    {
+     "when": "1770",
+     "text": "James Cook charts a passage around Cape York."
+    },
+    {
+     "when": "1879",
+     "text": "Queensland annexes the islands."
+    },
+    {
+     "when": "March 1970",
+     "text": "The tanker Oceanic Grandeur strikes an uncharted rock and spills oil.",
+     "bg": true
+    },
+    {
+     "when": "1978",
+     "text": "Australia and Papua New Guinea agree the border."
+    },
+    {
+     "when": "February 1985",
+     "text": "The Torres Strait Treaty takes effect."
+    },
+    {
+     "when": "October 2006",
+     "text": "Australia makes pilots compulsory for larger ships.",
+     "bg": true
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Torres Strait",
+     "url": "https://en.wikipedia.org/wiki/Torres_Strait"
+    }
+   ]
+  },
+  {
+   "id": "kerch",
+   "name": "Kerch Strait",
+   "span": 4,
+   "terms": "kerch|azov|crimea|taman|novorossiysk",
+   "head": "Russia's hold on the Sea of Azov, contested by Ukraine",
+   "facts": [
+    [
+     "Width",
+     "3 to 15 km"
+    ],
+    [
+     "Greatest depth",
+     "18 metres"
+    ],
+    [
+     "Bridge length",
+     "19 km"
+    ]
+   ],
+   "control": [
+    "Russia has controlled both shores in practice since it annexed Crimea in 2014.",
+    "Most countries still recognise Crimea as part of Ukraine.",
+    "A 2003 treaty treated the strait as shared waters with free passage for both countries."
+   ],
+   "why": [
+    "It is the only sea access to ports on the Sea of Azov.",
+    "The Crimean Bridge is a major Russian supply route, which makes it a military target."
+   ],
+   "risks": [
+    "War is the main risk. Drones have struck ships and the bridge.",
+    "Ageing river tankers have broken up here in winter storms.",
+    "Many ships turn off their tracking signals, so traffic counts are unreliable."
+   ],
+   "alt": "There is no other sea route into the Sea of Azov.",
+   "time": [
+    {
+     "when": "1790",
+     "text": "Russia defeats an Ottoman fleet in the strait."
+    },
+    {
+     "when": "November 2007",
+     "text": "A storm sinks four ships and spills more than 2,000 tonnes of fuel oil."
+    },
+    {
+     "when": "2014",
+     "text": "Russia annexes Crimea and takes control of the strait."
+    },
+    {
+     "when": "May 2018",
+     "text": "The Crimean Bridge opens to cars."
+    },
+    {
+     "when": "November 2018",
+     "text": "Russia fires on and seizes Ukrainian navy vessels."
+    },
+    {
+     "when": "January 2019",
+     "text": "Two gas carriers explode, killing 14 people."
+    },
+    {
+     "when": "October 2022",
+     "text": "An explosion damages the bridge."
+    },
+    {
+     "when": "July 2023",
+     "text": "Sea drones damage the bridge again."
+    },
+    {
+     "when": "December 2024",
+     "text": "Two Russian tankers are wrecked in a storm and spill oil."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia, Kerch Strait",
+     "url": "https://en.wikipedia.org/wiki/Kerch_Strait"
+    }
+   ]
+  }
+ ]
+}

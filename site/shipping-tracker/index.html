@@ -31,6 +31,7 @@ h3{text-wrap:balance}button,input{font:inherit;color:inherit}
 </style>
 </head>
 <body>
+<div id="home">
 <style>
 .top{padding-top:0}.tab{width:48px;height:14px;background:var(--red);margin-bottom:22px}
 .home{margin:-6px 0 12px}.home a{display:inline-block;padding:10px 0}
@@ -62,9 +63,9 @@ h3{text-wrap:balance}button,input{font:inherit;color:inherit}
 <style>
 #pass{margin-top:22px;display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;align-items:baseline;font-variant-numeric:tabular-nums}
-.p strong{font-weight:600}.p .down{color:var(--red);font-weight:600}.bar{grid-column:1/-1;height:8px;background:var(--land);position:relative;margin-top:4px;justify-self:start}.bar i{position:absolute;inset:0 auto 0 0;background:var(--disruption)}.bar.up{background:none}
+.p{color:inherit;text-decoration:none}.p strong{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.p:hover strong{text-decoration-color:currentColor}.p .down{color:var(--red);font-weight:600}.bar{grid-column:1/-1;height:8px;background:var(--land);position:relative;margin-top:4px;justify-self:start}.bar i{position:absolute;inset:0 auto 0 0;background:var(--disruption)}.bar.up{background:none}
 </style>
-<section class="band"><div class="in"><h2 id="phead">Traffic through key passages</h2><p class="soft small" id="pwhen" style="margin-top:8px"></p><div id="pass"></div>
+<section class="band" id="lanes"><div class="in"><h2 id="phead">Traffic through key passages</h2><p class="soft small" id="pwhen" style="margin-top:8px"></p><div id="pass"></div>
 <p class="soft small" style="margin-top:14px">Counts come from ships' tracking signals. Many ships near Iran and Russia turn theirs off, so true traffic there is higher. Naval coordinators counted about 35 ships a day through Hormuz with US help from 24 to 26 December (<a href="https://hejon07.substack.com/p/the-sailor-behind-the-warning-number">source</a>).</p></div></section>
 
 <style>#more{margin-top:24px}#more[hidden]{display:none}#news h3{font-size:16px}#news .row{margin-top:0}</style>
@@ -83,6 +84,8 @@ td small{display:none}@media(max-width:700px){.wide{display:none}table{font-size
 <section class="band"><div class="in"><div class="tools"><h2 id="listhead">Every incident</h2><div><label class="small soft" for="find">Search by ship, place or event</label><br><input id="find" type="search" autocomplete="off"></div></div>
 <table><thead><tr><th class="d">Date</th><th>Incident</th><th class="wide">Place</th><th class="wide">Crew harmed</th></tr></thead><tbody id="list"></tbody></table><p id="none" class="soft" hidden>No incidents match.</p><button class="pill" id="all" hidden></button></div></section>
 
+
+
 <section class="band" style="background:var(--panel)"><div class="in" style="display:grid;gap:14px"><h2>How to read this</h2>
 <p>This is a selection of public reports, not a full record. Security firms MS Risk and ATL counted <a href="https://theinsurer.com/ti/news/gulf-maritime-incidents-reach-46-in-four-weeks-ms-risk-and-atl-report-2026-12-31">70 security incidents worldwide</a> in the four weeks to 28 December. Coverage here is thinner for 14 to 20 December, and for accidents and port disruption throughout.</p>
 <p>Attacks include strikes by armed forces as well as by unknown parties. Responsibility is often unclear, so the tracker names a party only where a source does. Piracy includes armed robbery and theft from ships at anchor.</p>
@@ -91,6 +94,29 @@ td small{display:none}@media(max-width:700px){.wide{display:none}table{font-size
 <p>Do not use this page for navigation or voyage planning. Check official warnings from <a href="https://www.ukmto.org/recent-incidents">UKMTO</a>, <a href="https://www.recaap.org/">ReCAAP</a> and your flag state.</p>
 <p class="small">Sources: traffic from <a href="https://portwatch.imf.org/">IMF PortWatch</a>. Incidents from the reports linked beside each one. Headlines belong to their publishers. Boundaries: Natural Earth. They do not imply a position on any disputed territory. Sea lanes are drawn for orientation only.</p>
 </div></section>
+<style>#watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 36px;margin-top:24px}#watch h3{font-size:18px;margin:0}#watch ul{list-style:none;margin:8px 0 0;padding:0}#watch li{padding:8px 0;border-top:1px solid var(--line)}#watch span{display:block}#feeds{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px}#feeds li{padding:8px 0;border-top:1px solid var(--line)}#feeds a,#datafeeds a{overflow-wrap:anywhere}#datafeeds{list-style:none;padding:0;margin:14px 0 0}#datafeeds li{padding:8px 0;border-top:1px solid var(--line)}#sources h3{font-size:18px}</style>
+<section class="band" id="sources"><div class="in"><h2>Where to look</h2><p class="soft small" style="margin-top:8px">Official centres and specialist sites for your own checks.</p><div id="watch"></div><h2 style="margin-top:44px">Data feed locations</h2><p class="soft small" id="fwhen" style="margin-top:8px"></p><h3 style="margin:22px 0 0">Data services</h3><ul id="datafeeds"></ul><h3 style="margin:28px 0 0">News feeds</h3><ul id="feeds"></ul></div></section>
+</div>
+
+<style>
+#lane[hidden],#home[hidden]{display:none}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px 32px;margin-top:24px}.facts b{display:block;font:600 26px/1.2 "Source Serif 4",Georgia,serif}
+#lmap{display:block;width:100%;background:var(--panel)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:36px 48px}.two h2,.one h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:10px}.two ul{margin:0;padding-left:20px;max-width:62ch}.two li{padding:5px 0}.two p+p{margin-top:10px}
+#ltime{list-style:none;margin:18px 0 0;padding:0}#ltime li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;padding:12px 0;border-top:1px solid var(--line)}#ltime strong{font-weight:600}
+@media(max-width:600px){#ltime li{grid-template-columns:minmax(0,1fr)}}
+.plain{list-style:none;margin:12px 0 0;padding:0}.plain li{padding:10px 0;border-top:1px solid var(--line)}
+</style>
+<main id="lane" hidden>
+<header class="band top" style="padding-bottom:20px"><div class="in"><div class="tab"></div><p class="home small"><a href="#lanes">Back to the global shipping tracker</a></p>
+<p class="soft" id="lname"></p><h1 id="lhead" tabindex="-1" style="outline:none"></h1><div class="facts" id="lfacts"></div></div></header>
+<div class="band" style="padding-block:0 24px"><div class="in"><svg id="lmap" role="img"></svg><p class="small soft" id="lnote" style="margin-top:8px"></p></div></div>
+<section class="band" style="background:var(--panel)"><div class="in two"><div><h2>Who controls it</h2><div id="lcontrol"></div></div><div><h2>Why it matters</h2><ul id="lwhy"></ul></div><div><h2>Main risks</h2><ul id="lrisks"></ul></div><div><h2>Ways around it</h2><p id="lalt"></p></div></div></section>
+<section class="band one"><div class="in"><h2>History and major incidents</h2><ol id="ltime"></ol><p class="small soft" id="lbg" style="margin-top:12px"></p></div></section>
+<section class="band" style="background:var(--panel)"><div class="in two"><div><h2>On the tracker now</h2><ul class="plain" id="linc" style="padding:0"></ul></div><div><h2>Latest headlines</h2><ul class="plain" id="lnews" style="padding:0"></ul></div></div></section>
+<section class="band"><div class="in"><p class="small" id="lsrc"></p><p class="small soft" style="margin-top:8px">The implications and risks are this site's own reading of public sources. Maps and descriptions do not imply a position on any disputed territory.</p>
+<h2 style="margin-top:36px;font-size:24px">Other key lanes</h2><div class="row" id="lothers" style="flex-wrap:wrap;margin-inline:0;padding-inline:0"></div></div></section>
+</main>
 
 <script src="../conflict-tracker/vendor/d3.min.js"></script>
 <script src="../conflict-tracker/vendor/topojson-client.min.js"></script>
@@ -107,7 +133,7 @@ const LANES=[[[121.8,31],[122.5,28],[119,23.6],[114,18],[110,10],[105,2.5],[103.
 [[122.5,30.5],[130.5,30.5],[141,34.5],[160,43],[180,48.5],[-160,49.5],[-140,45],[-123,37],[-118.3,33.6]],
 [[-118.3,33.6],[-111,22],[-97,13],[-83,7],[-79.5,8.8],[-79.9,9.4],[-75,16.5],[-74,20],[-73.5,30],[-73.8,40.3]],
 [[-73.8,40.3],[-50,42],[-30,46.5],[-5.5,48.8]],[[103.9,1.25],[106.8,-2.5],[107.2,-5],[105.5,-6.2],[104,-9],[110,-25],[115,-35.5],[140,-40],[150.5,-37.5],[151.5,-33.8]],[[29.1,41.4],[32,43.5],[37.5,44.4]],[[29.1,41],[26,40],[25,37.5],[25,33.6]]];
-let D,B,land,X=[],region='World',type='all',tagged='all',sel=null,shown=9,rowsShown=15;
+let D,B,G,F,lane=null,land,X=[],region='World',type='all',tagged='all',sel=null,shown=9,rowsShown=15;
 const day=(s,y=true)=>new Date(s.slice(0,10)+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:y?'long':'short',...(y?{year:'numeric'}:{})});
 const link=x=>{if(!/^https:\/\//.test(x.url))return el('span',x.name);const a=el('a',x.name);a.href=x.url;a.rel='noopener nofollow';return a};
 const links=(p,s)=>{s.forEach((x,i)=>{if(i)p.append(', ');p.append(link(x))});return p};
@@ -158,7 +184,7 @@ function pick(x,n=1){
 }
 function gatePick(q){
  sel=q.name;const p=$('pick');p.textContent='';
- p.append(el('b',q.name),el('p',`${q.now} ships a day on average in the week to ${day(D.passages.to)}. A year earlier it was ${q.year}. ${move(q)}.`),links(el('p','Source: ','small'),[{name:'IMF PortWatch',url:'https://portwatch.imf.org/'}]));draw();
+ p.append(el('b',q.name),el('p',`${q.now} ships a day on average in the week to ${day(D.passages.to)}. A year earlier it was ${q.year}. ${move(q)}.`),(()=>{const l=G.lanes.find(l=>l.name===q.name),x=el('p'),a=el('a',`Open the history of ${q.name}`);a.href='#'+l.id;a.style.fontWeight=600;x.append(a);return x})(),links(el('p','Source: ','small'),[{name:'IMF PortWatch',url:'https://portwatch.imf.org/'}]));draw();
 }
 function list(){
  const q=$('find').value.trim().toLowerCase(),b=$('list');b.textContent='';
@@ -175,6 +201,39 @@ function news(){
  for(const c of $('tags').children)c.setAttribute('aria-pressed',c.dataset.v===tagged);
 }
 function press(){for(const b of $('regions').children)b.setAttribute('aria-pressed',b.dataset.v===region);for(const b of $('types').children)b.setAttribute('aria-pressed',b.dataset.v===type)}
+function laneMap(){
+ if(!lane||!land)return;const at=D.passages.list.find(p=>p.name===lane.name)?.at;if(!at)return;
+ const W=$('lmap').clientWidth,H=Math.round(W*(W<600?.8:.42)),d=lane.span,s=d3.select('#lmap').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H).attr('aria-label',`Map of ${lane.name} with recent incidents`);
+ const pr=d3.geoMercator().rotate([-at[0],0]).fitExtent([[0,0],[W,H]],{type:'MultiPoint',coordinates:[[at[0],at[1]-d*.75],[at[0],at[1]+d*.75]]}).clipExtent([[0,0],[W,H]]),path=d3.geoPath(pr);s.selectAll('*').remove();
+ s.append('g').attr('fill','none').attr('stroke','var(--disruption)').attr('stroke-opacity',.6).attr('stroke-width',1.8).attr('stroke-dasharray','5 4').selectAll('path').data(LANES).join('path').attr('d',c=>path({type:'LineString',coordinates:c}));
+ s.append('g').selectAll('path').data(land).join('path').attr('d',path).attr('fill','var(--land)').attr('stroke','var(--panel)').attr('stroke-width',1);
+ const q=pr(at),text=(x,y,t,w,a)=>s.append('text').attr('x',x).attr('y',y).attr('text-anchor',a||'middle').attr('font-size',w>500?14:13).attr('font-weight',w).attr('fill',w>500?'var(--ink)':'var(--soft)').attr('stroke','var(--panel)').attr('stroke-width',w>500?4:0).attr('paint-order','stroke').text(t);
+ for(const f of land){const [[x0,y0],[x1,y1]]=path.bounds(f);if(!(x1-x0>70&&y1-y0>40))continue;const c=path.centroid(f);if(c[0]>50&&c[0]<W-50&&c[1]>16&&c[1]<H-12&&Math.hypot(c[0]-q[0],c[1]-q[1])>46&&d3.geoContains(f,pr.invert(c))){const n={Turkey:'Türkiye',Macedonia:'North Macedonia',Somaliland:''}[f.properties.name]??f.properties.name;if(n)text(c[0],c[1],n,400)}}
+ const near=laneHits();for(const x of near){const p=pr(x.at);s.append('circle').attr('cx',p[0]).attr('cy',p[1]).attr('r',10).attr('fill',`var(--${x.type})`).attr('fill-opacity',.15);s.append('path').attr('transform',`translate(${p})`).attr('d',d3.symbol(TYPE[x.type][2],95)()).attr('fill',`var(--${x.type})`).attr('stroke','var(--panel)')}
+ s.append('circle').attr('cx',q[0]).attr('cy',q[1]).attr('r',13).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',2);text(q[0]+18,q[1]-12,lane.name,600,'start');
+}
+function laneHits(){const at=D.passages.list.find(p=>p.name===lane.name).at;return X.filter(x=>d3.geoDistance(at,x.at)*57.3<=lane.span*.8)}
+function lanePage(l){
+ lane=l;$('home').hidden=true;$('lane').hidden=false;document.title=`${l.name}: history and risks`;
+ const p=D.passages?.list.find(p=>p.name===l.name),fill=(id,a,t='li')=>{$(id).textContent='';for(const x of a)$(id).append(typeof x==='string'?el(t,x):x)};
+ $('lname').textContent=l.name;$('lhead').textContent=l.head;
+ fill('lfacts',[...l.facts,...(p?[['Tracked ships a day now',`${p.now}, ${move(p).toLowerCase()} on a year ago`]]:[])].map(([k,v])=>{const d=el('div');d.append(el('span',k,'soft small'),el('b',v));return d}));
+ fill('lcontrol',l.control,'p');fill('lwhy',l.why);fill('lrisks',l.risks);$('lalt').textContent=l.alt;
+ fill('ltime',l.time.map(t=>{const i=el('li');i.append(el('strong',t.when),el('span',t.text+(t.bg?' *':'')));return i}));
+ $('lbg').textContent=l.time.some(t=>t.bg)?'* General background that has not yet been checked against a linked source.':'';
+ const near=laneHits(),re=new RegExp(`\\b(${l.terms})`,'i'),N=D.news.filter(n=>re.test(n.title)).slice(0,6);
+ $('lnote').textContent=near.length?`${near.length} tracked ${near.length===1?'incident':'incidents'} nearby. Circles are attacks, diamonds piracy, triangles accidents and squares disruption.`:'No tracked incidents nearby.';
+ fill('linc',near.length?near.slice(0,8).map(x=>{const i=el('li');i.append(el('div',`${day(x.date)}. ${TYPE[x.type][0]}${x.harm?'. '+x.harm:''}`,'small soft'),el('div',`${x.title}, ${x.place}`),links(el('div',null,'small'),x.sources));return i}):['None in the current list.']);
+ if(near.length>8)$('linc').append(el('li',`${near.length-8} more on the main tracker.`,'soft'));
+ fill('lnews',N.length?N.map(n=>{const i=el('li');i.append(el('div',day(n.date),'small soft'),el('div',n.title),links(el('div',null,'small'),[{name:n.source,url:n.url}]));return i}):['No recent headlines name this lane.']);
+ $('lsrc').textContent='Sources: ';links($('lsrc'),[...l.sources,{name:'IMF PortWatch',url:'https://portwatch.imf.org/'}].filter((x,i,a)=>a.findIndex(y=>y.url===x.url)===i));$('lsrc').append(`. Written ${day(G.reviewed)}.`);
+ fill('lothers',G.lanes.filter(x=>x!==l).map(x=>{const a=el('a',x.name,'pill');a.href='#'+x.id;a.style.cssText='display:inline-flex;align-items:center;text-decoration:none';return a}));
+ laneMap();scrollTo(0,0);$('lhead').focus({preventScroll:true});
+}
+function route(){
+ const h=location.hash.slice(1),l=G.lanes.find(l=>l.id===h);if(l)return lanePage(l);
+ const was=lane;lane=null;$('lane').hidden=true;$('home').hidden=false;document.title='Global shipping tracker';draw();if(was||h==='lanes')$(h==='lanes'?'lanes':'home').scrollIntoView();
+}
 function go(r){region=r;rowsShown=15;press();draw();list()}
 const pills=(box,o,f)=>{for(const [v,t] of Object.entries(o)){const b=el('button',t,'pill');b.dataset.v=v;b.onclick=()=>f(v);$(box).append(b)}};
 function start(){
@@ -193,19 +252,24 @@ function start(){
  for(const x of B.brief){const a=el('article');a.append(el('h3',x.head),el('p',x.text),links(el('p',null,'small'),x.sources));$('brief').append(a)}
  const P=D.passages;if(P){const low=[...P.list].sort((a,b)=>a.now/a.year-b.now/b.year),max=Math.max(...P.list.flatMap(p=>[p.now,p.year]));const h=P.list.find(p=>p.name==='Strait of Hormuz');
   if(h&&pct(h)<=-20)$('phead').textContent=`Tracked traffic through Hormuz is down ${-pct(h)}% on a year ago`;
-  $('pwhen').textContent=`Average ships a day in the week to ${day(P.to)}. The blue bar is now and the grey bar is a year earlier.`;
-  for(const p of low){const b=el('button',null,'p'),t=el('div',null,'bar'),i=el('i'),w=Math.max(p.now,p.year);b.append(el('strong',p.name),el('span',`${p.now} now, ${p.year} then. `));b.lastChild.append(el('span',move(p),pct(p)<=-20?'down':'soft'));
+  $('pwhen').textContent=`Average ships a day in the week to ${day(P.to)}. The blue bar is now and the grey bar is a year earlier. Select a passage for its history, who controls it and its risks.`;
+  for(const p of low){const b=el('a',null,'p'),t=el('div',null,'bar'),i=el('i'),w=Math.max(p.now,p.year);b.append(el('strong',p.name),el('span',`${p.now} now, ${p.year} then. `));b.lastChild.append(el('span',move(p),pct(p)<=-20?'down':'soft'));
    t.style.width=Math.max(w/max*100,1)+'%';if(p.now>p.year)t.style.background=`linear-gradient(90deg,var(--land) ${p.year/w*100}%,transparent 0)`;i.style.width=p.now/w*100+'%';if(p.now>p.year)i.style.borderRight='0';t.append(i);b.append(t);
-   b.onclick=()=>{go('World');gatePick(p);show()};$('pass').append(b)}}
- news();go('World');
+   b.href='#'+(G.lanes.find(l=>l.name===p.name)?.id||'');$('pass').append(b)}}
+ for(const [k,v] of Object.entries(F.watch)){const d=el('div'),u=el('ul');for(const x of v){const i=el('li');i.append(link(x),el('span',x.text,'small soft'));u.append(i)}d.append(el('h3',k),u);$('watch').append(d)}
+ const fe=Object.values(D.feeds||{});$('fwhen').textContent=fe.length?`Read each morning. ${fe.filter(Boolean).length} of ${fe.length} news feeds answered last time.`:'These will be read each morning once the tracker is live. They have not been tested live yet.';
+ const at=(x,t)=>{const i=el('li'),a=el('a',x.url.replace('https://',''));a.href=x.url;a.rel='noopener nofollow';i.append(el('strong',x.name),el('div',t,'small soft'));const d=el('div',null,'small');d.append(a);i.append(d);return i};
+ for(const x of F.data)$('datafeeds').append(at(x,x.text));
+ for(const x of F.feeds){const v=D.feeds?.[x.name];$('feeds').append(at(x,v==null?'':v?'Answered last time':'Did not answer last time'))}
+ news();go('World');route();addEventListener('hashchange',route);
 }
 $('find').oninput=()=>D&&list();
 $('more').onclick=()=>{shown+=9;news()};
 $('all').onclick=()=>{rowsShown=1e4;list()};
 $('share').onclick=async()=>{const b=$('share'),u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'Global shipping tracker',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Link copied'}}catch(e){if(e.name!=='AbortError')b.textContent='Copy the link from your address bar'}};
-const ro=new ResizeObserver(()=>draw());
+const ro=new ResizeObserver(()=>lane?laneMap():draw());
 const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
-Promise.all([get('data.json'),get('incidents.json'),get('../conflict-tracker/vendor/world-50m.json')]).then(([d,b,w])=>{D=d;B=b;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'))}).catch(e=>{console.error(e);$('status').textContent='The reports could not be loaded. Please refresh the page.'});
+Promise.all([get('data.json'),get('incidents.json'),get('lanes.json'),get('sources.json'),get('../conflict-tracker/vendor/world-50m.json')]).then(([d,b,g,f,w])=>{D=d;B=b;G=g;F=f;land=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');start();ro.observe($('map'));ro.observe($('lmap'))}).catch(e=>{console.error(e);$('status').textContent='The reports could not be loaded. Please refresh the page.'});
 }
 </script>
 </body>

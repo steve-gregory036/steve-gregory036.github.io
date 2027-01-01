@@ -41,7 +41,7 @@ jobs:
         run: python scripts/logistics.py
       - name: Update shipping data
         continue-on-error: true
-        timeout-minutes: 10
+        timeout-minutes: 20
         run: python scripts/shipping.py
       - name: Save the figures
         run: |

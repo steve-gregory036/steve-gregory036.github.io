@@ -35,6 +35,31 @@ class Shipping(unittest.TestCase):
         got = s.asam(raw, [{"at": [56.7, 24.6], "date": "2026-12-31"}], date(2026, 12, 1))
         self.assertEqual([(x["id"], x["type"], x["region"]) for x in got], [("nga-20271", "piracy", "Asia-Pacific")])
 
+    def test_atom_feed(self):
+        xml = '<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Collision of two ships</title><link href="https://a.test/1"/><updated>2027-01-01T09:00:00Z</updated></entry></feed>'
+        self.assertEqual(s.headlines("A", xml, date(2026, 12, 1))[0][0]["date"], "2027-01-01")
+
+    def test_hazards_keep_serious_recent_ones(self):
+        a = {"eventid": 1, "eventtype": "TC", "eventname": "ANA-27", "alertlevel": "RED", "fromdate": 1798761600000, "lat": -18, "long": 150, "country": "Australia"}
+        got = s.hazards(json.dumps({"features": [{"attributes": a}, {"attributes": {**a, "alertlevel": "GREEN"}}, {"attributes": {**a, "lat": None}}]}), date(2026, 12, 1))
+        self.assertEqual([(x["title"], x["region"]) for x in got], [("Tropical cyclone ANA-27", "Asia-Pacific")])
+
+    def test_world_news_keeps_named_outlets(self):
+        art = lambda d, t: {"domain": d, "title": t, "url": f"https://{d}/x", "seendate": "20270101T090000Z"}
+        got = s.world_news(json.dumps({"articles": [art("www.reuters.com", "Tanker attacked near Hormuz"), art("blog.test", "Tanker attacked"), art("reuters.com", "Shark attack at beach")]}), {"reuters.com": "Reuters"})
+        self.assertEqual([x["source"] for x in got], ["Reuters"])
+
+    def test_lanes(self):
+        lanes = json.loads((ROOT / "site/shipping-tracker/lanes.json").read_text())["lanes"]
+        self.assertEqual({x["name"] for x in lanes}, set(json.loads((ROOT / "config/shipping.json").read_text())["passages"]))
+        for x in lanes:
+            self.assertRegex(x["id"], r"^[a-z-]+$")
+            self.assertTrue(x["control"] and x["why"] and x["risks"] and x["time"] and x["sources"])
+
+    def test_page_lists_every_feed(self):
+        shown = json.loads((ROOT / "site/shipping-tracker/sources.json").read_text())["feeds"]
+        self.assertEqual({x["name"]: x["url"] for x in shown}, json.loads((ROOT / "config/shipping.json").read_text())["feeds"])
+
     def test_reviewed_list(self):
         d = json.loads((ROOT / "site/shipping-tracker/incidents.json").read_text())
         ids = [x["id"] for x in d["incidents"]]
