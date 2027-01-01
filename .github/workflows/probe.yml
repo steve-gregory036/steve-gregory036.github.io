@@ -1,14 +1,16 @@
-name: Probe
+name: Source test
 on:
   push:
     branches: [probe]
 permissions:
   contents: read
 jobs:
-  p:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q playwright openpyxl
-      - run: python probe.py
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python scripts/logistics.py
