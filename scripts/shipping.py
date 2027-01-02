@@ -190,7 +190,7 @@ def hazards(raw, since):
         if not kind or day < since or str(a.get("alertlevel", "")).upper() not in ("ORANGE", "RED"):
             continue
         name = clean(str(a.get("eventname") or ""))
-        out.append({"id": f"gdacs-{a.get('eventid')}", "date": str(day), "type": "disruption", "title": kind + (f" {name}" if name and name != "None" else ""),
+        out.append({"id": f"gdacs-{a.get('eventid')}", "date": str(day), "type": "disruption", "title": name if kind.split()[-1].lower() in name.lower() else f"{kind} {name}".strip(),
                     "place": clean(str(a.get("country") or "At sea"))[:80], "at": [lon, lat], "region": region(lon, lat), "auto": True, "near": True,
                     "text": f"{str(a['alertlevel']).title()} alert for a hazard that may affect ports or shipping nearby. {clean(str(a.get('severitytext') or ''))}".strip(),
                     "sources": [{"name": "GDACS", "url": "https://www.gdacs.org/"}]})
