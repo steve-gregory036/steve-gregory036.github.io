@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:24:08Z",
+ "updated": "2027-01-01T23:58:00Z",
  "years": [
   2025,
   2026
@@ -8,7 +8,7 @@
   "Wikipedia": true,
   "UCDP": true,
   "UN News": true,
-  "ReliefWeb": false,
+  "ReliefWeb": true,
   "GDELT": true
  },
  "conflicts": [
@@ -2524,12 +2524,20 @@
  "news": [
   {
    "date": "2027-01-01",
-   "topic": "2026 Iran war",
-   "text": "The United States and Israel launch large-scale strikes on Iran, with blasts reported in Tehran, Qom, Isfahan, and Karaj among other cities.",
+   "topic": "Iran war",
+   "text": "The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran. Explosions are also reported in other Iranian cities, including Isfahan, Mashhad, and Qazvin.",
    "sources": [
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
     }
    ],
    "via": "Wikipedia",
@@ -2539,12 +2547,20 @@
   },
   {
    "date": "2027-01-01",
-   "topic": "2026 Iran war",
-   "text": "Iranian supreme leader Mojtaba Khamenei is reportedly targeted by an Israeli strike.",
+   "topic": "Iran war",
+   "text": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei.",
    "sources": [
     {
      "name": "Axios",
      "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
     }
    ],
    "via": "Wikipedia",
@@ -2649,6 +2665,96 @@
   {
    "date": "2027-01-01",
    "topic": "",
+   "text": "The Houthis are not the only ones now using drones in Yemen",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/the-houthis-are-not-the-only-ones-now-using-drones-in-yemen-3018476"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Dozens hurt as Houthis strike Taiz mosque during Friday prayers, Yemen government says",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Missile alerts across Ukraine minutes after U. S.- brokered New Year ceasefire ends",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Ukraine reports six civilians killed during new year truce with Russia",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
+   "text": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
+   "ids": [
+    "mozambique"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique/"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "",
    "text": "Ethiopia PM accuses unnamed external partie of exploiting Sudan war",
    "ids": [
     "sudan",
@@ -2704,51 +2810,6 @@
     {
      "name": "Africanews",
      "url": "https://www.africanews.com/2027/01/01/sudanese-forced-to-abandon-their-elderly-as-they-flee-fighting-in-gedaref/"
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "topic": "",
-   "text": "The Houthis are not the only ones now using drones in Yemen",
-   "ids": [
-    "yemen"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Arab News",
-     "url": "https://www.arabnews.com/middle-east/the-houthis-are-not-the-only-ones-now-using-drones-in-yemen-3018476"
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "topic": "",
-   "text": "Dozens hurt as Houthis strike Taiz mosque during Friday prayers, Yemen government says",
-   "ids": [
-    "yemen"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The National",
-     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says/"
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "topic": "",
-   "text": "Ukraine reports six civilians killed during new year truce with Russia",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
     }
    ]
   },
@@ -2862,6 +2923,112 @@
   {
    "date": "2026-12-31",
    "topic": "",
+   "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "ids": [
+    "yemen"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "ids": [
+    "sudan"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Russia - Ukraine New Year ceasefire begins after deadly strikes",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+   "ids": [
+    "ukraine"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Syrians describe night of terror as Israeli forces bombard Daraa",
+   "ids": [
+    "israel-iran"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/middle-east/syrians-describe-night-of-terror-as-israeli-forces-bombard-daraa-3018437"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "ids": [
+    "israel-iran",
+    "libya"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
+   "text": "John Howard government cabinet papers: Newly released documents reveal US pressure for Iraq reconstruction and internal resistance to war realities",
+   "ids": [
+    "iraq"
+   ],
+   "via": "GDELT",
+   "sources": [
+    {
+     "name": "Sydney Morning Herald",
+     "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "",
    "text": "Pakistan: Dozens killed as Baloch rebels target army post",
    "ids": [
     "pakistan"
@@ -2969,21 +3136,6 @@
   {
    "date": "2026-12-31",
    "topic": "",
-   "text": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-   "ids": [
-    "sudan"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
    "text": "Israel killed one Palestinian every six hours in 2026, BTselem says",
    "ids": [
     "israel-iran"
@@ -2999,51 +3151,6 @@
   {
    "date": "2026-12-31",
    "topic": "",
-   "text": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "ids": [
-    "yemen"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Russia - Ukraine New Year ceasefire begins after deadly strikes",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
-   "ids": [
-    "ukraine"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
    "text": "Israeli army officers questioned over Gaza human shield allegations",
    "ids": [
     "israel-iran"
@@ -3053,37 +3160,6 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/middle-east/israeli-army-officers-questioned-over-gaza-human-shield-allegations-3018428"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "ids": [
-    "israel-iran",
-    "libya"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "topic": "",
-   "text": "John Howard government cabinet papers: Newly released documents reveal US pressure for Iraq reconstruction and internal resistance to war realities",
-   "ids": [
-    "iraq"
-   ],
-   "via": "GDELT",
-   "sources": [
-    {
-     "name": "Sydney Morning Herald",
-     "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html"
     }
    ]
   },
